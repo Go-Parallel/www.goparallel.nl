@@ -141,8 +141,8 @@
   .gp-vw-intro{font-family:'Hanken Grotesk',sans-serif;font-size:17px;line-height:1.6;color:var(--ink-2);max-width:700px;}
   .gp-vw-tabs{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:24px;}
   .gp-vw-tab{font:inherit;text-align:left;cursor:pointer;display:block;width:100%;padding:22px 26px;min-height:44px;box-sizing:border-box;border-radius:0;background:#FAEFD8;border:1px solid #DCC9A6;border-bottom:0;}
-  .gp-vw-tab small{display:block;font-family:'Hanken Grotesk',sans-serif;font-weight:600;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--bordeaux);}
-  .gp-vw-tab strong{display:block;font-family:var(--font-display);font-weight:600;font-size:30px;line-height:1.1;color:var(--ink);margin-top:8px;}
+  .gp-vw-tab strong{display:block;font-family:var(--font-display);font-weight:600;font-size:38px;line-height:1.1;color:var(--ink);}
+  .gp-vw-tab small{display:block;font-family:'Hanken Grotesk',sans-serif;font-weight:600;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--bordeaux);margin-top:8px;}
   .gp-vw-tab span{display:block;font-size:14.5px;line-height:1.5;color:var(--ink-2);margin-top:8px;}
   .gp-vw-tab[aria-selected="true"]{background:var(--bordeaux-deep);border-color:var(--bordeaux-deep);border-bottom:0;color:#fff;}
   .gp-vw-tab[aria-selected="true"] small{color:var(--gold-soft);}
@@ -163,9 +163,8 @@
   @media (max-width:700px){
     .gp-vw-tabs{gap:0;}
     .gp-vw-tab{padding:24px 14px;}
-    .gp-vw-tab small{font-size:11px;letter-spacing:.08em;}
-    .gp-vw-tab strong{font-size:16px;margin-top:6px;white-space:nowrap;}
-    .gp-vw-tab span{display:none;}
+    .gp-vw-tab strong{font-size:19px;white-space:nowrap;}
+    .gp-vw-tab small{font-size:11px;letter-spacing:.08em;margin-top:6px;}
     .gp-vw-panel{padding:16px;}
     .gp-vw-cta-row{flex-direction:column;align-items:stretch;gap:12px;margin-top:20px;}
     .gp-vw-cta-link{text-align:center;}
@@ -295,10 +294,10 @@
       <p class="gp-vw-intro">GoParallel werkt via twee routes: rechtstreeks met de sporter en zijn ouders, of via de school, bond of club waar de sporter traint en studeert.</p>
       <div class="gp-vw-tabs" role="tablist" aria-label="Route">
         <button type="button" class="gp-vw-tab" role="tab" id="vw-tab-personal" aria-controls="vw-panel-personal" aria-selected="true">
-          <small>Persoonlijke gesprekken voor (top)sporters</small><strong>Parallel Personal</strong><span>Talenten van ongeveer 14 tot 23 jaar die op een kantelpunt staan.</span>
+          <strong>Parallel Personal</strong><small>Persoonlijke gesprekken voor (top)sporters</small>
         </button>
         <button type="button" class="gp-vw-tab" role="tab" id="vw-tab-program" aria-controls="vw-panel-program" aria-selected="false" tabindex="-1">
-          <small>Voor scholen, bonden en clubs</small><strong>Parallel Program</strong><span>Organisaties die talentvolle sporters begeleiden, ook bij selectie en stoppen.</span>
+          <strong>Parallel Program</strong><small>Voor scholen, bonden en clubs</small>
         </button>
       </div>
 
