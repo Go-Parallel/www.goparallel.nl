@@ -154,9 +154,12 @@
   .gp-vw-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:14px;}
   .gp-vw-card{background:var(--paper);border:0;padding:22px 20px;box-sizing:border-box;}
   .gp-vw-panel .gp-vw-card{border-top:0;}
-  .gp-vw-card.gp-vw-cta{background:#E8A94E;border:2px solid var(--bordeaux-deep);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:10px;}
   .gp-vw-card strong{display:block;font-family:var(--font-display);font-weight:600;font-size:21px;line-height:1.2;color:var(--ink);}
   .gp-vw-card span{display:block;font-size:14.5px;line-height:1.5;color:var(--ink-2);margin-top:8px;}
+  .gp-vw-cta-row{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-top:24px;}
+  .gp-vw-cta-link{font-family:'Hanken Grotesk',sans-serif;font-size:14.5px;font-weight:600;color:var(--gold);text-decoration:underline;text-underline-offset:3px;}
+  .gp-vw-cta-link:hover{color:var(--gold-soft);}
+  .gp-vw-cta-btn{font-family:'Hanken Grotesk',sans-serif;font-size:14.5px;font-weight:700;color:var(--ink);background:var(--gold-deep);border-radius:999px;padding:12px 26px;min-height:44px;box-sizing:border-box;display:inline-flex;align-items:center;text-decoration:none;}
   @media (max-width:700px){
     .gp-vw-tabs{gap:0;}
     .gp-vw-tab{padding:24px 14px;}
@@ -164,6 +167,9 @@
     .gp-vw-tab strong{font-size:16px;margin-top:6px;white-space:nowrap;}
     .gp-vw-tab span{display:none;}
     .gp-vw-panel{padding:16px;}
+    .gp-vw-cta-row{flex-direction:column;align-items:stretch;gap:12px;margin-top:20px;}
+    .gp-vw-cta-link{text-align:center;}
+    .gp-vw-cta-btn{justify-content:center;}
   }
 
   #gp-eyebrow-sticky{position:relative;z-index:3;box-shadow:0 1px 0 0 rgba(253,177,58,0);transition:box-shadow .6s ease;}
@@ -303,10 +309,10 @@
           <div class="gp-vw-card"><strong>Net gestopt</strong><span>Eerst voelt stoppen als vrijheid, maar al snel komt de twijfel: was dit wel de juiste keuze? We bouwen samen een nieuw weekritme en kijken naar studie en werk.</span></div>
           <div class="gp-vw-card"><strong>Geblesseerd</strong><span>Je staat al maanden aan de kant en weet niet of je terugkomt. We maken een plan voor je herstel én een plan B, zodat je niet alles op één kaart zet.</span></div>
           <div class="gp-vw-card"><strong>All-in</strong><span>Topsportschool, intern wonen, een vakkenpakket rond je sport. Juist dan is het slim om te weten wat je doet als het anders loopt.</span></div>
-          <div class="gp-vw-card gp-vw-cta">
-            <a href="contact.html" class="gp-btn" style="background:var(--bordeaux-deep);color:var(--gold);border-color:var(--bordeaux-deep)">Plan een kennismaking</a>
-            <a href="trajecten.html" class="gp-btn" style="background:transparent;color:var(--ink);border-color:var(--bordeaux-deep)">Bekijk de trajecten</a>
-          </div>
+        </div>
+        <div class="gp-vw-cta-row">
+          <a href="trajecten.html#personal" class="gp-vw-cta-link">Bekijk de trajecten</a>
+          <a href="contact.html" class="gp-vw-cta-btn">Plan een kennismaking</a>
         </div>
       </div>
 

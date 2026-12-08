@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Trajecten · GoParallel</title>
+<meta name="description" content="Bekijk de trajecten van Parallel: duale carrièrebegeleiding voor (top)sporters in sport, studie en loopbaan.">
+<link rel="canonical" href="https://www.goparallel.nl/trajecten.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Allura&family=Birthstone&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,500;1,600&family=Hanken+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/variant-c.css">
@@ -39,18 +41,19 @@
      duidelijk is welk aanbod is aangeklikt. */
   .gp-tabpanel:not([hidden]){display:flex;flex-direction:column;gap:32px;background:#6E0F18;background-image:radial-gradient(120% 90% at 86% -8%, rgba(253,177,58,0.16), transparent 52%);border-top:3px solid #FDB13A;padding:28px;box-sizing:border-box;margin:-32px auto 0;max-width:1240px;width:100%;}
 
-  /* Tabs: "Parallel Program" / "Parallel Personal" */
-  .gp-tabs{display:grid;grid-template-columns:1fr 1fr;gap:0;}
-  .gp-tab{font:inherit;text-align:left;cursor:pointer;display:block;width:100%;padding:28px 32px;box-sizing:border-box;background:#FAEFD8;color:#2A1A1A;border:1px solid #E5D9C8;border-bottom:0;border-radius:0;}
-  .gp-tab-label{display:block;font-family:'Hanken Grotesk',sans-serif;font-weight:600;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#A30F13;}
-  .gp-tab-title{display:block;font-family:var(--font-display);font-weight:600;font-size:24px;margin-top:8px;}
-  .gp-tab-text{display:block;font-size:14.5px;line-height:1.55;color:#5A4A47;margin-top:8px;}
-  .gp-tab-cta{display:block;font-size:13px;font-weight:600;color:#6E0F18;margin-top:16px;}
-  .gp-tab[aria-selected="true"]{background:#6E0F18;color:#fff;border-color:#6E0F18;}
-  .gp-tab[aria-selected="true"] .gp-tab-label{color:#F0D49A;}
-  .gp-tab[aria-selected="true"] .gp-tab-text{color:rgba(255,255,255,.85);}
-  .gp-tab[aria-selected="true"] .gp-tab-cta{color:#FDB13A;}
-  .gp-tab:focus-visible{outline:3px solid #FDB13A;outline-offset:3px;}
+  /* Rolkeuze-pil: "Ik ben" + segmented control "Sporter of ouder" / "School, bond of club" */
+  .gp-role-row{display:flex;align-items:center;gap:14px;flex-wrap:wrap;}
+  .gp-role-label{font-family:'Hanken Grotesk',sans-serif;font-weight:600;font-size:12.5px;letter-spacing:2px;text-transform:uppercase;color:#8A2A12;}
+  .gp-role-pill{display:inline-flex;gap:4px;background:#5E1A1D;border-radius:999px;padding:5px;}
+  .gp-role-btn{font:inherit;font-family:'Hanken Grotesk',sans-serif;font-size:15.5px;font-weight:500;cursor:pointer;border:none;border-radius:999px;background:transparent;color:#F0D49A;padding:12px 26px;min-height:44px;box-sizing:border-box;}
+  .gp-role-btn[aria-checked="true"]{background:#EBAE52;color:#3A0A10;font-weight:700;}
+  .gp-role-btn:focus-visible{outline:3px solid #FDB13A;outline-offset:2px;}
+  .gp-role-text{font-size:15.5px;line-height:1.6;color:#5A4A47;margin-top:14px;}
+  @media (max-width:600px){
+    .gp-role-row{flex-direction:column;align-items:flex-start;gap:10px;}
+    .gp-role-pill{width:100%;}
+    .gp-role-btn{flex:1;text-align:center;}
+  }
 
   /* Aanbod-kaarten (Program-trajecten + Personal-gesprek) */
   .gp-offer-headrow{display:flex;align-items:flex-start;justify-content:space-between;gap:20px;flex-wrap:wrap;}
@@ -70,11 +73,6 @@
     #contact .gp-field input,#contact .gp-field textarea{padding:10px 12px;font-size:16px;}
   }
   @media (max-width:700px){
-    .gp-tab{padding:16px 14px;}
-    .gp-tab-label{font-size:10.5px;}
-    .gp-tab-title{font-size:18px;margin-top:6px;}
-    .gp-tab-text{display:none;}
-    .gp-tab-cta{font-size:11.5px;margin-top:10px;}
     .gp-tabpanel:not([hidden]){padding:16px;}
     .gp-offer-headrow{flex-direction:column;align-items:flex-start;}
     .gp-offer-tarief{text-align:left;}
@@ -139,19 +137,15 @@
     <h1 style="font-family:var(--font-display);font-weight:600;font-size:clamp(26px,3.4vw,32px);line-height:1.2;margin-top:16px">Twee manieren om samen te werken</h1>
     <p style="font-size:16.5px;line-height:1.6;color:var(--ink-2);max-width:820px;margin-top:16px">Kies het aanbod dat bij jou past: begeleiding voor scholen en sportclubs, of persoonlijke gesprekken voor sporters en ouders.</p>
 
-    <div class="gp-tabs" role="tablist" aria-label="Aanbod" style="margin-top:28px">
-      <button type="button" class="gp-tab" role="tab" id="tab-personal" aria-controls="panel-personal" aria-selected="false" tabindex="-1">
-        <span class="gp-tab-label">Persoonlijke gesprekken voor (top)sporters</span>
-        <span class="gp-tab-title">Parallel Personal</span>
-        <span class="gp-tab-text">Individuele gesprekken bij twijfel over je toekomst, in of na de sport.</span>
-        <span class="gp-tab-cta" data-on="Je bekijkt Parallel Personal" data-off="Bekijk Parallel Personal →">Bekijk Parallel Personal →</span>
-      </button>
-      <button type="button" class="gp-tab" role="tab" id="tab-program" aria-controls="panel-program" aria-selected="true">
-        <span class="gp-tab-label">Voor scholen en sportclubs</span>
-        <span class="gp-tab-title">Parallel Program</span>
-        <span class="gp-tab-text">Drie trajecten met platform, duale planning en afstemming tussen school, club en student.</span>
-        <span class="gp-tab-cta" data-on="Je bekijkt Parallel Program" data-off="Bekijk Parallel Program →">Je bekijkt Parallel Program</span>
-      </button>
+    <div class="gp-role-switch" style="margin-top:28px">
+      <div class="gp-role-row">
+        <span class="gp-role-label">Ik ben</span>
+        <div class="gp-role-pill" role="radiogroup" aria-label="Kies je rol">
+          <button type="button" class="gp-role-btn" id="role-personal" role="radio" aria-checked="false" aria-controls="panel-personal" tabindex="-1">Sporter of ouder</button>
+          <button type="button" class="gp-role-btn" id="role-program" role="radio" aria-checked="true" aria-controls="panel-program" tabindex="0">School, bond of club</button>
+        </div>
+      </div>
+      <p class="gp-role-text" data-personal="Individuele gesprekken bij twijfel over je toekomst, in of na de sport. Voor sporters van ongeveer 14 tot 23 jaar, en hun ouders." data-program="Drie trajecten met platform, duale planning en afstemming tussen school, club en student.">Drie trajecten met platform, duale planning en afstemming tussen school, club en student.</p>
     </div>
   </div>
 
@@ -451,40 +445,43 @@
   })();
 </script>
 <script>
-  // Aanbod-tabs: "Parallel Program" / "Parallel Personal". Geen hidden-
-  // attribuut in de HTML — zonder JS blijven dus beide panelen gewoon
-  // zichtbaar (progressive enhancement); met JS zet dit script de hidden-
-  // property synchroon, vóór de eerste paint, dus geen flits.
+  // Rolkeuze: "Sporter of ouder" (Personal) / "School, bond of club" (Program).
+  // Geen hidden-attribuut in de HTML — zonder JS blijven dus beide panelen
+  // gewoon zichtbaar (progressive enhancement); met JS zet dit script de
+  // hidden-property synchroon, vóór de eerste paint, dus geen flits.
   (function () {
-    var tabs = [].slice.call(document.querySelectorAll(".gp-tab"));
-    if (!tabs.length) return;
-    function select(tab, focus) {
-      tabs.forEach(function (t) {
-        var on = t === tab;
-        t.setAttribute("aria-selected", on);
-        t.tabIndex = on ? 0 : -1;
-        var panel = document.getElementById(t.getAttribute("aria-controls"));
-        if (panel) panel.hidden = !on;
-        var cta = t.querySelector(".gp-tab-cta");
-        if (cta) cta.textContent = on ? cta.dataset.on : cta.dataset.off;
-      });
-      if (focus) tab.focus();
-      history.replaceState(null, "", "#" + tab.id.replace("tab-", ""));
+    var roleButtons = [].slice.call(document.querySelectorAll(".gp-role-btn"));
+    if (!roleButtons.length) return;
+    var roleText = document.querySelector(".gp-role-text");
+    function roleKey(btn) {
+      return btn.id === "role-personal" ? "personal" : "program";
     }
-    tabs.forEach(function (t, i) {
-      t.addEventListener("click", function () {
-        select(t);
+    function select(btn, focus) {
+      roleButtons.forEach(function (b) {
+        var on = b === btn;
+        b.setAttribute("aria-checked", on);
+        b.tabIndex = on ? 0 : -1;
+        var panel = document.getElementById(b.getAttribute("aria-controls"));
+        if (panel) panel.hidden = !on;
       });
-      t.addEventListener("keydown", function (e) {
+      if (roleText) roleText.textContent = roleText.dataset[roleKey(btn)];
+      if (focus) btn.focus();
+      history.replaceState(null, "", "#" + roleKey(btn));
+    }
+    roleButtons.forEach(function (b, i) {
+      b.addEventListener("click", function () {
+        select(b);
+      });
+      b.addEventListener("keydown", function (e) {
         if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
           e.preventDefault();
-          var next = tabs[(i + (e.key === "ArrowRight" ? 1 : tabs.length - 1)) % tabs.length];
+          var next = roleButtons[(i + (e.key === "ArrowRight" ? 1 : roleButtons.length - 1)) % roleButtons.length];
           select(next, true);
         }
       });
     });
-    var startId = "tab-" + (location.hash.slice(1) || "program");
-    var start = document.getElementById(startId) || tabs[0];
+    var startKey = location.hash.slice(1) === "personal" ? "personal" : "program";
+    var start = roleButtons.filter(function (b) { return roleKey(b) === startKey; })[0] || roleButtons[0];
     select(start);
   })();
 </script>
