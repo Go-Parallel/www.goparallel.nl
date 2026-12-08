@@ -246,45 +246,59 @@
   <div class="gp-blocks">
 
   <!-- IN ÉÉN WEEK -->
-  <section class="gp-probleem">
-    <div class="gp-probleem-l">
-      <h2>Vier trainingen, twee tentamens<br class="gp-br-desk"> en een uitwedstrijd in één week.</h2>
-      <p>Zo ziet de agenda van veel (top)sport-studenten eruit. Daar maken we samen één planning van.</p>
-    </div>
-    <div class="gp-probleem-r">
-      <figure class="gp-week">
-        <figcaption><strong>Voorbeeldweek</strong><span>zo ziet een duale planning eruit</span></figcaption>
-        <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:8px">
-          <div class="gp-week-day">Ma</div>
-          <div class="gp-week-day">Di</div>
-          <div class="gp-week-day">Wo</div>
-          <div class="gp-week-day">Do</div>
-          <div class="gp-week-day">Vr</div>
-
-          <div class="gp-week-cell gp-week-studie">College&nbsp;9–13</div>
-          <div class="gp-week-cell gp-week-training">Ochtend&shy;training</div>
-          <div class="gp-week-cell gp-week-studie">Werk&shy;college</div>
-          <div class="gp-week-cell gp-week-studie">Studeren</div>
-          <div class="gp-week-cell gp-week-studie">Project&shy;groep</div>
-
-          <div class="gp-week-cell gp-week-studie">Huiswerk</div>
-          <div class="gp-week-cell gp-week-studie">Tentamen</div>
-          <div class="gp-week-cell gp-week-training">Team&shy;training</div>
-          <div class="gp-week-cell gp-week-training">Fysio&shy;therapie</div>
-          <div class="gp-week-cell gp-week-rust">Reistijd</div>
-
-          <div class="gp-week-cell gp-week-training">Avond&shy;training</div>
-          <div class="gp-week-cell gp-week-rust">Herstel</div>
-          <div class="gp-week-cell gp-week-rust">Vrije avond</div>
-          <div class="gp-week-cell gp-week-training">Training</div>
-          <div class="gp-week-cell gp-week-training">Wedstrijd</div>
+  <section class="gp-app" aria-labelledby="gp-app-title">
+  <style>
+    .gp-app{--gp-brown:#9C6634;--gp-gold:#F3C877;--gp-gold-line:#E6C27C;--gp-s:#A30F13;--gp-t:#4E0A11;--gp-v:#F0D49A;--gp-ink:#3A1A14;--gp-muted:#E6D7B8;
+      max-width:1395px;margin:56px auto;padding:0 16px;font-family:'Hanken Grotesk',system-ui,sans-serif;box-sizing:border-box}
+    .gp-app *,.gp-app *::before,.gp-app *::after{box-sizing:border-box}
+    :where(.gp-app) :where(h2,h3,p){margin:0}
+    .gp-app__box{position:relative;text-align:center;background:var(--gp-brown);border:1px solid var(--gp-gold-line);padding:64px 56px 56px;color:#FFF6E8;overflow:hidden;isolation:isolate}
+    .gp-app__box::before{content:"";position:absolute;z-index:0;right:-140px;top:30%;width:680px;height:680px;transform:translateY(-50%);border-radius:50%;
+      background:radial-gradient(circle,rgba(243,200,119,.26),transparent 62%)}
+    .gp-app__title{position:relative;z-index:1;font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(30px,3.4vw,44px);line-height:1.14;color:var(--gp-gold);max-width:26ch;margin:0 auto 14px}
+    .gp-app__lead{position:relative;z-index:1;font-size:17px;line-height:1.6;max-width:42ch;margin:0 auto}
+    .gp-app__stage{position:relative;z-index:1;display:flex;justify-content:center;padding-top:36px}
+    .gp-app__panel{width:100%;max-width:640px;border:1px solid var(--gp-gold-line);border-radius:14px;padding:24px 24px 20px;background:rgba(255,246,232,.06);text-align:left}
+    .gp-app__panel h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:22px;line-height:1;color:var(--gp-gold)}
+    .gp-app__sub{font-size:13px;color:var(--gp-muted);margin-top:6px;padding-bottom:12px;margin-bottom:14px;border-bottom:1px solid var(--gp-gold-line)}
+    .gp-app__days,.gp-app__grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px}
+    .gp-app__days span{text-align:center;font-size:10px;font-weight:600;letter-spacing:.12em;color:var(--gp-muted);margin-bottom:7px}
+    .gp-app__grid{grid-auto-rows:minmax(52px,auto)}
+    .gp-app__c{border-radius:7px;display:flex;align-items:center;justify-content:center;text-align:center;padding:3px 2px;font-size:9.5px;font-weight:600;line-height:1.2;color:#fff;transition:transform .2s}
+    .gp-app__c:hover{transform:translateY(-2px)}
+    .gp-app__c--s{background:var(--gp-s)}.gp-app__c--t{background:var(--gp-t)}.gp-app__c--v{background:var(--gp-v);color:var(--gp-ink)}
+    .gp-app__legend{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;font-size:11px;color:var(--gp-muted)}
+    .gp-app__legend span{display:inline-flex;align-items:center;gap:6px}.gp-app__legend i{width:9px;height:9px;border-radius:3px}
+    @media (max-width:900px){.gp-app{margin:32px auto}.gp-app__box{padding:48px 24px 40px}}
+    @media (max-width:400px){.gp-app__c{font-size:8.5px}}
+  </style>
+    <div class="gp-app__box">
+      <h2 class="gp-app__title" id="gp-app-title">Vier trainingen, twee tentamens en een uitwedstrijd in één week.</h2>
+      <p class="gp-app__lead">Herkenbaar? Zo ziet de week van veel (top)sport-studenten eruit. Samen maken we er één planning van die past bij sport én studie.</p>
+      <div class="gp-app__stage">
+        <div class="gp-app__panel" aria-label="Voorbeeldweek van een duale planning">
+          <h3>Voorbeeldweek</h3><p class="gp-app__sub">zo ziet een duale planning eruit</p>
+          <div class="gp-app__days" aria-hidden="true"><span>MA</span><span>DI</span><span>WO</span><span>DO</span><span>VR</span></div>
+          <div class="gp-app__grid">
+            <div class="gp-app__c gp-app__c--s">College<br>9–13</div>
+            <div class="gp-app__c gp-app__c--t">Ochtend&shy;training</div>
+            <div class="gp-app__c gp-app__c--s">Werk&shy;college</div>
+            <div class="gp-app__c gp-app__c--s">Studeren</div>
+            <div class="gp-app__c gp-app__c--s">Project&shy;groep</div>
+            <div class="gp-app__c gp-app__c--s">Huiswerk</div>
+            <div class="gp-app__c gp-app__c--s">Tentamen</div>
+            <div class="gp-app__c gp-app__c--t">Team&shy;training</div>
+            <div class="gp-app__c gp-app__c--t">Fysio&shy;therapie</div>
+            <div class="gp-app__c gp-app__c--v">Reistijd</div>
+            <div class="gp-app__c gp-app__c--t">Avond&shy;training</div>
+            <div class="gp-app__c gp-app__c--v">Herstel</div>
+            <div class="gp-app__c gp-app__c--v">Vrije avond</div>
+            <div class="gp-app__c gp-app__c--t">Training</div>
+            <div class="gp-app__c gp-app__c--t">Wedstrijd</div>
+          </div>
+          <div class="gp-app__legend"><span><i class="gp-app__c--s"></i>Studie</span><span><i class="gp-app__c--t"></i>Training en wedstrijd</span><span><i class="gp-app__c--v"></i>Vrij en herstel</span></div>
         </div>
-        <div class="gp-week-legend-row">
-          <span class="gp-week-legend"><i class="gp-week-studie"></i>Studie</span>
-          <span class="gp-week-legend"><i class="gp-week-training"></i>Training en wedstrijd</span>
-          <span class="gp-week-legend"><i class="gp-week-rust"></i>Vrij en herstel</span>
-        </div>
-      </figure>
+      </div>
     </div>
   </section>
 
