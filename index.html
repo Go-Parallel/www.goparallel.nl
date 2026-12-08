@@ -99,6 +99,7 @@
     .gp-footer-inner{flex-direction:column;justify-content:center;text-align:center;padding:24px 0;gap:8px !important;}
     .gp-footer-meta{flex-direction:column;gap:6px;text-align:center;}
     .gp-voorwie-intro{font-size:16.5px !important;}
+    .gp-probleem-r{order:-1;}
   }
 
   /* Zwevende kop-kaart die over de rand van de hero heen zweeft. */
@@ -122,6 +123,7 @@
   .gp-probleem-l{background:#AD6227;clip-path:polygon(0 0,100% 0,88% 100%,0 100%);padding:clamp(36px,6vw,72px) clamp(20px,5vw,64px);display:flex;flex-direction:column;justify-content:center;box-sizing:border-box;}
   .gp-probleem-l h2{margin:0;font-family:var(--font-display);font-weight:500;color:#FFD27A;font-size:clamp(26px,3vw,36px);line-height:1.2;}
   .gp-probleem-l p{margin:40px 0 0;font-size:18px;line-height:1.5;color:#fff;max-width:520px;}
+  .gp-probleem-accent{color:#FFD27A;font-weight:700;}
   .gp-probleem-r{padding:clamp(28px,5vw,56px) clamp(20px,4vw,48px);display:flex;align-items:center;box-sizing:border-box;}
   .gp-week{margin:0;width:100%;background:#FBE3B0;border:1px solid #E9C27A;border-radius:14px;padding:22px;box-sizing:border-box;}
   .gp-week figcaption{display:flex;flex-direction:column;align-items:center;text-align:center;gap:2px;padding-bottom:14px;margin-bottom:20px;border-bottom:1px solid #E9C27A;}
@@ -158,6 +160,8 @@
   .gp-vw-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:14px;}
   .gp-vw-card{background:var(--paper);border:0;padding:22px 20px;box-sizing:border-box;}
   .gp-vw-panel .gp-vw-card{border-top:0;}
+  .gp-vw-card.gp-vw-cta{background:#E8A94E;border:2px solid var(--bordeaux-deep);display:flex;flex-direction:column;justify-content:center;}
+  .gp-vw-card.gp-vw-cta a{display:inline-block;margin-top:10px;font-weight:700;font-size:14.5px;color:var(--ink);text-decoration:underline;}
   .gp-vw-card strong{display:block;font-family:var(--font-display);font-weight:600;font-size:21px;line-height:1.2;color:var(--ink);}
   .gp-vw-card span{display:block;font-size:14.5px;line-height:1.5;color:var(--ink-2);margin-top:8px;}
   @media (max-width:700px){
@@ -253,7 +257,9 @@
   <section class="gp-probleem">
     <div class="gp-probleem-l">
       <h2>Vier trainingen, twee tentamens<br class="gp-br-desk"> en een uitwedstrijd in één week.</h2>
-      <p>Zo ziet de agenda van veel (top)sport-studenten eruit. Ik help je daar één planning van te maken, samen met je school en je sportclub, zodat je niet hoeft te kiezen.</p>
+      <p>Zo ziet de agenda van veel (top)sport-studenten eruit. Daar maken we samen één planning van.</p>
+      <p>Met <span class="gp-probleem-accent">Parallel Personal</span> krijg je persoonlijke begeleiding en een praktische planning voor sport en studie. Ook als je twijfelt, uit een selectie valt, geblesseerd raakt of stopt.</p>
+      <p>Met <span class="gp-probleem-accent">Parallel Program</span> ondersteun ik scholen, bonden en clubs: ik begeleid jullie talenten persoonlijk en maak één planning voor sporter, school en club, van de dagelijkse afstemming tot nazorg rond selectie en stoppen.</p>
     </div>
     <div class="gp-probleem-r">
       <figure class="gp-week">
@@ -315,6 +321,7 @@
           <div class="gp-vw-card"><strong>Net gestopt</strong><span>Eerst voelt stoppen als vrijheid, maar al snel komt de twijfel: was dit wel de juiste keuze? We bouwen samen een nieuw weekritme en kijken naar studie en werk.</span></div>
           <div class="gp-vw-card"><strong>Geblesseerd</strong><span>Je staat al maanden aan de kant en weet niet of je terugkomt. We maken een plan voor je herstel én een plan B, zodat je niet alles op één kaart zet.</span></div>
           <div class="gp-vw-card"><strong>All-in</strong><span>Topsportschool, intern wonen, een vakkenpakket rond je sport. Juist dan is het slim om te weten wat je doet als het anders loopt.</span></div>
+          <div class="gp-vw-card gp-vw-cta"><strong>Jouw situatie, al dan niet hierboven?</strong><span>Of je situatie hierboven staat of net anders is: een vrijblijvende kennismaking is altijd mogelijk.</span><a href="contact.html">Plan een kennismaking →</a></div>
         </div>
       </div>
 
