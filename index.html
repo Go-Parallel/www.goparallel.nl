@@ -3,6 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parallel — Duale carrièrebegeleiding voor (top)sporters</title>
+<meta name="description" content="Parallel begeleidt (top)sporters in sport, studie en loopbaan tegelijk: sport én studie, parallel begeleid.">
+<link rel="canonical" href="https://www.goparallel.nl/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Go Parallel">
+<meta property="og:title" content="Parallel — Duale carrièrebegeleiding voor (top)sporters">
+<meta property="og:description" content="Parallel begeleidt (top)sporters in sport, studie en loopbaan tegelijk: sport én studie, parallel begeleid.">
+<meta property="og:url" content="https://www.goparallel.nl/">
+<meta name="twitter:card" content="summary">
 <script src="./support.js?v=fc0c027685"></script>
 </head>
 <body>
@@ -89,6 +98,18 @@
     #top{min-height:320px !important;}
     .gp-footer-inner{flex-direction:column;justify-content:center;text-align:center;padding:24px 0;gap:8px !important;}
     .gp-footer-meta{flex-direction:column;gap:6px;text-align:center;}
+  }
+
+  /* Zwevende kop-kaart die over de rand van de hero heen zweeft. */
+  .gp-headline-wrap{position:relative;z-index:5;max-width:1000px;margin:-56px auto 0;padding:0 20px;}
+  .gp-headline-card{background:var(--paper);border-radius:24px;padding:36px 40px;box-shadow:0 24px 60px -20px rgba(0,0,0,.35);display:grid;grid-template-columns:1.2fr auto 1fr;gap:32px;align-items:center;}
+  .gp-headline-text{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px;font-family:var(--font-display);font-weight:600;font-size:clamp(22px,2.8vw,32px);line-height:1.12;color:var(--bordeaux-deep);}
+  .gp-headline-divider{width:1px;align-self:stretch;background:var(--gold);}
+  .gp-headline-sub{font-family:var(--font-display);font-style:italic;font-size:clamp(16px,1.6vw,18px);color:var(--ink-2);}
+  @media (max-width:700px){
+    .gp-headline-wrap{margin-top:-32px;}
+    .gp-headline-card{grid-template-columns:1fr;gap:16px;padding:28px 24px;}
+    .gp-headline-divider{display:none;}
   }
 
   /* "In één week" — probleemsectie met diagonale split en voorbeeldweek. */
@@ -209,6 +230,14 @@
     </div>
     <div style="position:relative;z-index:3;font-family:var(--font-script);font-size:clamp(48px,7vw,96px);line-height:0.85;margin-top:14px;color:var(--gold)"><span style="font-family:'Birthstone',cursive;font-size:1.11em;line-height:0">G</span><span style="margin-left:-.04em;margin-right:.1em">o</span>Para<span style="color:#FFF1CE">ll</span>el</div>
     <h1 style="position:relative;z-index:3;margin:10px 0 0;font-family:var(--font-display);font-weight:500;font-size:clamp(15px,4.6vw,26px);line-height:1.15;white-space:nowrap">Sport én studie, parallel begeleid.</h1>
+  </div>
+
+  <div class="gp-headline-wrap">
+    <div class="gp-headline-card">
+      <div class="gp-headline-text"><span>Twee carrières.</span><span>Eén plan.</span></div>
+      <div class="gp-headline-divider"></div>
+      <div class="gp-headline-sub">Geen keuze meer tussen je tentamen en je toernooi.</div>
+    </div>
   </div>
 
   <div class="gp-blocks">
