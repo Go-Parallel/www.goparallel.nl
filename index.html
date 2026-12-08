@@ -138,7 +138,6 @@
   /* "Voor wie" — twee routes (Parallel Personal / Parallel Program). */
   .gp-vw-routes{margin-top:16px;}
   .gp-vw-intro{font-family:'Hanken Grotesk',sans-serif;font-size:17px;line-height:1.6;color:var(--ink-2);max-width:700px;}
-  .gp-vw-accent{color:var(--bordeaux);font-weight:700;}
   .gp-vw-tabs{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:24px;}
   .gp-vw-tab{font:inherit;text-align:left;cursor:pointer;display:block;width:100%;padding:22px 26px;min-height:44px;box-sizing:border-box;border-radius:0;background:#FAEFD8;border:1px solid #DCC9A6;border-bottom:0;}
   .gp-vw-tab strong{display:block;font-family:var(--font-display);font-weight:600;font-size:38px;line-height:1.1;color:var(--ink);}
@@ -163,7 +162,7 @@
   .gp-vw-cta-row{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-top:24px;}
   .gp-vw-cta-link{font-family:'Hanken Grotesk',sans-serif;font-size:14.5px;font-weight:600;color:var(--gold);text-decoration:underline;text-underline-offset:3px;}
   .gp-vw-cta-link:hover{color:var(--gold-soft);}
-  .gp-vw-cta-btn{font-family:'Hanken Grotesk',sans-serif;font-size:14.5px;font-weight:700;color:var(--ink);background:var(--gold-deep);border-radius:999px;padding:12px 26px;min-height:44px;box-sizing:border-box;display:inline-flex;align-items:center;text-decoration:none;}
+  .gp-vw-cta-btn{font-family:'Hanken Grotesk',sans-serif;font-size:14.5px;font-weight:700;color:var(--ink);background:var(--gold-deep);border-radius:999px;padding:12px 26px;min-height:44px;box-sizing:border-box;display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap;}
   @media (max-width:700px){
     .gp-vw-tabs{gap:0;}
     .gp-vw-tab{padding:24px 14px;}
@@ -252,30 +251,48 @@
       max-width:1395px;margin:56px auto;padding:0 16px;font-family:'Hanken Grotesk',system-ui,sans-serif;box-sizing:border-box}
     .gp-app *,.gp-app *::before,.gp-app *::after{box-sizing:border-box}
     :where(.gp-app) :where(h2,h3,p){margin:0}
-    .gp-app__box{position:relative;text-align:center;background:var(--gp-brown);border:1px solid var(--gp-gold-line);padding:64px 56px 56px;color:#FFF6E8;overflow:hidden;isolation:isolate}
+    .gp-app__box{position:relative;text-align:center;background:linear-gradient(160deg,#B4813F 0%,var(--gp-brown) 52%,#845C2C 100%);border:1px solid var(--gp-gold-line);padding:64px 56px 56px;color:#FFF6E8;overflow:hidden;isolation:isolate}
     .gp-app__box::before{content:"";position:absolute;z-index:0;right:-140px;top:30%;width:680px;height:680px;transform:translateY(-50%);border-radius:50%;
-      background:radial-gradient(circle,rgba(243,200,119,.26),transparent 62%)}
+      background:radial-gradient(circle,rgba(243,200,119,.32),transparent 62%)}
+    .gp-app__box::after{content:"";position:absolute;z-index:0;left:-160px;bottom:-140px;width:520px;height:520px;border-radius:50%;
+      background:radial-gradient(circle,rgba(163,15,19,.26),transparent 65%)}
+    .gp-app__eyebrow{position:relative;z-index:1;display:flex;align-items:center;justify-content:center;gap:12px;margin-bottom:18px}
+    .gp-app__eyebrow span{width:26px;height:2px;background:var(--gp-gold);border-radius:2px}
+    .gp-app__eyebrow em{font-style:normal;font-family:'Hanken Grotesk',sans-serif;font-weight:600;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--gp-gold)}
     .gp-app__title{position:relative;z-index:1;font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(30px,3.4vw,44px);line-height:1.14;color:var(--gp-gold);max-width:26ch;margin:0 auto 14px}
     .gp-app__lead{position:relative;z-index:1;font-size:17px;line-height:1.6;max-width:42ch;margin:0 auto}
     .gp-app__stage{position:relative;z-index:1;display:flex;justify-content:center;padding-top:36px}
-    .gp-app__panel{width:100%;max-width:640px;border:1px solid var(--gp-gold-line);border-radius:14px;padding:24px 24px 20px;background:rgba(255,246,232,.06);text-align:left}
+    .gp-app__panel{position:relative;width:100%;max-width:640px;border:1px solid var(--gp-gold-line);border-radius:14px;padding:26px 24px 20px;overflow:hidden;
+      background:linear-gradient(160deg,rgba(255,246,232,.12),rgba(255,246,232,.04));box-shadow:0 24px 48px -20px rgba(20,8,2,.5);text-align:left}
+    .gp-app__panel::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--gp-s),var(--gp-gold),var(--gp-t))}
     .gp-app__panel h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:22px;line-height:1;color:var(--gp-gold)}
     .gp-app__sub{font-size:13px;color:var(--gp-muted);margin-top:6px;padding-bottom:12px;margin-bottom:14px;border-bottom:1px solid var(--gp-gold-line)}
     .gp-app__days,.gp-app__grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px}
     .gp-app__days span{text-align:center;font-size:10px;font-weight:600;letter-spacing:.12em;color:var(--gp-muted);margin-bottom:7px}
     .gp-app__grid{grid-auto-rows:minmax(52px,auto)}
-    .gp-app__c{border-radius:7px;display:flex;align-items:center;justify-content:center;text-align:center;padding:3px 2px;font-size:9.5px;font-weight:600;line-height:1.2;color:#fff;transition:transform .2s}
+    .gp-app__c{border-radius:7px;display:flex;align-items:center;justify-content:center;text-align:center;padding:3px 2px;font-size:9.5px;font-weight:600;line-height:1.2;color:#fff;box-shadow:0 4px 10px -3px rgba(20,8,2,.4);transition:transform .2s}
     .gp-app__c:hover{transform:translateY(-2px)}
-    .gp-app__c--s{background:var(--gp-s)}.gp-app__c--t{background:var(--gp-t)}.gp-app__c--v{background:var(--gp-v);color:var(--gp-ink)}
+    .gp-app__c--s{background:var(--gp-s)}.gp-app__c--t{background:var(--gp-t)}.gp-app__c--v{background:var(--gp-v);color:var(--gp-ink);box-shadow:0 4px 10px -3px rgba(20,8,2,.22)}
     .gp-app__legend{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;font-size:11px;color:var(--gp-muted)}
     .gp-app__legend span{display:inline-flex;align-items:center;gap:6px}.gp-app__legend i{width:9px;height:9px;border-radius:3px}
+    .gp-app__chip{position:absolute;z-index:2;background:#FFF6E8;color:var(--gp-ink);font-size:13px;font-weight:600;padding:9px 14px;border-radius:14px;white-space:nowrap;
+      box-shadow:0 14px 28px -14px rgba(20,4,2,.7);display:flex;align-items:center;gap:8px;animation:gpFloat 5s ease-in-out infinite}
+    .gp-app__chip i{width:10px;height:10px;border-radius:3px}
+    .gp-app__chip--1{left:calc(50% - 490px);top:48px}
+    .gp-app__chip--2{left:calc(50% + 340px);top:140px;animation-delay:-2.6s}
+    @keyframes gpFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+    @media (prefers-reduced-motion:reduce){.gp-app__chip{animation:none}}
+    @media (max-width:1100px){.gp-app__chip{display:none}}
     @media (max-width:900px){.gp-app{margin:32px auto}.gp-app__box{padding:48px 24px 40px}}
     @media (max-width:400px){.gp-app__c{font-size:8.5px}}
   </style>
     <div class="gp-app__box">
+      <div class="gp-app__eyebrow"><span></span><em>In één week</em><span></span></div>
       <h2 class="gp-app__title" id="gp-app-title">Vier trainingen, twee tentamens en een uitwedstrijd in één week.</h2>
       <p class="gp-app__lead">Herkenbaar? Zo ziet de week van veel (top)sport-studenten eruit. Samen maken we er één planning van die past bij sport én studie.</p>
       <div class="gp-app__stage">
+        <div class="gp-app__chip gp-app__chip--1"><i class="gp-app__c--s"></i>Tentamen di 9:00</div>
+        <div class="gp-app__chip gp-app__chip--2"><i class="gp-app__c--v"></i>Herstel ingepland</div>
         <div class="gp-app__panel" aria-label="Voorbeeldweek van een duale planning">
           <h3>Voorbeeldweek</h3><p class="gp-app__sub">zo ziet een duale planning eruit</p>
           <div class="gp-app__days" aria-hidden="true"><span>MA</span><span>DI</span><span>WO</span><span>DO</span><span>VR</span></div>
@@ -307,8 +324,7 @@
     <div style="display:flex;align-items:center;justify-content:center;gap:12px"><span style="width:28px;height:2px;background:var(--gold);border-radius:2px"></span><span class="gp-eyebrow" style="color:var(--gold-deep)">Voor wie</span></div>
 
     <div class="gp-vw-routes">
-      <p class="gp-vw-intro">Met <span class="gp-vw-accent">Parallel Personal</span> krijg je persoonlijke begeleiding en een praktische planning voor sport en studie. Ook als je twijfelt, uit een selectie valt, geblesseerd raakt of stopt.</p>
-      <p class="gp-vw-intro" style="margin-top:16px">Met <span class="gp-vw-accent">Parallel Program</span> ondersteun ik scholen, bonden en clubs: ik begeleid jullie talenten persoonlijk en maak één planning voor sporter, school en club, van de dagelijkse afstemming tot nazorg rond selectie en stoppen.</p>
+      <p class="gp-vw-intro">GoParallel werkt via twee routes: rechtstreeks met de sporter en zijn ouders, of via de school, bond of club waar de sporter traint en studeert.</p>
       <div class="gp-vw-tabs" role="tablist" aria-label="Route">
         <button type="button" class="gp-vw-tab" role="tab" id="vw-tab-personal" aria-controls="vw-panel-personal" aria-selected="true">
           <strong>Parallel Personal</strong><small>Persoonlijke gesprekken voor (top)sporters</small>
@@ -420,7 +436,7 @@
   <div style="background:var(--bordeaux-darker);padding:0 48px;border-top:1px solid rgba(253,177,58,.22)">
     <div class="gp-footer-inner" style="max-width:1080px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:0;padding:12px 0;flex-wrap:wrap">
       <a href="privacyverklaring.html" style="font-size:13px;color:rgba(255,255,255,.75);text-decoration:underline">Privacyverklaring</a>
-      <span style="font-size:13px;color:rgba(255,255,255,.55);margin-left:auto">© 2026 GoParallel — Remke Hekers</span>
+      <span style="font-size:13px;color:rgba(255,255,255,.55);margin-left:auto;grid-column:3">© 2026 GoParallel — Remke Hekers</span>
     </div>
   </div>
 
