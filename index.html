@@ -154,8 +154,7 @@
   .gp-vw-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:14px;}
   .gp-vw-card{background:var(--paper);border:0;padding:22px 20px;box-sizing:border-box;}
   .gp-vw-panel .gp-vw-card{border-top:0;}
-  .gp-vw-card.gp-vw-cta{background:#E8A94E;border:2px solid var(--bordeaux-deep);display:flex;flex-direction:column;justify-content:center;}
-  .gp-vw-card.gp-vw-cta a{display:inline-block;margin-top:10px;font-weight:700;font-size:14.5px;color:var(--ink);text-decoration:underline;}
+  .gp-vw-card.gp-vw-cta{background:#E8A94E;border:2px solid var(--bordeaux-deep);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:10px;}
   .gp-vw-card strong{display:block;font-family:var(--font-display);font-weight:600;font-size:21px;line-height:1.2;color:var(--ink);}
   .gp-vw-card span{display:block;font-size:14.5px;line-height:1.5;color:var(--ink-2);margin-top:8px;}
   @media (max-width:700px){
@@ -304,7 +303,10 @@
           <div class="gp-vw-card"><strong>Net gestopt</strong><span>Eerst voelt stoppen als vrijheid, maar al snel komt de twijfel: was dit wel de juiste keuze? We bouwen samen een nieuw weekritme en kijken naar studie en werk.</span></div>
           <div class="gp-vw-card"><strong>Geblesseerd</strong><span>Je staat al maanden aan de kant en weet niet of je terugkomt. We maken een plan voor je herstel én een plan B, zodat je niet alles op één kaart zet.</span></div>
           <div class="gp-vw-card"><strong>All-in</strong><span>Topsportschool, intern wonen, een vakkenpakket rond je sport. Juist dan is het slim om te weten wat je doet als het anders loopt.</span></div>
-          <div class="gp-vw-card gp-vw-cta"><strong>Jouw situatie, al dan niet hierboven?</strong><span>Of je situatie hierboven staat of net anders is: een vrijblijvende kennismaking is altijd mogelijk.</span><a href="contact.html">Plan een kennismaking →</a></div>
+          <div class="gp-vw-card gp-vw-cta">
+            <a href="contact.html" class="gp-btn" style="background:var(--bordeaux-deep);color:var(--gold);border-color:var(--bordeaux-deep)">Plan een kennismaking</a>
+            <a href="trajecten.html" class="gp-btn" style="background:transparent;color:var(--ink);border-color:var(--bordeaux-deep)">Bekijk de trajecten</a>
+          </div>
         </div>
       </div>
 
