@@ -102,13 +102,16 @@
 
   /* Zwevende kop-kaart die over de rand van de hero heen zweeft. */
   .gp-headline-wrap{position:relative;z-index:5;max-width:760px;margin:-56px auto 0;padding:0 20px;}
-  .gp-headline-card{background:var(--paper);border-radius:24px;padding:36px 40px;box-shadow:0 24px 60px -20px rgba(0,0,0,.35);display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px;}
-  .gp-headline-text{display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;gap:10px;font-family:var(--font-display);font-weight:600;font-size:clamp(22px,2.8vw,32px);line-height:1.12;color:var(--bordeaux-deep);}
-  .gp-headline-divider{display:none;}
-  .gp-headline-sub{font-family:var(--font-display);font-style:italic;font-size:clamp(16px,1.6vw,18px);color:var(--ink-2);}
-  @media (max-width:700px){
+  .gp-headline-card{background:var(--paper);border-radius:24px;padding:28px 28px;box-shadow:0 24px 60px -20px rgba(0,0,0,.35);display:flex;flex-direction:row;flex-wrap:nowrap;align-items:center;justify-content:center;gap:18px;}
+  .gp-headline-text{display:flex;flex-wrap:nowrap;justify-content:center;align-items:baseline;gap:8px;font-family:var(--font-display);font-weight:600;font-size:clamp(17px,2.8vw,32px);line-height:1.12;color:var(--bordeaux-deep);white-space:nowrap;flex:none;}
+  .gp-headline-divider{display:block;width:1px;height:44px;background:var(--gold);flex:none;}
+  .gp-headline-sub{font-family:var(--font-display);font-style:italic;font-size:clamp(10.5px,1.6vw,18px);color:var(--ink-2);text-align:left;white-space:nowrap;}
+  @media (max-width:420px){
     .gp-headline-wrap{margin-top:-32px;}
-    .gp-headline-card{padding:28px 24px;}
+    .gp-headline-card{padding:24px 20px;flex-direction:column;text-align:center;}
+    .gp-headline-text{white-space:normal;}
+    .gp-headline-sub{white-space:normal;text-align:center;}
+    .gp-headline-divider{width:44px;height:1px;}
   }
 
   /* "In één week" — probleemsectie met diagonale split en voorbeeldweek. */
