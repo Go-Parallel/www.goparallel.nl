@@ -61,6 +61,14 @@
   .gp-offer-col-label{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);font-weight:600;}
   .gp-offer-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:28px;}
   .gp-offer-placeholder{color:var(--ink-3);font-style:italic;}
+  .gp-program-trajects{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:stretch;}
+  .gp-program-trajects > .gp-block{border:1px solid var(--line);border-radius:20px;padding:28px;margin:0;display:flex;flex-direction:column;}
+  .gp-program-trajects .gp-offer-cols{grid-template-columns:1fr;}
+  .gp-program-badge-row{margin-top:auto;padding-top:22px;}
+  .gp-program-price-row{margin:22px -28px 0;padding:16px 28px;background:var(--bordeaux-deep);display:flex;align-items:baseline;justify-content:space-between;}
+  @media (max-width:1024px){
+    .gp-program-trajects{grid-template-columns:1fr;}
+  }
 
   @media (max-width:900px){
     .gp-navlinks{display:none;}
@@ -151,146 +159,113 @@
   <!-- PANEL: PARALLEL PROGRAM -->
   <div id="panel-program" class="gp-tabpanel" role="tabpanel" aria-labelledby="tab-program">
 
-    <div class="gp-program-head-row" style="display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:32px">
-      <div>
-        <h2 style="font-family:var(--font-display);font-weight:600;font-size:clamp(32px,5vw,56px);line-height:1.08;margin-top:10px;color:#fff">Parallel Program</h2>
-      </div>
-      <p style="font-size:15.5px;line-height:1.6;color:rgba(255,255,255,.85);max-width:380px;margin:0">Voor scholen en sportclubs die hun (top)sport-studenten willen ondersteunen. Elk traject geeft 12 maanden toegang tot het platform.</p>
+    <div class="gp-program-head-row">
+      <h2 style="font-family:var(--font-display);font-weight:600;font-size:clamp(32px,5vw,56px);line-height:1.08;margin-top:10px;color:#fff">Parallel Program</h2>
+      <p style="font-size:15.5px;line-height:1.6;color:rgba(255,255,255,.85);max-width:560px;margin:16px 0 0">Voor scholen en sportclubs die hun (top)sport-studenten willen ondersteunen. Elk traject geeft 12 maanden toegang tot het platform.</p>
     </div>
 
+    <div class="gp-program-trajects">
     <!-- TRAJECT 1 -->
-    <div class="gp-block" style="border:0">
-      <div class="gp-offer-headrow">
-        <div>
-          <div class="gp-eyebrow" style="color:#A30F13;font-size:11.5px">Parallel Program · Traject 1 · Intensiteit laag</div>
-          <h3 style="font-family:var(--font-display);font-weight:600;font-size:34px;margin-top:10px;color:var(--bordeaux-deep)">Online platform</h3>
-        </div>
-        <div class="gp-offer-tarief">
-          <div style="font-size:11.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3)">Tarief</div>
-          <div style="font-family:var(--font-display);font-size:44px;font-weight:600;color:#6E0F18;margin-top:2px">€ 8,99 p.m.</div>
-        </div>
-      </div>
+    <div class="gp-block">
+      <h3 style="font-family:var(--font-display);font-weight:600;font-size:28px;margin-top:0;color:var(--bordeaux-deep)">Online platform</h3>
 
-      <div class="gp-offer-cols">
-        <div>
-          <div class="gp-offer-col-label">Voor de leerling</div>
-          <ul class="gp-check" style="margin-top:12px">
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"></path></svg><span style="font-size:14px;color:var(--ink-2)">12 maanden toegang tot het platform</span></li>
-          </ul>
-        </div>
-        <div>
-          <div class="gp-offer-col-label">Voor de school</div>
-          <ul class="gp-check" style="margin-top:12px">
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"></path></svg><span style="font-size:14px;color:var(--ink-2)">Direct toepasbaar binnen bestaande begeleiding</span></li>
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"></path></svg><span style="font-size:14px;color:var(--ink-2)">Versterkt structuur en zelfstandigheid</span></li>
-          </ul>
-        </div>
-        <div>
-          <div class="gp-offer-col-label">Voor de sportclub</div>
-          <ul class="gp-check" style="margin-top:12px">
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"></path></svg><span style="font-size:14px;color:var(--ink-2)">Inzicht in planning en belasting van de (top)sport-student</span></li>
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"></path></svg><span style="font-size:14px;color:var(--ink-2)">Ondersteunt communicatie met school en (top)sport-student</span></li>
-          </ul>
-        </div>
-      </div>
+      <div class="gp-offer-col-label" style="margin-top:22px">Voor de leerling</div>
+      <ul class="gp-check" style="margin-top:12px">
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"></path></svg><span style="font-size:14px;color:var(--ink-2)">12 maanden toegang tot het platform</span></li>
+      </ul>
 
-      <div style="margin-top:28px;display:flex;align-items:center;gap:16px;flex-wrap:wrap">
+      <div class="gp-offer-col-label" style="margin-top:20px">Voor de school</div>
+      <ul class="gp-check" style="margin-top:12px">
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"></path></svg><span style="font-size:14px;color:var(--ink-2)">Direct toepasbaar binnen bestaande begeleiding</span></li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"></path></svg><span style="font-size:14px;color:var(--ink-2)">Versterkt structuur en zelfstandigheid</span></li>
+      </ul>
+
+      <div class="gp-offer-col-label" style="margin-top:20px">Voor de sportclub</div>
+      <ul class="gp-check" style="margin-top:12px">
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"></path></svg><span style="font-size:14px;color:var(--ink-2)">Inzicht in planning en belasting van de (top)sport-student</span></li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"></path></svg><span style="font-size:14px;color:var(--ink-2)">Ondersteunt communicatie met school en (top)sport-student</span></li>
+      </ul>
+
+      <div class="gp-program-badge-row">
         <span style="font-size:12px;font-weight:600;padding:7px 14px;border-radius:999px;background:var(--gold-wash);color:var(--gold-deep)">Intensiteit · laag</span>
-        <a href="#contact" class="gp-btn" style="background:var(--bordeaux-deep);color:var(--gold);border:1.5px solid var(--gold);min-height:44px;box-sizing:border-box">Vraag dit traject aan</a>
       </div>
+      <div class="gp-program-price-row">
+        <span style="font-size:11.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)">Tarief</span>
+        <span style="font-family:var(--font-display);font-size:22px;font-weight:600;color:#FFF1CE">€ 8,99 p.m.</span>
+      </div>
+      <a href="#contact" class="gp-btn" style="margin-top:16px;justify-content:center;background:var(--bordeaux-deep);color:var(--gold);border:1.5px solid var(--gold);min-height:44px;box-sizing:border-box">Vraag dit traject aan</a>
     </div>
 
     <!-- TRAJECT 2 -->
-    <div class="gp-block" style="border:0">
-      <div class="gp-offer-headrow">
-        <div>
-          <div class="gp-eyebrow" style="color:#A30F13;font-size:11.5px">Parallel Program · Traject 2 · Intensiteit laag-middel</div>
-          <h3 style="font-family:var(--font-display);font-weight:600;font-size:34px;margin-top:10px;color:var(--bordeaux-deep)">Start-up traject</h3>
-        </div>
-        <div class="gp-offer-tarief">
-          <div style="font-size:11.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3)">Tarief</div>
-          <div style="font-family:var(--font-display);font-size:44px;font-weight:600;color:#6E0F18;margin-top:2px">€ 580,-</div>
-        </div>
-      </div>
+    <div class="gp-block">
+      <h3 style="font-family:var(--font-display);font-weight:600;font-size:28px;margin-top:0;color:var(--bordeaux-deep)">Start-up traject</h3>
 
-      <div class="gp-offer-cols">
-        <div>
-          <div class="gp-offer-col-label">Voor de leerling</div>
-          <ul class="gp-check" style="margin-top:12px">
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"></path></svg><span style="font-size:14px;color:var(--ink-2)">12 maanden toegang tot het platform</span></li>
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"></path></svg><span style="font-size:14px;color:var(--ink-2)">Uitgewerkte duale carrièreplanning</span></li>
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"></path></svg><span style="font-size:14px;color:var(--ink-2)">Afstemming met school en sportclub</span></li>
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"></path></svg><span style="font-size:14px;color:var(--ink-2)">Twee fysieke afspraken (+/- 90 min) voor afstemming met (top)sport-student</span></li>
-          </ul>
-        </div>
-        <div>
-          <div class="gp-offer-col-label">Voor de school</div>
-          <ul class="gp-check" style="margin-top:12px">
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"></path></svg><span style="font-size:14px;color:var(--ink-2)">Direct toepasbaar binnen bestaande begeleiding</span></li>
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"></path></svg><span style="font-size:14px;color:var(--ink-2)">Versterking van bestaande begeleiding</span></li>
-          </ul>
-        </div>
-        <div>
-          <div class="gp-offer-col-label">Voor de sportclub</div>
-          <ul class="gp-check" style="margin-top:12px">
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"></path></svg><span style="font-size:14px;color:var(--ink-2)">Inzicht in belasting en planning van de (top)sport-student</span></li>
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"></path></svg><span style="font-size:14px;color:var(--ink-2)">Betere afstemming tussen sport en studie</span></li>
-          </ul>
-        </div>
-      </div>
+      <div class="gp-offer-col-label" style="margin-top:22px">Voor de leerling</div>
+      <ul class="gp-check" style="margin-top:12px">
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"></path></svg><span style="font-size:14px;color:var(--ink-2)">12 maanden toegang tot het platform</span></li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"></path></svg><span style="font-size:14px;color:var(--ink-2)">Uitgewerkte duale carrièreplanning</span></li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"></path></svg><span style="font-size:14px;color:var(--ink-2)">Afstemming met school en sportclub</span></li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"></path></svg><span style="font-size:14px;color:var(--ink-2)">Twee fysieke afspraken (+/- 90 min) voor afstemming met (top)sport-student</span></li>
+      </ul>
 
-      <div style="margin-top:28px;display:flex;align-items:center;gap:16px;flex-wrap:wrap">
+      <div class="gp-offer-col-label" style="margin-top:20px">Voor de school</div>
+      <ul class="gp-check" style="margin-top:12px">
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"></path></svg><span style="font-size:14px;color:var(--ink-2)">Direct toepasbaar binnen bestaande begeleiding</span></li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"></path></svg><span style="font-size:14px;color:var(--ink-2)">Versterking van bestaande begeleiding</span></li>
+      </ul>
+
+      <div class="gp-offer-col-label" style="margin-top:20px">Voor de sportclub</div>
+      <ul class="gp-check" style="margin-top:12px">
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"></path></svg><span style="font-size:14px;color:var(--ink-2)">Inzicht in belasting en planning van de (top)sport-student</span></li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"></path></svg><span style="font-size:14px;color:var(--ink-2)">Betere afstemming tussen sport en studie</span></li>
+      </ul>
+
+      <div class="gp-program-badge-row">
         <span style="font-size:12px;font-weight:600;padding:7px 14px;border-radius:999px;background:var(--gold);color:var(--bordeaux-deep)">Intensiteit · laag-middel</span>
-        <a href="#contact" class="gp-btn" style="background:var(--bordeaux-deep);color:var(--gold);border:1.5px solid var(--gold);min-height:44px;box-sizing:border-box">Vraag dit traject aan</a>
       </div>
+      <div class="gp-program-price-row">
+        <span style="font-size:11.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)">Tarief</span>
+        <span style="font-family:var(--font-display);font-size:22px;font-weight:600;color:#FFF1CE">€ 580,-</span>
+      </div>
+      <a href="#contact" class="gp-btn" style="margin-top:16px;justify-content:center;background:var(--bordeaux-deep);color:var(--gold);border:1.5px solid var(--gold);min-height:44px;box-sizing:border-box">Vraag dit traject aan</a>
     </div>
 
     <!-- TRAJECT 3 -->
-    <div class="gp-block" style="border:0">
-      <div class="gp-offer-headrow">
-        <div>
-          <div class="gp-eyebrow" style="color:#A30F13;font-size:11.5px">Parallel Program · Traject 3 · Intensiteit hoog</div>
-          <h3 style="font-family:var(--font-display);font-weight:600;font-size:34px;margin-top:10px;color:var(--bordeaux-deep)">Individueel begeleidingstraject</h3>
-        </div>
-        <div class="gp-offer-tarief">
-          <div style="font-size:11.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3)">Tarief</div>
-          <div style="font-family:var(--font-display);font-size:44px;font-weight:600;color:#6E0F18;margin-top:2px">€ 1250,-</div>
-        </div>
-      </div>
+    <div class="gp-block">
+      <h3 style="font-family:var(--font-display);font-weight:600;font-size:28px;margin-top:0;color:var(--bordeaux-deep)">Individueel begeleidingstraject</h3>
 
-      <div class="gp-offer-cols">
-        <div>
-          <div class="gp-offer-col-label">Voor de leerling</div>
-          <ul class="gp-check" style="margin-top:12px">
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"></path></svg><span style="font-size:14px;color:var(--ink-2)">12 maanden toegang tot het platform</span></li>
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"></path></svg><span style="font-size:14px;color:var(--ink-2)">Uitgewerkte duale carrièreplanning</span></li>
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"></path></svg><span style="font-size:14px;color:var(--ink-2)">Afstemming met school en sportclub</span></li>
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"></path></svg><span style="font-size:14px;color:var(--ink-2)">1-op-1 begeleidingstraject van 6 gesprekken met de (top)sport-student</span></li>
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"></path></svg><span style="font-size:14px;color:var(--ink-2)">Ontwikkelen zelfsturingsvaardigheden</span></li>
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"></path></svg><span style="font-size:14px;color:var(--ink-2)">Creëren van lange termijnvisie op loopbaan ná de sport</span></li>
-          </ul>
-        </div>
-        <div>
-          <div class="gp-offer-col-label">Voor de school</div>
-          <ul class="gp-check" style="margin-top:12px">
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"></path></svg><span style="font-size:14px;color:var(--ink-2)">Intensieve ondersteuning bij complexe casussen</span></li>
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"></path></svg><span style="font-size:14px;color:var(--ink-2)">Versterking van bestaande begeleiding</span></li>
-          </ul>
-        </div>
-        <div>
-          <div class="gp-offer-col-label">Voor de sportclub</div>
-          <ul class="gp-check" style="margin-top:12px">
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"></path></svg><span style="font-size:14px;color:var(--ink-2)">Inzicht in belasting en planning van de (top)sport-student</span></li>
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"></path></svg><span style="font-size:14px;color:var(--ink-2)">Betere afstemming tussen sport en studie</span></li>
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"></path></svg><span style="font-size:14px;color:var(--ink-2)">Ondersteuning in lange termijn ontwikkeling van (top)sport-studenten</span></li>
-          </ul>
-        </div>
-      </div>
+      <div class="gp-offer-col-label" style="margin-top:22px">Voor de leerling</div>
+      <ul class="gp-check" style="margin-top:12px">
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"></path></svg><span style="font-size:14px;color:var(--ink-2)">12 maanden toegang tot het platform</span></li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"></path></svg><span style="font-size:14px;color:var(--ink-2)">Uitgewerkte duale carrièreplanning</span></li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"></path></svg><span style="font-size:14px;color:var(--ink-2)">Afstemming met school en sportclub</span></li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"></path></svg><span style="font-size:14px;color:var(--ink-2)">1-op-1 begeleidingstraject van 6 gesprekken met de (top)sport-student</span></li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"></path></svg><span style="font-size:14px;color:var(--ink-2)">Ontwikkelen zelfsturingsvaardigheden</span></li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"></path></svg><span style="font-size:14px;color:var(--ink-2)">Creëren van lange termijnvisie op loopbaan ná de sport</span></li>
+      </ul>
 
-      <div style="margin-top:28px;display:flex;align-items:center;gap:16px;flex-wrap:wrap">
+      <div class="gp-offer-col-label" style="margin-top:20px">Voor de school</div>
+      <ul class="gp-check" style="margin-top:12px">
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"></path></svg><span style="font-size:14px;color:var(--ink-2)">Intensieve ondersteuning bij complexe casussen</span></li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"></path></svg><span style="font-size:14px;color:var(--ink-2)">Versterking van bestaande begeleiding</span></li>
+      </ul>
+
+      <div class="gp-offer-col-label" style="margin-top:20px">Voor de sportclub</div>
+      <ul class="gp-check" style="margin-top:12px">
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"></path></svg><span style="font-size:14px;color:var(--ink-2)">Inzicht in belasting en planning van de (top)sport-student</span></li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"></path></svg><span style="font-size:14px;color:var(--ink-2)">Betere afstemming tussen sport en studie</span></li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"></path></svg><span style="font-size:14px;color:var(--ink-2)">Ondersteuning in lange termijn ontwikkeling van (top)sport-studenten</span></li>
+      </ul>
+
+      <div class="gp-program-badge-row">
         <span style="font-size:12px;font-weight:600;padding:7px 14px;border-radius:999px;background:var(--bordeaux);color:#fff">Intensiteit · hoog</span>
-        <a href="#contact" class="gp-btn" style="background:var(--bordeaux-deep);color:var(--gold);border:1.5px solid var(--gold);min-height:44px;box-sizing:border-box">Vraag dit traject aan</a>
       </div>
+      <div class="gp-program-price-row">
+        <span style="font-size:11.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)">Tarief</span>
+        <span style="font-family:var(--font-display);font-size:22px;font-weight:600;color:#FFF1CE">€ 1250,-</span>
+      </div>
+      <a href="#contact" class="gp-btn" style="margin-top:16px;justify-content:center;background:var(--bordeaux-deep);color:var(--gold);border:1.5px solid var(--gold);min-height:44px;box-sizing:border-box">Vraag dit traject aan</a>
+    </div>
     </div>
 
   </div>
