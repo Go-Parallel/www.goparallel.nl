@@ -3,10 +3,10 @@
    wijziging hier werkt op alle drie door. */
 
 .gp-blocks{
-  padding:clamp(56px,9vw,96px) 16px;
+  padding:clamp(72px,11vw,132px) 16px;
   display:flex;
   flex-direction:column;
-  gap:clamp(56px,9vw,96px);
+  gap:clamp(72px,11vw,132px);
 }
 
 .gp-block{
