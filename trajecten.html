@@ -33,7 +33,7 @@
   .gp-field label{font-size:13px;font-weight:600;color:#5A4A47;display:block;margin-bottom:7px;}
   .gp-field input,.gp-field textarea{font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#2A1A1A;background:#fff;border:1.5px solid #E5D9C8;border-radius:12px;padding:12px 14px;outline:none;width:100%;box-sizing:border-box;}
   .gp-contact-card{width:100%;max-width:460px;justify-self:center;box-sizing:border-box;}
-  #contact .gp-field label{font-size:12px;margin-bottom:3px;}
+  #contact .gp-field label{font-size:12px;margin-bottom:3px;color:var(--bordeaux-deep);}
   #contact .gp-field input,#contact .gp-field textarea{padding:6px 10px;font-size:14px;border-radius:10px;}
 
   /* Tabpanelen: zelfde "tabblad loopt door"-opmaak als op de homepage —
@@ -62,10 +62,12 @@
   .gp-offer-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:28px;}
   .gp-offer-placeholder{color:var(--ink-3);font-style:italic;}
   .gp-program-trajects{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:stretch;}
-  .gp-program-trajects > .gp-block{border:1px solid var(--line);border-radius:20px;padding:28px;margin:0;display:flex;flex-direction:column;}
+  .gp-program-traject{display:flex;flex-direction:column;}
+  .gp-program-traject > .gp-block{flex:1;border:1px solid var(--line);border-radius:20px;padding:28px;margin:0;display:flex;flex-direction:column;}
   .gp-program-trajects .gp-offer-cols{grid-template-columns:1fr;}
   .gp-program-badge-row{margin-top:auto;padding-top:22px;}
-  .gp-program-price-row{margin:22px -28px 0;padding:16px 28px;background:var(--bordeaux-deep);display:flex;align-items:baseline;justify-content:space-between;}
+  .gp-program-price-row{margin:22px -28px -28px;padding:16px 28px;background:var(--bordeaux-deep);border-radius:0 0 20px 20px;display:flex;align-items:baseline;justify-content:space-between;}
+  .gp-program-cta{margin-top:16px;display:flex;justify-content:center;background:var(--gold);color:var(--ink);border:1.5px solid var(--gold);min-height:44px;box-sizing:border-box;}
   @media (max-width:1024px){
     .gp-program-trajects{grid-template-columns:1fr;}
   }
@@ -166,6 +168,7 @@
 
     <div class="gp-program-trajects">
     <!-- TRAJECT 1 -->
+    <div class="gp-program-traject">
     <div class="gp-block">
       <h3 style="font-family:var(--font-display);font-weight:600;font-size:28px;margin-top:0;color:var(--bordeaux-deep)">Online platform</h3>
 
@@ -193,10 +196,12 @@
         <span style="font-size:11.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)">Tarief</span>
         <span style="font-family:var(--font-display);font-size:22px;font-weight:600;color:#FFF1CE">€ 8,99 p.m.</span>
       </div>
-      <a href="#contact" class="gp-btn" style="margin-top:16px;justify-content:center;background:var(--bordeaux-deep);color:var(--gold);border:1.5px solid var(--gold);min-height:44px;box-sizing:border-box">Vraag dit traject aan</a>
+    </div>
+    <a href="#contact" class="gp-btn gp-program-cta">Vraag dit traject aan</a>
     </div>
 
     <!-- TRAJECT 2 -->
+    <div class="gp-program-traject">
     <div class="gp-block">
       <h3 style="font-family:var(--font-display);font-weight:600;font-size:28px;margin-top:0;color:var(--bordeaux-deep)">Start-up traject</h3>
 
@@ -227,10 +232,12 @@
         <span style="font-size:11.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)">Tarief</span>
         <span style="font-family:var(--font-display);font-size:22px;font-weight:600;color:#FFF1CE">€ 580,-</span>
       </div>
-      <a href="#contact" class="gp-btn" style="margin-top:16px;justify-content:center;background:var(--bordeaux-deep);color:var(--gold);border:1.5px solid var(--gold);min-height:44px;box-sizing:border-box">Vraag dit traject aan</a>
+    </div>
+    <a href="#contact" class="gp-btn gp-program-cta">Vraag dit traject aan</a>
     </div>
 
     <!-- TRAJECT 3 -->
+    <div class="gp-program-traject">
     <div class="gp-block">
       <h3 style="font-family:var(--font-display);font-weight:600;font-size:28px;margin-top:0;color:var(--bordeaux-deep)">Individueel begeleidingstraject</h3>
 
@@ -264,7 +271,8 @@
         <span style="font-size:11.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)">Tarief</span>
         <span style="font-family:var(--font-display);font-size:22px;font-weight:600;color:#FFF1CE">€ 1250,-</span>
       </div>
-      <a href="#contact" class="gp-btn" style="margin-top:16px;justify-content:center;background:var(--bordeaux-deep);color:var(--gold);border:1.5px solid var(--gold);min-height:44px;box-sizing:border-box">Vraag dit traject aan</a>
+    </div>
+    <a href="#contact" class="gp-btn gp-program-cta">Vraag dit traject aan</a>
     </div>
     </div>
 
@@ -326,7 +334,7 @@
   </div>
 
   <!-- CONTACT (altijd zichtbaar, ongeacht tabblad) -->
-  <div id="contact" style="scroll-margin-top:64px;max-width:1240px;margin:0 auto;width:100%;box-sizing:border-box;padding:clamp(32px,6vw,72px) clamp(20px,5vw,64px) 0">
+  <div id="contact" style="scroll-margin-top:64px;max-width:1240px;margin:0 auto;width:100%;box-sizing:border-box;padding:clamp(16px,3vw,36px) clamp(20px,5vw,64px) 0">
     <div style="display:flex;align-items:center;gap:12px"><span style="width:28px;height:2px;background:var(--gold);border-radius:2px"></span><span class="gp-eyebrow" style="color:var(--gold-deep)">Contact</span></div>
     <h2 style="font-family:var(--font-display);font-weight:600;font-size:clamp(28px,3.6vw,38px);line-height:1.2;margin-top:12px;color:var(--ink)">Benieuwd wat&nbsp;<span style="font-family: var(--font-script); font-weight: 400; font-size: 1.2em; color: var(--bordeaux);"><span style="font-family:'Birthstone',cursive;font-size:1.11em;line-height:0">G</span><span style="margin-left:-.04em;margin-right:.1em">o</span>Para<span style="color:var(--gold-deep)">ll</span>el</span>&nbsp; voor jullie kan betekenen?</h2>
     <div class="gp-grid2 gp-contact-row" style="display:grid;grid-template-columns:minmax(0,392px) minmax(0,1fr);gap:0;align-items:stretch;margin-top:20px">
@@ -342,7 +350,7 @@
           <a href="#" style="width:38px;height:38px;border-radius:10px;background:rgba(163,15,19,.08);border:1px solid rgba(163,15,19,.25);display:inline-flex;align-items:center;justify-content:center;color:var(--bordeaux)"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1"></circle></svg></a>
         </div>
       </div>
-      <div class="gp-contact-card" style="background:var(--cream-deep);border:1px solid var(--gold);border-radius:10px;padding:16px 18px;box-shadow:0 10px 28px rgba(74,20,10,.08)">
+      <div class="gp-contact-card" style="background:#C87F28;border:1px solid var(--gold);border-radius:10px;padding:16px 18px;box-shadow:0 10px 28px rgba(74,20,10,.08)">
         <div>
           <div class="gp-grid2" style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
             <div class="gp-field"><label>Naam</label><input type="text" placeholder="Voor- en achternaam"></div>
@@ -351,8 +359,8 @@
           <div class="gp-field" style="margin-top:8px"><label>Organisatie (school/sportclub, optioneel)</label><input type="text" placeholder="Naam organisatie"></div>
           <div class="gp-field" style="margin-top:8px"><label>Bericht</label><textarea rows="2" placeholder="Waar kunnen we je mee helpen?"></textarea></div>
           <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:10px;flex-wrap:wrap">
-            <span style="font-size:12.5px;color:var(--ink-3)">We reageren binnen twee werkdagen.</span>
-            <button type="button" class="gp-btn" style="background:var(--bordeaux-deep);color:var(--gold);border:1.5px solid var(--gold);padding:14px 26px;font-size:15px;min-height:44px;box-sizing:border-box">Versturen</button>
+            <span style="font-size:12.5px;color:var(--bordeaux-deep)">We reageren binnen twee werkdagen.</span>
+            <button type="button" class="gp-btn" style="background:var(--bordeaux-deep);color:#fff;border:1.5px solid var(--bordeaux-darker);padding:14px 26px;font-size:15px;min-height:44px;box-sizing:border-box">Versturen</button>
           </div>
         </div>
       </div>
