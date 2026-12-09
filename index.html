@@ -113,25 +113,28 @@
   }
 
   /* "In één week" — probleemsectie met diagonale split en voorbeeldweek. */
-  .gp-probleem{position:relative;overflow:hidden;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:0;align-items:stretch;padding:0;max-width:1240px;margin:0 auto;width:100%;box-sizing:border-box;background:var(--cream-deep);border:1.5px solid var(--gold);}
-  .gp-probleem-l{background:#AD6227;clip-path:polygon(0 0,100% 0,88% 100%,0 100%);padding:clamp(36px,6vw,72px) clamp(20px,5vw,64px);display:flex;flex-direction:column;justify-content:center;box-sizing:border-box;}
-  .gp-probleem-l h2{margin:0;font-family:var(--font-display);font-weight:500;color:#FFD27A;font-size:clamp(26px,3vw,36px);line-height:1.2;}
+  .gp-probleem{position:relative;overflow:hidden;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:0;align-items:stretch;padding:0;max-width:1240px;margin:0 auto;width:100%;box-sizing:border-box;background:linear-gradient(150deg,#E0922A,#C87F28 55%,#9A5F1C 100%);}
+  .gp-probleem-l{padding:clamp(36px,6vw,72px) clamp(20px,5vw,64px);display:flex;flex-direction:column;justify-content:center;box-sizing:border-box;}
+  .gp-probleem-badge{display:inline-block;width:fit-content;background:var(--bordeaux);color:#fff;font-family:'Hanken Grotesk',sans-serif;font-size:12.5px;font-weight:700;letter-spacing:.04em;padding:5px 14px;border-radius:999px;margin-bottom:14px;}
+  .gp-probleem-l h2{margin:0;font-family:var(--font-display);font-weight:500;color:#FFF3DC;font-size:clamp(26px,3vw,36px);line-height:1.2;}
+  .gp-probleem-h2{position:relative;padding-bottom:16px;}
+  .gp-probleem-h2::after{content:"";position:absolute;bottom:0;left:0;width:70px;height:3px;background:var(--bordeaux);border-radius:2px;}
   .gp-probleem-l p{margin:40px 0 0;font-size:18px;line-height:1.5;color:#fff;max-width:520px;}
   .gp-probleem-r{padding:clamp(28px,5vw,56px) clamp(20px,4vw,48px);display:flex;align-items:center;box-sizing:border-box;}
-  .gp-week{margin:0;width:100%;background:#FAEFD8;border:1px solid #E9C27A;border-radius:14px;padding:22px;box-sizing:border-box;}
+  .gp-week{position:relative;margin:0;width:100%;background:#FAEFD8;border:1px solid #E9C27A;border-radius:14px;padding:22px;box-sizing:border-box;overflow:hidden;box-shadow:0 18px 36px -20px rgba(80,40,10,.35);}
   .gp-week figcaption{display:flex;flex-direction:column;align-items:center;text-align:center;gap:2px;padding-bottom:14px;margin-bottom:20px;border-bottom:1px solid #E9C27A;}
   .gp-week figcaption strong{font-family:var(--font-display);font-weight:600;font-size:34px;line-height:1.1;color:var(--bordeaux-darker);}
-  .gp-week figcaption span{font-size:14px;color:var(--ink-2);}
+  .gp-week figcaption span.gp-week-sub{font-size:14px;color:var(--ink-2);}
   .gp-week-day{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2);text-align:center;}
-  .gp-week-cell{font-size:12.5px;line-height:1.2;font-weight:600;border-radius:7px;padding:6px 4px;text-align:center;min-height:50px;display:flex;align-items:center;justify-content:center;box-sizing:border-box;}
-  .gp-week-studie{background:#1F4E5A;color:#fff;}
-  .gp-week-training{background:#5A0E16;color:#fff;}
-  .gp-week-rust{background:#E9C27A;color:var(--ink);}
+  .gp-week-cell{font-size:11px;line-height:1.2;font-weight:600;border-radius:7px;padding:8px 4px 7px;text-align:center;min-height:58px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;box-sizing:border-box;}
+  .gp-week-cell i{font-size:17px;line-height:1;font-style:normal;}
+  .gp-week-studie{background:#6B4A2A;color:#fff;}
+  .gp-week-training{background:var(--bordeaux);color:#fff;}
+  .gp-week-rust{background:#F0D49A;color:var(--bordeaux);}
   .gp-week-legend-row{display:flex;gap:8px 18px;margin-top:16px;flex-wrap:wrap;}
   .gp-week-legend{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--ink-2);}
-  .gp-week-legend i{width:10px;height:10px;border-radius:3px;display:inline-block;flex:none;}
+  .gp-week-legend i{font-size:14px;font-style:normal;line-height:1;}
   @media (max-width:900px){
-    .gp-probleem-l{clip-path:none;}
     .gp-br-desk{display:none;}
   }
 
@@ -246,13 +249,11 @@
 
   <!-- IN ÉÉN WEEK -->
   <section class="gp-probleem">
-    <div class="gp-probleem-l">
-      <h2>Vier trainingen, twee tentamens<br class="gp-br-desk"> en een uitwedstrijd in één week.</h2>
-      <p>Zo ziet de agenda van veel (top)sport-studenten eruit. Daar maken we samen één planning van.</p>
-    </div>
     <div class="gp-probleem-r">
       <figure class="gp-week">
-        <figcaption><strong>Voorbeeldweek</strong><span>zo ziet een duale planning eruit</span></figcaption>
+        <figcaption>
+          <strong>Voorbeeldweek</strong><span class="gp-week-sub">zo ziet een duale planning eruit</span>
+        </figcaption>
         <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:8px">
           <div class="gp-week-day">Ma</div>
           <div class="gp-week-day">Di</div>
@@ -260,30 +261,35 @@
           <div class="gp-week-day">Do</div>
           <div class="gp-week-day">Vr</div>
 
-          <div class="gp-week-cell gp-week-studie">College&nbsp;9–13</div>
-          <div class="gp-week-cell gp-week-training">Ochtend&shy;training</div>
-          <div class="gp-week-cell gp-week-studie">Werk&shy;college</div>
-          <div class="gp-week-cell gp-week-studie">Studeren</div>
-          <div class="gp-week-cell gp-week-studie">Project&shy;groep</div>
+          <div class="gp-week-cell gp-week-studie"><i>&#128214;</i>College&nbsp;9–13</div>
+          <div class="gp-week-cell gp-week-training"><i>&#127939;</i>Ochtend&shy;training</div>
+          <div class="gp-week-cell gp-week-studie"><i>&#128214;</i>Werk&shy;college</div>
+          <div class="gp-week-cell gp-week-studie"><i>&#128214;</i>Studeren</div>
+          <div class="gp-week-cell gp-week-studie"><i>&#128214;</i>Project&shy;groep</div>
 
-          <div class="gp-week-cell gp-week-studie">Huiswerk</div>
-          <div class="gp-week-cell gp-week-studie">Tentamen</div>
-          <div class="gp-week-cell gp-week-training">Team&shy;training</div>
-          <div class="gp-week-cell gp-week-training">Fysio&shy;therapie</div>
-          <div class="gp-week-cell gp-week-rust">Reistijd</div>
+          <div class="gp-week-cell gp-week-studie"><i>&#128214;</i>Huiswerk</div>
+          <div class="gp-week-cell gp-week-studie"><i>&#128214;</i>Tentamen</div>
+          <div class="gp-week-cell gp-week-training"><i>&#127939;</i>Team&shy;training</div>
+          <div class="gp-week-cell gp-week-training"><i>&#127939;</i>Fysio&shy;therapie</div>
+          <div class="gp-week-cell gp-week-rust"><i>&#127769;</i>Reistijd</div>
 
-          <div class="gp-week-cell gp-week-training">Avond&shy;training</div>
-          <div class="gp-week-cell gp-week-rust">Herstel</div>
-          <div class="gp-week-cell gp-week-rust">Vrije avond</div>
-          <div class="gp-week-cell gp-week-training">Training</div>
-          <div class="gp-week-cell gp-week-training">Wedstrijd</div>
+          <div class="gp-week-cell gp-week-training"><i>&#127939;</i>Avond&shy;training</div>
+          <div class="gp-week-cell gp-week-rust"><i>&#127769;</i>Herstel</div>
+          <div class="gp-week-cell gp-week-rust"><i>&#127769;</i>Vrije avond</div>
+          <div class="gp-week-cell gp-week-training"><i>&#127939;</i>Training</div>
+          <div class="gp-week-cell gp-week-training"><i>&#127939;</i>Wedstrijd</div>
         </div>
         <div class="gp-week-legend-row">
-          <span class="gp-week-legend"><i class="gp-week-studie"></i>Studie</span>
-          <span class="gp-week-legend"><i class="gp-week-training"></i>Training en wedstrijd</span>
-          <span class="gp-week-legend"><i class="gp-week-rust"></i>Vrij en herstel</span>
+          <span class="gp-week-legend"><i>&#128214;</i>Studie</span>
+          <span class="gp-week-legend"><i>&#127939;</i>Training en wedstrijd</span>
+          <span class="gp-week-legend"><i>&#127769;</i>Vrij en herstel</span>
         </div>
       </figure>
+    </div>
+    <div class="gp-probleem-l">
+      <span class="gp-probleem-badge">Herkenbaar?</span>
+      <h2 class="gp-probleem-h2">Zes trainingen, twee tentamens<br class="gp-br-desk"> en een uitwedstrijd in één week.</h2>
+      <p>Zo ziet de agenda van veel (top)sport-studenten eruit. Wij maken er sámen één planning van, zodat trainen, studeren en presteren naast elkaar kunnen bestaan.</p>
     </div>
   </section>
 
