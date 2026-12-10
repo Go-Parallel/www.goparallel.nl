@@ -27,10 +27,17 @@
   .gp-section ul{list-style:disc;padding-left:22px;display:grid;gap:8px;}
   .gp-section section{margin-top:36px;}
   .gp-section a.gp-link{color:var(--bordeaux);text-decoration:underline;}
+  @media (min-width:1160px){
+    .gp-footer-inner{display:grid !important;grid-template-columns:1fr auto 1fr;}
+    .gp-footer-meta{display:contents !important;}
+    .gp-footer-meta > span{justify-self:end;text-align:right;}
+  }
   @media (max-width:600px){
     .gp-nav{padding:0 20px;}
     .gp-navlink-back{display:none;}
     .gp-section-outer{padding-left:24px !important;padding-right:24px !important;}
+    .gp-footer-inner{flex-direction:column;justify-content:center;text-align:center;padding:24px 0;gap:8px !important;}
+    .gp-footer-meta{flex-direction:column;gap:6px;text-align:center;}
   }
 </style>
 </head>
@@ -145,10 +152,10 @@
   </div>
 
   <!-- FOOTER -->
-  <div style="background:var(--bordeaux-darker);border-top:1px solid rgba(253,177,58,.18);padding:0 48px">
-    <div style="max-width:1080px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:18px;height:76px;flex-wrap:wrap">
+  <div style="background:var(--bordeaux-darker);padding:0 48px;border-top:1px solid rgba(253,177,58,.22)">
+    <div class="gp-footer-inner" style="max-width:1080px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:0;padding:12px 0;flex-wrap:wrap">
       <a href="privacyverklaring.html" style="font-size:13px;color:rgba(255,255,255,.75);text-decoration:underline">Privacyverklaring</a>
-      <span style="font-size:13px;color:rgba(255,255,255,.55);margin-left:auto">© 2026 GoParallel — Remke Hekers · Duale carrièrebegeleiding</span>
+      <span style="font-size:13px;color:rgba(255,255,255,.55);margin-left:auto">© 2026 GoParallel — Remke Hekers</span>
     </div>
   </div>
 
