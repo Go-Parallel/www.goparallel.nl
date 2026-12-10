@@ -39,7 +39,7 @@
   /* Tabpanelen: zelfde "tabblad loopt door"-opmaak als op de homepage —
      het paneel zelf is bordeaux met een gouden bovenrand, zodat meteen
      duidelijk is welk aanbod is aangeklikt. */
-  .gp-tabpanel:not([hidden]){display:flex;flex-direction:column;gap:32px;background:#6E0F18;background-image:radial-gradient(120% 90% at 86% -8%, rgba(253,177,58,0.16), transparent 52%);border-top:3px solid #FDB13A;padding:28px;box-sizing:border-box;margin:-32px auto 0;max-width:1240px;width:100%;}
+  .gp-tabpanel:not([hidden]){display:flex;flex-direction:column;gap:32px;background:#6E0F18;background-image:radial-gradient(120% 90% at 86% -8%, rgba(253,177,58,0.16), transparent 52%);border-top:3px solid #FDB13A;padding:28px;box-sizing:border-box;margin:calc(48px - clamp(72px,11vw,132px)) auto 0;max-width:1240px;width:100%;}
 
   /* Rolkeuze-pil: "Ik ben" + segmented control "Sporter of ouder" / "School, bond of club" */
   .gp-role-row{display:flex;align-items:center;gap:14px;flex-wrap:wrap;}
@@ -143,7 +143,7 @@
   <div class="gp-blocks">
 
   <!-- INTRO + TABS -->
-  <div id="diensten" class="gp-block" style="scroll-margin-top:64px;padding-bottom:16px">
+  <div id="diensten" class="gp-block" style="scroll-margin-top:64px">
     <div class="gp-crumb" style="justify-content:center"><a href="index.html">Home</a><span>/</span><span aria-current="page">Trajecten</span></div>
     <h1 style="font-family:var(--font-display);font-weight:600;font-size:clamp(26px,3.4vw,32px);line-height:1.2;margin-top:16px;text-align:center">Twee manieren om samen te werken</h1>
     <p style="font-size:16.5px;line-height:1.6;color:var(--ink-2);max-width:620px;margin:16px auto 0;text-align:center">Kies het aanbod dat bij jou past: begeleiding voor scholen en sportclubs, of persoonlijke gesprekken voor sporters en ouders.</p>
