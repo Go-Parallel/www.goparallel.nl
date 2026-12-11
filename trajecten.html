@@ -68,6 +68,7 @@
   .gp-program-badge-row{margin-top:auto;padding-top:22px;}
   .gp-program-price-row{margin:22px -28px -28px;padding:16px 28px;background:var(--bordeaux-deep);border-radius:0 0 20px 20px;display:flex;align-items:baseline;justify-content:space-between;}
   .gp-program-cta{margin-top:28px;display:flex;justify-content:center;background:var(--gold);color:var(--ink);border:1.5px solid var(--gold);min-height:44px;box-sizing:border-box;}
+  .gp-personal-cta-wrap{margin-top:28px;display:flex;justify-content:flex-end;}
   @media (max-width:1024px){
     .gp-program-trajects{grid-template-columns:1fr;}
   }
@@ -85,6 +86,7 @@
   @media (max-width:700px){
     .gp-tabpanel:not([hidden]){padding:16px;}
     .gp-program-cta{margin-top:16px;}
+    .gp-personal-cta-wrap{margin-top:16px;}
     .gp-offer-headrow{flex-direction:column;align-items:flex-start;}
     .gp-offer-tarief{text-align:left;}
     .gp-offer-cols{grid-template-columns:1fr;}
@@ -317,7 +319,7 @@
         <span style="font-family:var(--font-display);font-size:22px;font-weight:600;color:#FFF1CE">[TARIEF] <span style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;font-weight:400;color:rgba(255,241,206,.7)">per gesprek</span></span>
       </div>
     </div>
-    <div style="margin-top:12px;display:flex;justify-content:flex-end">
+    <div class="gp-personal-cta-wrap">
       <a href="#contact" class="gp-btn" style="background:var(--gold);color:var(--ink);border:1.5px solid var(--gold);min-height:44px;box-sizing:border-box">Plan een gesprek</a>
     </div>
     </div>
