@@ -31,10 +31,10 @@
   .gp-check li{display:flex;gap:12px;align-items:flex-start;font-size:15.5px;line-height:1.55;}
   .gp-check li svg{flex:none;}
   .gp-field label{font-size:13px;font-weight:600;color:#5A4A47;display:block;margin-bottom:7px;}
-  .gp-field input,.gp-field textarea{font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#2A1A1A;background:#fff;border:1.5px solid #E5D9C8;border-radius:12px;padding:12px 14px;outline:none;width:100%;box-sizing:border-box;}
+  .gp-field input,.gp-field textarea,.gp-field select{font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#2A1A1A;background:#fff;border:1.5px solid #E5D9C8;border-radius:12px;padding:12px 14px;outline:none;width:100%;box-sizing:border-box;}
   .gp-contact-card{width:100%;max-width:360px;justify-self:end;align-self:end;box-sizing:border-box;}
   #contact .gp-field label{font-size:12px;margin-bottom:3px;}
-  #contact .gp-field input,#contact .gp-field textarea{padding:6px 10px;font-size:14px;border-radius:10px;}
+  #contact .gp-field input,#contact .gp-field textarea,#contact .gp-field select{padding:6px 10px;font-size:14px;border-radius:10px;}
   @media (max-width:900px){
     .gp-navlinks{display:none;}
     .gp-nav-cta{position:static;transform:none;grid-column:1;justify-self:start;}
@@ -116,6 +116,14 @@
             <div class="gp-field"><label>Naam</label><input type="text" placeholder="Voor- en achternaam"></div>
             <div class="gp-field"><label>E-mail</label><input type="email" placeholder="naam@voorbeeld.nl"></div>
           </div>
+          <div class="gp-field" style="margin-top:8px"><label>Onderwerp</label><select>
+            <option value="">Kies een onderwerp</option>
+            <option value="kennismaking">Kennismakingsgesprek</option>
+            <option value="personal">Individuele gesprekken (Parallel Personal)</option>
+            <option value="program">Parallel Program (school/sportclub)</option>
+            <option value="infosessie">Infosessie en demo</option>
+            <option value="anders">Anders</option>
+          </select></div>
           <div class="gp-field" style="margin-top:8px"><label>Organisatie (school/sportclub, optioneel)</label><input type="text" placeholder="Naam organisatie"></div>
           <div class="gp-field" style="margin-top:8px"><label>Bericht</label><textarea rows="2" placeholder="Waar kunnen we je mee helpen?"></textarea></div>
           <div style="display:flex;align-items:center;gap:12px;margin-top:10px;flex-wrap:wrap">

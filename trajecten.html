@@ -31,10 +31,10 @@
   .gp-check li{display:flex;gap:12px;align-items:flex-start;font-size:15.5px;line-height:1.55;}
   .gp-check li svg{flex:none;}
   .gp-field label{font-size:13px;font-weight:600;color:#5A4A47;display:block;margin-bottom:7px;}
-  .gp-field input,.gp-field textarea{font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#2A1A1A;background:#fff;border:1.5px solid #E5D9C8;border-radius:12px;padding:12px 14px;outline:none;width:100%;box-sizing:border-box;}
+  .gp-field input,.gp-field textarea,.gp-field select{font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#2A1A1A;background:#fff;border:1.5px solid #E5D9C8;border-radius:12px;padding:12px 14px;outline:none;width:100%;box-sizing:border-box;}
   .gp-contact-card{width:100%;max-width:460px;justify-self:center;box-sizing:border-box;}
   #contact .gp-field label{font-size:12px;margin-bottom:3px;color:var(--bordeaux-deep);}
-  #contact .gp-field input,#contact .gp-field textarea{padding:6px 10px;font-size:14px;border-radius:10px;}
+  #contact .gp-field input,#contact .gp-field textarea,#contact .gp-field select{padding:6px 10px;font-size:14px;border-radius:10px;}
 
   /* Tabpanelen: zelfde "tabblad loopt door"-opmaak als op de homepage —
      het paneel zelf is bordeaux met een gouden bovenrand, zodat meteen
@@ -68,6 +68,8 @@
   .gp-program-badge-row{margin-top:auto;padding-top:22px;}
   .gp-program-price-row{margin:22px -28px -28px;padding:16px 28px;background:var(--bordeaux-deep);border-radius:0 0 20px 20px;display:flex;align-items:baseline;justify-content:space-between;}
   .gp-program-cta{margin-top:28px;display:flex;justify-content:center;background:var(--gold);color:var(--ink);border:1.5px solid var(--gold);min-height:44px;box-sizing:border-box;}
+  .gp-infosessie-row:not([hidden]){margin:calc(24px - clamp(72px,11vw,132px)) auto 0;display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap;max-width:1240px;width:100%;box-sizing:border-box;padding:0 clamp(20px,5vw,64px);}
+  .gp-infosessie-cta{display:flex;justify-content:center;background:transparent;color:var(--bordeaux-deep);border:1.5px solid var(--bordeaux-deep);min-height:44px;box-sizing:border-box;flex:none;}
   .gp-personal-cta-wrap{margin-top:28px;display:flex;justify-content:flex-end;}
   @media (max-width:1024px){
     .gp-program-trajects{grid-template-columns:1fr;}
@@ -86,6 +88,7 @@
   @media (max-width:700px){
     .gp-tabpanel:not([hidden]){padding:16px;}
     .gp-program-cta{margin-top:16px;}
+    .gp-infosessie-row{margin-top:calc(16px - clamp(72px,11vw,132px));flex-direction:column;}
     .gp-personal-cta-wrap{margin-top:16px;}
     .gp-offer-headrow{flex-direction:column;align-items:flex-start;}
     .gp-offer-tarief{text-align:left;}
@@ -276,6 +279,11 @@
 
   </div>
 
+  <div id="infosessie-row" class="gp-infosessie-row">
+    <p style="font-size:13.5px;color:var(--ink-2);margin:0;max-width:520px;text-align:center">Nog aan het oriënteren? Een infosessie kan online of op locatie, duurt ongeveer 30 minuten en geeft uitleg over de aanpak en een rondleiding door het platform.</p>
+    <a href="#contact" class="gp-btn gp-infosessie-cta">Vraag een infosessie aan</a>
+  </div>
+
   <!-- PANEL: PARALLEL PERSONAL -->
   <div id="panel-personal" class="gp-tabpanel" role="tabpanel" aria-labelledby="tab-personal">
 
@@ -343,6 +351,14 @@
             <div class="gp-field"><label>Naam</label><input type="text" placeholder="Voor- en achternaam"></div>
             <div class="gp-field"><label>E-mail</label><input type="email" placeholder="naam@voorbeeld.nl"></div>
           </div>
+          <div class="gp-field" style="margin-top:8px"><label>Onderwerp</label><select>
+            <option value="">Kies een onderwerp</option>
+            <option value="kennismaking">Kennismakingsgesprek</option>
+            <option value="personal">Individuele gesprekken (Parallel Personal)</option>
+            <option value="program">Parallel Program (school/sportclub)</option>
+            <option value="infosessie">Infosessie en demo</option>
+            <option value="anders">Anders</option>
+          </select></div>
           <div class="gp-field" style="margin-top:8px"><label>Organisatie (school/sportclub, optioneel)</label><input type="text" placeholder="Naam organisatie"></div>
           <div class="gp-field" style="margin-top:8px"><label>Bericht</label><textarea rows="2" placeholder="Waar kunnen we je mee helpen?"></textarea></div>
           <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:10px;flex-wrap:wrap">
@@ -416,6 +432,7 @@
     function roleKey(btn) {
       return btn.id === "role-personal" ? "personal" : "program";
     }
+    var infosessieRow = document.getElementById("infosessie-row");
     function select(btn, focus) {
       roleButtons.forEach(function (b) {
         var on = b === btn;
@@ -424,6 +441,7 @@
         var panel = document.getElementById(b.getAttribute("aria-controls"));
         if (panel) panel.hidden = !on;
       });
+      if (infosessieRow) infosessieRow.hidden = roleKey(btn) !== "program";
       if (roleText) roleText.textContent = roleText.dataset[roleKey(btn)];
       if (focus) btn.focus();
       history.replaceState(null, "", "#" + roleKey(btn));
