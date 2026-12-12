@@ -119,7 +119,7 @@
             <div class="gp-field"><label>Naam</label><input type="text" placeholder="Voor- en achternaam"></div>
             <div class="gp-field"><label>E-mail</label><input type="email" placeholder="naam@voorbeeld.nl"></div>
           </div>
-          <div class="gp-field" style="margin-top:8px"><label>Onderwerp</label><select>
+          <div class="gp-field" style="margin-top:8px"><label>Onderwerp</label><select id="gp-onderwerp">
             <option value="">Kies een onderwerp</option>
             <option value="kennismaking">Kennismakingsgesprek</option>
             <option value="personal">Individuele gesprekken (Parallel Personal)</option>
@@ -128,7 +128,7 @@
             <option value="anders">Anders</option>
           </select></div>
           <div class="gp-field" style="margin-top:8px"><label>Organisatie (school/sportclub, optioneel)</label><input type="text" placeholder="Naam organisatie"></div>
-          <div class="gp-field" style="margin-top:8px"><label>Bericht</label><textarea rows="2" placeholder="Waar kunnen we je mee helpen?"></textarea></div>
+          <div class="gp-field" style="margin-top:8px"><label>Bericht</label><textarea id="gp-bericht" rows="2" placeholder="Waar kunnen we je mee helpen?"></textarea></div>
           <div style="display:flex;align-items:center;gap:12px;margin-top:10px;flex-wrap:wrap">
             <button type="button" class="gp-btn" style="background:var(--bordeaux-deep);color:var(--gold);border:1.5px solid var(--gold);padding:14px 26px;font-size:15px;min-height:44px;box-sizing:border-box">Versturen</button>
             <span style="font-size:12.5px;color:var(--ink-3)">We reageren binnen twee werkdagen.</span>
@@ -204,6 +204,20 @@
         btn.setAttribute("aria-expanded", "false");
       }
     });
+  })();
+</script>
+<script>
+  // Vult het contactformulier vooraf op basis van querystring-parameters
+  // (?onderwerp=...&traject=...), gezet door de "Vraag dit traject aan"/
+  // "Plan een gesprek"-knoppen op trajecten.html.
+  (function () {
+    var params = new URLSearchParams(location.search);
+    var onderwerp = params.get("onderwerp");
+    var traject = params.get("traject");
+    var select = document.getElementById("gp-onderwerp");
+    var bericht = document.getElementById("gp-bericht");
+    if (select && onderwerp) select.value = onderwerp;
+    if (bericht && traject) bericht.value = "Interesse in: " + traject;
   })();
 </script>
 </body>
