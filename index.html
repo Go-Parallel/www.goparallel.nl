@@ -157,10 +157,9 @@
   .gp-vw-panel{margin-top:0;background:var(--bordeaux-deep);border-top:3px solid var(--gold);padding:24px;box-sizing:border-box;}
   .gp-vw-panel>p{color:rgba(255,255,255,.88);}
   .gp-vw-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:14px;}
-  .gp-vw-card{background:var(--paper);border:0;padding:22px 20px;box-sizing:border-box;min-height:310px;}
+  .gp-vw-card{background:var(--paper);border:0;padding:22px 20px;box-sizing:border-box;min-height:314px;}
   .gp-vw-panel .gp-vw-card{border-top:0;}
-  .gp-vw-card strong{display:flex;flex-direction:column;justify-content:flex-end;font-family:var(--font-display);font-weight:600;font-size:21px;line-height:1.2;color:var(--ink);min-height:2.4em;padding-bottom:4px;border-bottom:1.5px solid var(--gold);}
-  .gp-vw-program .gp-vw-card strong{min-height:3.6em;}
+  .gp-vw-card strong{display:flex;flex-direction:column;justify-content:flex-end;font-family:var(--font-display);font-weight:600;font-size:21px;line-height:1.2;color:var(--ink);padding-bottom:4px;border-bottom:1.5px solid var(--gold);}
   .gp-vw-card span{display:block;font-size:14.5px;line-height:1.5;color:var(--ink-2);margin-top:10px;}
   .gp-vw-card.gp-vw-highlight{background:#E8A94E;}
   .gp-vw-card.gp-vw-highlight strong{color:var(--bordeaux-deep);border-bottom-color:var(--bordeaux-deep);}
@@ -590,6 +589,82 @@
       applySelection(next);
       next.focus();
     });
+  })();
+</script>
+<script>
+  // Lijntje tussen titel en tekst van de trajectkaarten (Parallel Personal /
+  // Parallel Program) moet in elke rij op gelijke hoogte lopen. Het aantal
+  // regels dat een titel nodig heeft, verschilt per kaart en per breedte
+  // (bv. "Overstap naar mbo, hbo of wo" wrapt soms naar 2, soms naar 3
+  // regels), dus een vaste CSS-reservering is altijd of te krap of te ruim.
+  // In plaats daarvan meten we per rij de werkelijk benodigde hoogte en
+  // passen die toe als minimumhoogte — nooit meer ruimte dan nodig.
+  (function () {
+    function equalizePanel(panel) {
+      if (!panel || panel.hidden) return;
+      var cards = [].slice.call(panel.querySelectorAll(".gp-vw-card"));
+      var strongs = cards.map(function (c) {
+        return c.querySelector("strong");
+      });
+      strongs.forEach(function (s) {
+        if (s) s.style.minHeight = "";
+      });
+      var rows = {};
+      cards.forEach(function (c, i) {
+        if (!strongs[i]) return;
+        var top = Math.round(c.offsetTop);
+        (rows[top] = rows[top] || []).push(strongs[i]);
+      });
+      Object.keys(rows).forEach(function (top) {
+        var group = rows[top];
+        var max = Math.max.apply(
+          null,
+          group.map(function (s) {
+            return s.scrollHeight;
+          })
+        );
+        group.forEach(function (s) {
+          s.style.minHeight = max + "px";
+        });
+      });
+    }
+
+    function equalizeAll() {
+      [].slice.call(document.querySelectorAll(".gp-vw-panel")).forEach(equalizePanel);
+    }
+
+    function debounce(fn, wait) {
+      var t;
+      return function () {
+        clearTimeout(t);
+        t = setTimeout(fn, wait);
+      };
+    }
+
+    equalizeAll();
+    window.addEventListener("resize", debounce(equalizeAll, 100));
+    window.addEventListener("load", equalizeAll);
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(equalizeAll);
+    }
+
+    // Zelfde hydratatie-kanttekening als bij de tab-logica hierboven: de
+    // paneel-inhoud kan na het laden nog eenmalig vervangen worden, dus
+    // een tijdlang periodiek herberekenen.
+    var routes = document.querySelector(".gp-vw-routes");
+    if (routes) {
+      new MutationObserver(equalizeAll).observe(routes, {
+        attributes: true,
+        attributeFilter: ["hidden"],
+        childList: true,
+        subtree: true,
+      });
+    }
+    var pollStart = Date.now();
+    var poll = setInterval(function () {
+      equalizeAll();
+      if (Date.now() - pollStart > 10000) clearInterval(poll);
+    }, 300);
   })();
 </script>
 </body>
