@@ -8,6 +8,7 @@
 <link rel="canonical" href="https://www.goparallel.nl/privacyverklaring.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Allura&family=Birthstone&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,500;1,600&family=Hanken+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/variant-c.css">
 <style>
   /* Losse, statische pagina (geen <x-dc>/support.js) — geen canvas-runtime
      nodig voor tekst die niet interactief bewerkt hoeft te worden. Deelt
@@ -17,19 +18,29 @@
   body{margin:0;font-family:'Hanken Grotesk',sans-serif;}
   h1,h2,p,ul{margin:0;padding:0;}
   a{color:inherit;}
+  .gp-nav a,.gp-mobile-menu a{text-decoration:none;}
   ::selection{background:#FDB13A;color:#6E0F18;}
   .gp-btn{font-family:'Hanken Grotesk',sans-serif;font-weight:600;font-size:15px;cursor:pointer;border:1.5px solid transparent;border-radius:999px;white-space:nowrap;display:inline-flex;align-items:center;gap:8px;padding:13px 26px;text-decoration:none;}
   .gp-nav{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:72px;padding:0 48px;position:sticky;top:0;z-index:40;}
-  .gp-lockup{display:inline-flex;align-items:center;gap:12px;text-decoration:none;}
+  .gp-nav-center{position:static;transform:none;grid-column:2;}
+  .gp-nav-right{grid-column:3;}
+  .gp-nav-cta{position:absolute;top:50%;left:max(48px,calc((100% - 1080px)/2));transform:translateY(-50%);display:inline-flex;flex-direction:column;align-items:center;}
+  .gp-cta-spacer{display:flex;align-items:center;gap:12px;height:0;overflow:hidden;visibility:hidden;}
+  .gp-navlinks{display:flex;gap:28px;}
+  .gp-navlinks a{font-size:14.5px;font-weight:500;white-space:nowrap;}
   .gp-eyebrow{font-family:'Hanken Grotesk',sans-serif;font-weight:600;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;}
   .gp-section h2{font-family:var(--font-display);font-weight:600;font-size:19px;color:var(--ink);}
   .gp-section p, .gp-section li{font-size:15.5px;line-height:1.6;color:var(--ink-2);}
   .gp-section ul{list-style:disc;padding-left:22px;display:grid;gap:8px;}
   .gp-section section{margin-top:36px;}
   .gp-section a.gp-link{color:var(--bordeaux);text-decoration:underline;}
+  @media (max-width:900px){
+    .gp-navlinks{display:none;}
+    .gp-nav-cta{position:static;transform:none;grid-column:1;justify-self:start;}
+    .gp-cta-spacer{display:none;}
+  }
   @media (max-width:600px){
     .gp-nav{padding:0 20px;}
-    .gp-navlink-back{display:none;}
     .gp-section-outer{padding-left:24px !important;padding-right:24px !important;}
     .gp-footer-inner{padding:12px 16px !important;gap:8px !important;}
     .gp-footer-meta{flex-direction:column;gap:6px;text-align:center;}
@@ -47,14 +58,36 @@
 <div style="--bordeaux:#A30F13;--bordeaux-deep:#6E0F18;--bordeaux-darker:#4E0A11;--gold:#FDB13A;--gold-deep:#E0922A;--gold-soft:#F0D49A;--gold-wash:#FAEFD8;--cream:#F8F2E8;--cream-deep:#F1E8D9;--paper:#FCF9F4;--ink:#2A1A1A;--ink-2:#5A4A47;--ink-3:#8A7B77;--line:#E5D9C8;--line-soft:#EFE6D7;--font-script:'Allura',cursive;--font-display:'Cormorant Garamond',Georgia,serif;--font-sans:'Hanken Grotesk',sans-serif;font-family:var(--font-sans);background:var(--cream);color:var(--ink)">
 
   <!-- NAV -->
-  <div class="gp-nav" style="background:#580D15;border-bottom:1px solid rgba(253,177,58,.18);">
-    <a href="index.html" class="gp-lockup">
-      <span style="font-family:var(--font-script);font-size:34px;color:var(--gold);line-height:1"><span style="font-family:'Birthstone',cursive;font-size:1.11em;line-height:0">G</span><span style="margin-left:-.04em;margin-right:.1em">o</span>Para<span style="color:#FFF1CE">ll</span>el</span>
-    </a>
-    <span></span>
-    <div style="justify-self:end;display:flex;align-items:center;gap:20px">
-      <a href="index.html" class="gp-navlink-back" style="color:rgba(255,255,255,.8);font-size:14.5px;font-weight:500">Terug naar de website</a>
+  <div class="gp-nav" style="background:#580D15;position:sticky;">
+    <div class="gp-nav-cta">
       <a href="https://app.goparallel.nl" class="gp-btn" style="background:rgba(253,177,58,.55);color:var(--gold-soft);border-color:var(--gold);border-width:1.5px;padding:9px 20px;font-size:14px;flex:none">Platform</a>
+      <div class="gp-cta-spacer" aria-hidden="true"><span style="width:28px;height:2px;flex:none"></span><span class="gp-eyebrow">Duale carrièrebegeleiding</span></div>
+    </div>
+    <a href="index.html" class="gp-nav-center" style="display:inline-flex">
+      <span style="width:52px;height:52px;border-radius:10px;overflow:hidden;flex:none"><img src="uploads/pasted-1784494998198-0.png" alt="GoParallel" style="width:100%;height:100%;object-fit:cover;display:block"></span>
+    </a>
+    <div class="gp-nav-right" style="justify-self:end;display:flex;align-items:center;gap:20px">
+      <nav class="gp-navlinks" style="align-items:center">
+        <a href="index.html" style="color:rgba(255,255,255,.8)">Home</a>
+        <a href="trajecten.html" style="color:rgba(255,255,255,.8)">Trajecten</a>
+        <a href="over-mij.html" style="color:rgba(255,255,255,.8)">Over mij</a>
+      </nav>
+      <a href="contact.html" class="gp-btn" style="background:transparent;color:rgba(255,241,206,.85);border-color:rgba(253,177,58,.5);border-width:1.5px;padding:9px 20px;font-size:14px;flex:none">Contact</a>
+      <button type="button" id="gp-menu-toggle" class="gp-nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="gp-mobile-menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <div id="gp-mobile-menu" class="gp-mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="trajecten.html">Trajecten</a>
+    <a href="over-mij.html">Over mij</a>
+  </div>
+
+  <!-- HERO -->
+  <div id="top" class="gp-section" style="background-color:#6E0F18;background-image:linear-gradient(#580D15,transparent 200px),radial-gradient(70% 90% at 50% 110%,rgba(253,177,58,0.18),transparent 60%);padding:18px 24px;border-bottom:2px solid var(--gold);color:#fff;text-align:center;scroll-margin-top:64px">
+    <div style="display:flex;align-items:center;justify-content:center;gap:9px">
+      <span style="width:28px;height:1px;background:var(--gold)"></span>
+      <span class="gp-eyebrow" style="font-size:10.5px;letter-spacing:0.22em;color:#FFF1CE">Duale carrièrebegeleiding</span>
+      <span style="width:28px;height:1px;background:var(--gold)"></span>
     </div>
   </div>
 
@@ -200,6 +233,23 @@
         try {
           localStorage.setItem(KEY, "1");
         } catch (e) {}
+      }
+    });
+  })();
+</script>
+<script>
+  (function () {
+    var btn = document.getElementById("gp-menu-toggle");
+    var menu = document.getElementById("gp-mobile-menu");
+    if (!btn || !menu) return;
+    btn.addEventListener("click", function () {
+      var open = menu.classList.toggle("gp-open");
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+    menu.addEventListener("click", function (e) {
+      if (e.target && e.target.tagName === "A") {
+        menu.classList.remove("gp-open");
+        btn.setAttribute("aria-expanded", "false");
       }
     });
   })();
