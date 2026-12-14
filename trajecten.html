@@ -67,7 +67,7 @@
   .gp-program-traject > .gp-block{flex:1;border:1px solid var(--line);border-radius:20px;padding:28px;margin:0;display:flex;flex-direction:column;}
   .gp-program-trajects .gp-offer-cols{grid-template-columns:1fr;}
   .gp-program-badge-row{margin-top:auto;padding-top:22px;}
-  .gp-program-price-row{margin:22px -28px -28px;padding:16px 28px;background:var(--bordeaux-deep);border-radius:0 0 20px 20px;display:flex;align-items:baseline;justify-content:space-between;}
+  .gp-program-price-row{margin:22px -28px -28px;padding:16px 28px;background:var(--bordeaux-deep);border-radius:0 0 20px 20px;display:flex;align-items:center;justify-content:space-between;min-height:92px;box-sizing:border-box;}
   .gp-program-cta{margin-top:28px;display:flex;justify-content:center;background:var(--gold);color:var(--ink);border:1.5px solid var(--gold);min-height:44px;box-sizing:border-box;}
   .gp-infosessie-row:not([hidden]){margin:calc(24px - clamp(72px,11vw,132px)) auto 0;display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap;max-width:1240px;width:100%;box-sizing:border-box;padding:0 clamp(20px,5vw,64px);}
   .gp-infosessie-cta{display:flex;justify-content:center;background:transparent;color:var(--bordeaux-deep);border:1.5px solid var(--bordeaux-deep);min-height:44px;box-sizing:border-box;flex:none;}
@@ -205,11 +205,11 @@
       <div class="gp-program-badge-row">
         <span style="font-size:12px;font-weight:600;padding:7px 14px;border-radius:999px;background:var(--gold-wash);color:var(--gold-deep)" data-en="Intensity · low">Intensiteit · laag</span>
       </div>
-      <div class="gp-program-price-row" style="align-items:center">
+      <div class="gp-program-price-row">
         <span style="font-size:11.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)" data-en="Price">Tarief</span>
         <div style="text-align:right;line-height:1.2">
           <div style="font-family:var(--font-display);font-size:22px;font-weight:600;color:#FFF1CE" data-en="€ 12.50 <span style=&quot;font-family:var(--font-sans);font-size:12.5px;font-weight:500;color:rgba(255,241,206,.75)&quot;>/ month</span>">€ 12,50 <span style="font-family:var(--font-sans);font-size:12.5px;font-weight:500;color:rgba(255,241,206,.75)">/ maand</span></div>
-          <div style="font-size:12.5px;color:rgba(255,241,206,.75);margin-top:2px" data-en="€ 150 per year">€ 150 per jaar</div>
+          <div style="font-family:var(--font-display);font-size:22px;font-weight:600;color:#FFF1CE" data-en="€ 150 <span style=&quot;font-family:var(--font-sans);font-size:12.5px;font-weight:500;color:rgba(255,241,206,.75)&quot;>/ year</span>">€ 150 <span style="font-family:var(--font-sans);font-size:12.5px;font-weight:500;color:rgba(255,241,206,.75)">/ jaar</span></div>
         </div>
       </div>
     </div>
