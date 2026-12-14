@@ -136,6 +136,11 @@
   .gp-week-legend-row{display:flex;gap:8px 18px;margin-top:16px;flex-wrap:wrap;}
   .gp-week-legend{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--ink-2);}
   .gp-week-legend svg{flex:none;}
+  @media (max-width:600px){
+    .gp-week-legend-row{flex-wrap:nowrap;gap:0 10px;}
+    .gp-week-legend{font-size:11px;gap:4px;white-space:nowrap;}
+    .gp-week-legend svg{width:12px;height:12px;}
+  }
   .gp-probleem + .gp-block{margin-top:calc(-1 * clamp(36px,5.5vw,66px));}
   @media (max-width:900px){
     .gp-br-desk{display:none;}
