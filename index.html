@@ -157,9 +157,8 @@
   .gp-vw-tab:focus-visible{outline:3px solid var(--gold);outline-offset:3px;}
   .gp-vw-panel{margin-top:0;background:var(--bordeaux-deep);border-top:3px solid var(--gold);padding:24px;box-sizing:border-box;}
   .gp-vw-panel>p{color:rgba(255,255,255,.88);}
-  .gp-vw-cards{display:grid;grid-template-columns:1fr;gap:14px;}
-  @media (min-width:560px){.gp-vw-cards{grid-template-columns:repeat(2,1fr);}}
-  @media (min-width:900px){.gp-vw-cards{grid-template-columns:repeat(3,1fr);}}
+  .gp-vw-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:14px;}
+  @media (max-width:559px){.gp-vw-cards{grid-template-columns:repeat(3,1fr);}}
   .gp-vw-card{background:var(--paper);border:0;padding:22px 20px;box-sizing:border-box;min-height:314px;}
   @media (max-width:899px){.gp-vw-card{min-height:0;}}
   .gp-vw-panel .gp-vw-card{border-top:0;}
@@ -327,7 +326,6 @@
           <div class="gp-vw-card"><strong data-en="Just stopped">Net gestopt</strong><span data-en="After top-level sport, room opens up for new choices. Together we build a new rhythm, with attention to study, work and personal development.">Na de topsport ontstaat ruimte voor nieuwe keuzes. Samen bouwen we aan een nieuw ritme met aandacht voor studie, werk en persoonlijke ontwikkeling.</span></div>
           <div class="gp-vw-card"><strong data-en="Injured">Geblesseerd</strong><span data-en="During your recovery you get the space to look beyond just your comeback. Together we explore different possibilities for the future.">Tijdens je herstel krijg je de ruimte om verder te kijken dan alleen je comeback. Samen verkennen we verschillende mogelijkheden voor de toekomst.</span></div>
           <div class="gp-vw-card"><strong data-en="Living for your&nbsp;sport">Leven voor je&nbsp;sport</strong><span data-en="Top-level sport is central to everything you do. Together we also keep an eye on what comes after your sports career.">Topsport staat centraal in alles wat je doet. Samen houden we ook zicht op wat ná je sportcarrière komt.</span></div>
-          <a href="contact.html" class="gp-vw-card"><strong data-en="Isn't your situation listed?">Staat jouw situatie er niet bij?</strong><span data-en="Feel free to get in touch, and we'll look together at what's possible.">Neem gerust contact op, dan kijken we samen wat mogelijk is.</span></a>
         </div>
         <div class="gp-vw-cta-row">
           <a href="trajecten.html#personal" class="gp-vw-cta-link" data-en="View the pathways">Bekijk de trajecten</a>
