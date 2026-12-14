@@ -36,7 +36,15 @@
   .gp-contact-strip{background:#580D15;display:flex;justify-content:center;align-items:flex-start;padding:16px 0;}
   .gp-contact-strip span{width:52px;height:52px;border-radius:10px;overflow:hidden;flex:none;}
   .gp-contact-strip img{width:100%;height:100%;object-fit:cover;display:block;}
-  .gp-contact-form{background:var(--cream);padding:16px 18px;}
+  .gp-contact-form{background:var(--cream);padding:16px 18px;margin:0;}
+  .gp-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden;}
+  .gp-contact-status{font-size:13px;line-height:1.5;margin:10px 0 0;}
+  .gp-contact-status:empty{display:none;}
+  .gp-contact-status.is-error{color:var(--bordeaux);}
+  .gp-contact-status.is-ok{color:#2F6B2F;font-weight:600;}
+  .gp-contact-status a{color:inherit;text-decoration:underline;}
+  #contact .gp-contact-form .gp-field [aria-invalid="true"]{border-color:var(--bordeaux);border-left-color:var(--bordeaux);}
+  #gp-contact-submit[disabled]{opacity:.7;cursor:wait;}
   #contact .gp-contact-form .gp-field label{color:var(--bordeaux-deep);}
   #contact .gp-contact-form .gp-field input,#contact .gp-contact-form .gp-field textarea,#contact .gp-contact-form .gp-field select{border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:0;}
   #contact .gp-field label{font-size:12px;margin-bottom:3px;}
@@ -127,12 +135,13 @@
       </div>
       <div class="gp-contact-card">
         <div class="gp-contact-strip" aria-hidden="true"><span><img src="uploads/pasted-1784494998198-0.png" alt=""></span></div>
-        <div class="gp-contact-form">
+        <form class="gp-contact-form" id="gp-contact-form" action="/api/contact" method="post" novalidate>
+          <div class="gp-hp" aria-hidden="true"><label for="gp-website">Website</label><input type="text" id="gp-website" name="website" tabindex="-1" autocomplete="off"></div>
           <div class="gp-grid2" style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
-            <div class="gp-field"><label data-en="Name">Naam</label><input type="text" placeholder="Voor- en achternaam" data-en-placeholder="First and last name"></div>
-            <div class="gp-field"><label data-en="Email">E-mail</label><input type="email" placeholder="naam@voorbeeld.nl" data-en-placeholder="name@example.com"></div>
+            <div class="gp-field"><label for="gp-naam" data-en="Name">Naam</label><input type="text" id="gp-naam" name="naam" autocomplete="name" required maxlength="120" placeholder="Voor- en achternaam" data-en-placeholder="First and last name"></div>
+            <div class="gp-field"><label for="gp-email" data-en="Email">E-mail</label><input type="email" id="gp-email" name="email" autocomplete="email" required maxlength="200" placeholder="naam@voorbeeld.nl" data-en-placeholder="name@example.com"></div>
           </div>
-          <div class="gp-field" style="margin-top:8px"><label data-en="Subject">Onderwerp</label><select id="gp-onderwerp">
+          <div class="gp-field" style="margin-top:8px"><label for="gp-onderwerp" data-en="Subject">Onderwerp</label><select id="gp-onderwerp" name="onderwerp">
             <option value="" data-en="Choose a subject">Kies een onderwerp</option>
             <option value="kennismaking" data-en="Introductory conversation">Kennismakingsgesprek</option>
             <option value="personal" data-en="Individual conversations (Parallel Personal)">Individuele gesprekken (Parallel Personal)</option>
@@ -140,12 +149,13 @@
             <option value="infosessie" data-en="Info session and demo">Infosessie en demo</option>
             <option value="anders" data-en="Other">Anders</option>
           </select></div>
-          <div class="gp-field" style="margin-top:8px"><label data-en="Message">Bericht</label><textarea id="gp-bericht" rows="2" placeholder="Waar kan je mee geholpen worden?" data-en-placeholder="What can we help you with?"></textarea></div>
+          <div class="gp-field" style="margin-top:8px"><label for="gp-bericht" data-en="Message">Bericht</label><textarea id="gp-bericht" name="bericht" rows="2" required maxlength="5000" placeholder="Waar kan je mee geholpen worden?" data-en-placeholder="What can we help you with?"></textarea></div>
           <div style="display:flex;align-items:center;gap:12px;margin-top:10px">
-            <button type="button" class="gp-btn" style="background:var(--gold);color:var(--ink);border:1.5px solid var(--gold);padding:12px 26px;font-size:15px;min-height:44px;box-sizing:border-box" data-en="Send">Versturen</button>
+            <button type="submit" id="gp-contact-submit" class="gp-btn" style="background:var(--gold);color:var(--ink);border:1.5px solid var(--gold);padding:12px 26px;font-size:15px;min-height:44px;box-sizing:border-box" data-en="Send">Versturen</button>
             <span style="font-size:12.5px;line-height:1.4;color:var(--ink-3);flex:1;min-width:0" data-en="Response within two working days.">Reactie binnen twee werkdagen.</span>
           </div>
-        </div>
+          <p id="gp-contact-status" class="gp-contact-status" role="status" aria-live="polite"></p>
+        </form>
       </div>
     </div>
   </div>
@@ -241,5 +251,93 @@
   })();
 </script>
 <script src="assets/lang-toggle.js"></script>
+<script>
+  // Contactformulier: verstuurt via /api/contact (Vercel-functie, mailt via
+  // de TransIP-mailbox naar info@goparallel.nl). Valideert eerst in de browser.
+  (function () {
+    var form = document.getElementById("gp-contact-form");
+    if (!form) return;
+    var status = document.getElementById("gp-contact-status");
+    var submit = document.getElementById("gp-contact-submit");
+    function isEn() {
+      try { return localStorage.getItem("gp-lang") === "en"; } catch (e) { return false; }
+    }
+    var T = {
+      nl: {
+        naam: "Vul je naam in.",
+        email: "Vul een geldig e-mailadres in.",
+        bericht: "Schrijf een kort bericht.",
+        sending: "Versturen…",
+        ok: "Bedankt, je bericht is verstuurd. Je krijgt binnen twee werkdagen een reactie.",
+        fail: "Versturen is niet gelukt. Probeer het later opnieuw of mail rechtstreeks naar <a href=\"mailto:info@goparallel.nl\">info@goparallel.nl</a>."
+      },
+      en: {
+        naam: "Please enter your name.",
+        email: "Please enter a valid email address.",
+        bericht: "Please write a short message.",
+        sending: "Sending…",
+        ok: "Thank you, your message has been sent. You will receive a reply within two working days.",
+        fail: "Sending failed. Please try again later or email <a href=\"mailto:info@goparallel.nl\">info@goparallel.nl</a> directly."
+      }
+    };
+    function t() { return isEn() ? T.en : T.nl; }
+    function setStatus(msg, kind) {
+      status.className = "gp-contact-status" + (kind ? " is-" + kind : "");
+      status.innerHTML = msg || "";
+    }
+    function mark(name, bad) {
+      var el = form.elements[name];
+      if (!el) return;
+      if (bad) el.setAttribute("aria-invalid", "true"); else el.removeAttribute("aria-invalid");
+    }
+    ["naam", "email", "bericht"].forEach(function (name) {
+      form.elements[name].addEventListener("input", function () {
+        mark(name, false);
+        if (status.classList.contains("is-error")) setStatus("");
+      });
+    });
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var data = {
+        naam: form.elements.naam.value.trim(),
+        email: form.elements.email.value.trim(),
+        onderwerp: form.elements.onderwerp.value,
+        bericht: form.elements.bericht.value.trim(),
+        website: form.elements.website.value
+      };
+      var bad = [];
+      if (!data.naam) bad.push("naam");
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email)) bad.push("email");
+      if (!data.bericht) bad.push("bericht");
+      ["naam", "email", "bericht"].forEach(function (n) { mark(n, bad.indexOf(n) !== -1); });
+      if (bad.length) {
+        setStatus(bad.map(function (n) { return t()[n]; }).join(" "), "error");
+        form.elements[bad[0]].focus();
+        return;
+      }
+      var label = submit.innerHTML;
+      submit.disabled = true;
+      submit.textContent = t().sending;
+      setStatus("");
+      fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(data)
+      })
+        .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { ok: r.ok && j.ok }; }); })
+        .catch(function () { return { ok: false }; })
+        .then(function (result) {
+          submit.disabled = false;
+          submit.innerHTML = label;
+          if (result.ok) {
+            form.reset();
+            setStatus(t().ok, "ok");
+          } else {
+            setStatus(t().fail, "error");
+          }
+        });
+    });
+  })();
+</script>
 </body>
 </html>
