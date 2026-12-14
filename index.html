@@ -206,26 +206,29 @@
   <!-- NAV -->
   <div class="gp-nav" style="background:#580D15;position:sticky;">
     <div class="gp-nav-cta">
-      <a href="https://app.goparallel.nl" class="gp-btn" style="background:rgba(253,177,58,.55);color:var(--gold-soft);border-color:var(--gold);border-width:1.5px;padding:9px 20px;font-size:14px;flex:none">Platform</a>
-      <div class="gp-cta-spacer" aria-hidden="true"><span style="width:28px;height:2px;flex:none"></span><span class="gp-eyebrow">Duale carrièrebegeleiding</span></div>
+      <div style="display:flex;align-items:center;gap:8px">
+        <button type="button" class="gp-lang-toggle" aria-label="Switch to English">EN</button>
+        <a href="https://app.goparallel.nl" class="gp-btn" style="background:rgba(253,177,58,.55);color:var(--gold-soft);border-color:var(--gold);border-width:1.5px;padding:9px 20px;font-size:14px;flex:none">Platform</a>
+      </div>
+      <div class="gp-cta-spacer" aria-hidden="true"><span style="width:28px;height:2px;flex:none"></span><span class="gp-eyebrow" data-en="Dual career coaching">Duale carrièrebegeleiding</span></div>
     </div>
     <a href="index.html" class="gp-nav-center" style="display:inline-flex">
       <span style="width:52px;height:52px;border-radius:10px;overflow:hidden;flex:none"><img src="uploads/pasted-1784494998198-0.png" alt="GoParallel" style="width:100%;height:100%;object-fit:cover;display:block"></span>
     </a>
     <div class="gp-nav-right" style="justify-self:end;display:flex;align-items:center;gap:20px">
       <nav class="gp-navlinks" style="align-items:center">
-        <a href="index.html" class="gp-nav-active" aria-current="page" style="color:rgba(255,255,255,.8)">Home</a>
-        <a href="trajecten.html" style="color:rgba(255,255,255,.8)">Trajecten</a>
-        <a href="over-mij.html" style="color:rgba(255,255,255,.8)">Over mij</a>
+        <a href="index.html" class="gp-nav-active" aria-current="page" style="color:rgba(255,255,255,.8)" data-en="Home">Home</a>
+        <a href="trajecten.html" style="color:rgba(255,255,255,.8)" data-en="Pathways">Trajecten</a>
+        <a href="over-mij.html" style="color:rgba(255,255,255,.8)" data-en="About me">Over mij</a>
       </nav>
       <a href="contact.html" class="gp-btn" style="background:transparent;color:rgba(255,241,206,.85);border-color:rgba(253,177,58,.5);border-width:1.5px;padding:9px 20px;font-size:14px;flex:none">Contact</a>
       <button type="button" id="gp-menu-toggle" class="gp-nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="gp-mobile-menu"><span></span><span></span><span></span></button>
     </div>
   </div>
   <div id="gp-mobile-menu" class="gp-mobile-menu">
-    <a href="index.html" class="gp-nav-active" aria-current="page">Home</a>
-    <a href="trajecten.html">Trajecten</a>
-    <a href="over-mij.html">Over mij</a>
+    <a href="index.html" class="gp-nav-active" aria-current="page" data-en="Home">Home</a>
+    <a href="trajecten.html" data-en="Pathways">Trajecten</a>
+    <a href="over-mij.html" data-en="About me">Over mij</a>
   </div>
 
   <!-- HERO -->
@@ -241,11 +244,11 @@
     <div style="position:absolute;inset:0;z-index:2;background:radial-gradient(60% 85% at 50% 45%, rgba(110,15,24,.92), rgba(110,15,24,.62) 55%, rgba(78,10,17,.88))"></div>
     <div id="gp-eyebrow-sticky" style="display:flex;align-items:center;justify-content:center;gap:12px">
       <span style="width:36px;height:1px;background:var(--gold)"></span>
-      <span class="gp-eyebrow" style="font-size:11px;letter-spacing:0.22em;color:#FFF1CE">Duale carrièrebegeleiding</span>
+      <span class="gp-eyebrow" style="font-size:11px;letter-spacing:0.22em;color:#FFF1CE" data-en="Dual career coaching">Duale carrièrebegeleiding</span>
       <span style="width:36px;height:1px;background:var(--gold)"></span>
     </div>
     <div style="position:relative;z-index:3;font-family:var(--font-script);font-size:clamp(48px,7vw,96px);line-height:0.85;margin-top:14px;color:var(--gold)"><span style="font-family:'Birthstone',cursive;font-size:1.11em;line-height:0">G</span><span style="margin-left:-.04em;margin-right:.1em">o</span>Para<span style="color:#FFF1CE">ll</span>el</div>
-    <h1 style="position:relative;z-index:3;margin:10px 0 0;font-family:var(--font-display);font-weight:500;font-size:clamp(15px,4.6vw,26px);line-height:1.15;white-space:nowrap">Sport én studie, parallel begeleid.</h1>
+    <h1 style="position:relative;z-index:3;margin:10px 0 0;font-family:var(--font-display);font-weight:500;font-size:clamp(15px,4.6vw,26px);line-height:1.15;white-space:nowrap" data-en="Sport and study, guided in parallel.">Sport én studie, parallel begeleid.</h1>
   </div>
 
   <div class="gp-blocks" style="padding-top:clamp(16px,2.5vw,32px)">
@@ -255,88 +258,88 @@
     <div class="gp-probleem-r">
       <figure class="gp-week">
         <figcaption>
-          <strong>Voorbeeldweek</strong>
+          <strong data-en="Example week">Voorbeeldweek</strong>
         </figcaption>
         <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:8px">
-          <div class="gp-week-day">Ma</div>
-          <div class="gp-week-day">Di</div>
-          <div class="gp-week-day">Wo</div>
-          <div class="gp-week-day">Do</div>
-          <div class="gp-week-day">Vr</div>
+          <div class="gp-week-day" data-en="Mon">Ma</div>
+          <div class="gp-week-day" data-en="Tue">Di</div>
+          <div class="gp-week-day" data-en="Wed">Wo</div>
+          <div class="gp-week-day" data-en="Thu">Do</div>
+          <div class="gp-week-day" data-en="Fri">Vr</div>
 
-          <div class="gp-week-cell gp-week-studie" style="white-space:nowrap"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5s-2-2-9-2v15c7 0 9 2 9 2s2-2 9-2V3c-7 0-9 2-9 2Z"/><path d="M12 5v15"/><path d="M15 3v4l1.5-1 1.5 1V3"/></svg>College&nbsp;9–13</div>
-          <div class="gp-week-cell gp-week-training"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="15" cy="4" r="1.6"/><path d="M8 21l2-5 3-2-1-4"/><path d="M12 14l3 1 2 4"/><path d="M9 11l3-3 3 1 2-2"/></svg>Ochtend&shy;training</div>
-          <div class="gp-week-cell gp-week-studie"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5s-2-2-9-2v15c7 0 9 2 9 2s2-2 9-2V3c-7 0-9 2-9 2Z"/><path d="M12 5v15"/><path d="M15 3v4l1.5-1 1.5 1V3"/></svg>Werk&shy;college</div>
-          <div class="gp-week-cell gp-week-training"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="15" cy="4" r="1.6"/><path d="M8 21l2-5 3-2-1-4"/><path d="M12 14l3 1 2 4"/><path d="M9 11l3-3 3 1 2-2"/></svg>Ochtend&shy;training</div>
-          <div class="gp-week-cell gp-week-studie"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5s-2-2-9-2v15c7 0 9 2 9 2s2-2 9-2V3c-7 0-9 2-9 2Z"/><path d="M12 5v15"/><path d="M15 3v4l1.5-1 1.5 1V3"/></svg>Tentamen</div>
+          <div class="gp-week-cell gp-week-studie" style="white-space:nowrap"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5s-2-2-9-2v15c7 0 9 2 9 2s2-2 9-2V3c-7 0-9 2-9 2Z"/><path d="M12 5v15"/><path d="M15 3v4l1.5-1 1.5 1V3"/></svg><span data-en="Class&nbsp;9–13">College&nbsp;9–13</span></div>
+          <div class="gp-week-cell gp-week-training"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="15" cy="4" r="1.6"/><path d="M8 21l2-5 3-2-1-4"/><path d="M12 14l3 1 2 4"/><path d="M9 11l3-3 3 1 2-2"/></svg><span data-en="Morning&nbsp;training">Ochtend&shy;training</span></div>
+          <div class="gp-week-cell gp-week-studie"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5s-2-2-9-2v15c7 0 9 2 9 2s2-2 9-2V3c-7 0-9 2-9 2Z"/><path d="M12 5v15"/><path d="M15 3v4l1.5-1 1.5 1V3"/></svg><span data-en="Seminar">Werk&shy;college</span></div>
+          <div class="gp-week-cell gp-week-training"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="15" cy="4" r="1.6"/><path d="M8 21l2-5 3-2-1-4"/><path d="M12 14l3 1 2 4"/><path d="M9 11l3-3 3 1 2-2"/></svg><span data-en="Morning&nbsp;training">Ochtend&shy;training</span></div>
+          <div class="gp-week-cell gp-week-studie"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5s-2-2-9-2v15c7 0 9 2 9 2s2-2 9-2V3c-7 0-9 2-9 2Z"/><path d="M12 5v15"/><path d="M15 3v4l1.5-1 1.5 1V3"/></svg><span data-en="Exam">Tentamen</span></div>
 
-          <div class="gp-week-cell gp-week-studie"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5s-2-2-9-2v15c7 0 9 2 9 2s2-2 9-2V3c-7 0-9 2-9 2Z"/><path d="M12 5v15"/><path d="M15 3v4l1.5-1 1.5 1V3"/></svg>Studeren</div>
-          <div class="gp-week-cell gp-week-studie"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5s-2-2-9-2v15c7 0 9 2 9 2s2-2 9-2V3c-7 0-9 2-9 2Z"/><path d="M12 5v15"/><path d="M15 3v4l1.5-1 1.5 1V3"/></svg>Tentamen</div>
-          <div class="gp-week-cell gp-week-training"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="15" cy="4" r="1.6"/><path d="M8 21l2-5 3-2-1-4"/><path d="M12 14l3 1 2 4"/><path d="M9 11l3-3 3 1 2-2"/></svg>Team&shy;training</div>
-          <div class="gp-week-cell gp-week-studie"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5s-2-2-9-2v15c7 0 9 2 9 2s2-2 9-2V3c-7 0-9 2-9 2Z"/><path d="M12 5v15"/><path d="M15 3v4l1.5-1 1.5 1V3"/></svg>Studeren</div>
-          <div class="gp-week-cell gp-week-rust"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13A7 7 0 1 1 9 4a5.5 5.5 0 0 0 9 9Z"/><path d="M19 3l.6 1.4L21 5l-1.4.6L19 7l-.6-1.4L17 5l1.4-.6Z"/></svg>Reistijd</div>
+          <div class="gp-week-cell gp-week-studie"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5s-2-2-9-2v15c7 0 9 2 9 2s2-2 9-2V3c-7 0-9 2-9 2Z"/><path d="M12 5v15"/><path d="M15 3v4l1.5-1 1.5 1V3"/></svg><span data-en="Study">Studeren</span></div>
+          <div class="gp-week-cell gp-week-studie"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5s-2-2-9-2v15c7 0 9 2 9 2s2-2 9-2V3c-7 0-9 2-9 2Z"/><path d="M12 5v15"/><path d="M15 3v4l1.5-1 1.5 1V3"/></svg><span data-en="Exam">Tentamen</span></div>
+          <div class="gp-week-cell gp-week-training"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="15" cy="4" r="1.6"/><path d="M8 21l2-5 3-2-1-4"/><path d="M12 14l3 1 2 4"/><path d="M9 11l3-3 3 1 2-2"/></svg><span data-en="Team&nbsp;training">Team&shy;training</span></div>
+          <div class="gp-week-cell gp-week-studie"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5s-2-2-9-2v15c7 0 9 2 9 2s2-2 9-2V3c-7 0-9 2-9 2Z"/><path d="M12 5v15"/><path d="M15 3v4l1.5-1 1.5 1V3"/></svg><span data-en="Study">Studeren</span></div>
+          <div class="gp-week-cell gp-week-rust"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13A7 7 0 1 1 9 4a5.5 5.5 0 0 0 9 9Z"/><path d="M19 3l.6 1.4L21 5l-1.4.6L19 7l-.6-1.4L17 5l1.4-.6Z"/></svg><span data-en="Travel time">Reistijd</span></div>
 
-          <div class="gp-week-cell gp-week-training"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="15" cy="4" r="1.6"/><path d="M8 21l2-5 3-2-1-4"/><path d="M12 14l3 1 2 4"/><path d="M9 11l3-3 3 1 2-2"/></svg>Avond&shy;training</div>
-          <div class="gp-week-cell gp-week-rust"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13A7 7 0 1 1 9 4a5.5 5.5 0 0 0 9 9Z"/><path d="M19 3l.6 1.4L21 5l-1.4.6L19 7l-.6-1.4L17 5l1.4-.6Z"/></svg>Herstel</div>
-          <div class="gp-week-cell gp-week-rust"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13A7 7 0 1 1 9 4a5.5 5.5 0 0 0 9 9Z"/><path d="M19 3l.6 1.4L21 5l-1.4.6L19 7l-.6-1.4L17 5l1.4-.6Z"/></svg>Vrije avond</div>
-          <div class="gp-week-cell gp-week-training"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="15" cy="4" r="1.6"/><path d="M8 21l2-5 3-2-1-4"/><path d="M12 14l3 1 2 4"/><path d="M9 11l3-3 3 1 2-2"/></svg>Training</div>
-          <div class="gp-week-cell gp-week-training"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="15" cy="4" r="1.6"/><path d="M8 21l2-5 3-2-1-4"/><path d="M12 14l3 1 2 4"/><path d="M9 11l3-3 3 1 2-2"/></svg>Wedstrijd</div>
+          <div class="gp-week-cell gp-week-training"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="15" cy="4" r="1.6"/><path d="M8 21l2-5 3-2-1-4"/><path d="M12 14l3 1 2 4"/><path d="M9 11l3-3 3 1 2-2"/></svg><span data-en="Evening&nbsp;training">Avond&shy;training</span></div>
+          <div class="gp-week-cell gp-week-rust"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13A7 7 0 1 1 9 4a5.5 5.5 0 0 0 9 9Z"/><path d="M19 3l.6 1.4L21 5l-1.4.6L19 7l-.6-1.4L17 5l1.4-.6Z"/></svg><span data-en="Recovery">Herstel</span></div>
+          <div class="gp-week-cell gp-week-rust"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13A7 7 0 1 1 9 4a5.5 5.5 0 0 0 9 9Z"/><path d="M19 3l.6 1.4L21 5l-1.4.6L19 7l-.6-1.4L17 5l1.4-.6Z"/></svg><span data-en="Evening off">Vrije avond</span></div>
+          <div class="gp-week-cell gp-week-training"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="15" cy="4" r="1.6"/><path d="M8 21l2-5 3-2-1-4"/><path d="M12 14l3 1 2 4"/><path d="M9 11l3-3 3 1 2-2"/></svg><span data-en="Training">Training</span></div>
+          <div class="gp-week-cell gp-week-training"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="15" cy="4" r="1.6"/><path d="M8 21l2-5 3-2-1-4"/><path d="M12 14l3 1 2 4"/><path d="M9 11l3-3 3 1 2-2"/></svg><span data-en="Match">Wedstrijd</span></div>
         </div>
         <div class="gp-week-legend-row">
-          <span class="gp-week-legend"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--ink-2)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5s-2-2-9-2v15c7 0 9 2 9 2s2-2 9-2V3c-7 0-9 2-9 2Z"/><path d="M12 5v15"/></svg>Studie</span>
-          <span class="gp-week-legend"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--ink-2)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="15" cy="4" r="1.6"/><path d="M8 21l2-5 3-2-1-4"/><path d="M12 14l3 1 2 4"/><path d="M9 11l3-3 3 1 2-2"/></svg>Training en wedstrijd</span>
-          <span class="gp-week-legend"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--ink-2)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13A7 7 0 1 1 9 4a5.5 5.5 0 0 0 9 9Z"/></svg>Vrij en herstel</span>
+          <span class="gp-week-legend"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--ink-2)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5s-2-2-9-2v15c7 0 9 2 9 2s2-2 9-2V3c-7 0-9 2-9 2Z"/><path d="M12 5v15"/></svg><span data-en="Study">Studie</span></span>
+          <span class="gp-week-legend"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--ink-2)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="15" cy="4" r="1.6"/><path d="M8 21l2-5 3-2-1-4"/><path d="M12 14l3 1 2 4"/><path d="M9 11l3-3 3 1 2-2"/></svg><span data-en="Training and matches">Training en wedstrijd</span></span>
+          <span class="gp-week-legend"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--ink-2)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13A7 7 0 1 1 9 4a5.5 5.5 0 0 0 9 9Z"/></svg><span data-en="Rest and recovery">Vrij en herstel</span></span>
         </div>
       </figure>
     </div>
     <div class="gp-probleem-l">
-      <h2 class="gp-probleem-h2">Vijf trainingen, twee tentamens<br class="gp-br-desk"> en een uitwedstrijd in één week.</h2>
-      <p>Zo ziet de agenda van veel (top)sport-studenten eruit.<br>Duale carrièrebegeleiding maakt het mogelijk om sport en studie gelijktijdig na te streven. GoParallel ondersteunt je bij het vinden van de juiste balans.<br>Sámen ontstaat één planning, zodat sport, studeren en vrije tijd naast elkaar kunnen bestaan.</p>
+      <h2 class="gp-probleem-h2" data-en="Five training sessions, two exams&lt;br class=&quot;gp-br-desk&quot;&gt; and an away match in one week.">Vijf trainingen, twee tentamens<br class="gp-br-desk"> en een uitwedstrijd in één week.</h2>
+      <p data-en="This is what the schedule of many (top) sport-students looks like.&lt;br&gt;Dual career coaching makes it possible to pursue sport and study at the same time. GoParallel helps you find the right balance.&lt;br&gt;Together, this results in one plan, so that sport, study and free time can exist side by side.">Zo ziet de agenda van veel (top)sport-studenten eruit.<br>Duale carrièrebegeleiding maakt het mogelijk om sport en studie gelijktijdig na te streven. GoParallel ondersteunt je bij het vinden van de juiste balans.<br>Sámen ontstaat één planning, zodat sport, studeren en vrije tijd naast elkaar kunnen bestaan.</p>
     </div>
   </section>
 
   <!-- VOOR WIE -->
   <div class="gp-block" style="background:transparent;border:0">
-    <div style="display:flex;align-items:center;justify-content:flex-start;gap:12px"><span style="width:28px;height:2px;background:var(--gold);border-radius:2px"></span><span class="gp-eyebrow" style="color:var(--gold-deep)">Voor wie</span></div>
+    <div style="display:flex;align-items:center;justify-content:flex-start;gap:12px"><span style="width:28px;height:2px;background:var(--gold);border-radius:2px"></span><span class="gp-eyebrow" style="color:var(--gold-deep)" data-en="Who it's for">Voor wie</span></div>
 
     <div class="gp-vw-routes">
-      <p class="gp-vw-intro">GoParallel werkt via twee routes: rechtstreeks met de sporter en de ouders/verzorgers, of via de school, bond of club.</p>
-      <p class="gp-vw-intro">Sport je zelf? Kijk bij Parallel Personal of jouw situatie ertussen staat.<br>Begeleid je talenten op een school, bij een bond of bij een club? Kijk bij Parallel Program naar de verschillende trajecten.</p>
-      <p class="gp-vw-intro">Staat jouw situatie er niet bij, maar denk je dat GoParallel iets voor je kan betekenen?<br>Neem dan gerust contact op, dan wordt bekeken wat mogelijk is.</p>
+      <p class="gp-vw-intro" data-en="GoParallel works through two routes: directly with the athlete and their parents/guardians, or via the school, federation or club.">GoParallel werkt via twee routes: rechtstreeks met de sporter en de ouders/verzorgers, of via de school, bond of club.</p>
+      <p class="gp-vw-intro" data-en="Do you play sport yourself? See Parallel Personal to find out if your situation is among them.&lt;br&gt;Do you guide talents at a school, federation or club? See Parallel Program for the different pathways.">Sport je zelf? Kijk bij Parallel Personal of jouw situatie ertussen staat.<br>Begeleid je talenten op een school, bij een bond of bij een club? Kijk bij Parallel Program naar de verschillende trajecten.</p>
+      <p class="gp-vw-intro" data-en="Isn't your situation listed, but you think GoParallel could help?&lt;br&gt;Feel free to get in touch, and we'll look at what's possible.">Staat jouw situatie er niet bij, maar denk je dat GoParallel iets voor je kan betekenen?<br>Neem dan gerust contact op, dan wordt bekeken wat mogelijk is.</p>
       <div class="gp-vw-tabs" role="tablist" aria-label="Route">
         <button type="button" class="gp-vw-tab" role="tab" id="vw-tab-personal" aria-controls="vw-panel-personal" aria-selected="true">
-          <strong>Parallel Personal</strong><small>Persoonlijke gesprekken voor (top)sporters</small>
+          <strong>Parallel Personal</strong><small data-en="Personal conversations for (top) athletes">Persoonlijke gesprekken voor (top)sporters</small>
         </button>
         <button type="button" class="gp-vw-tab" role="tab" id="vw-tab-program" aria-controls="vw-panel-program" aria-selected="false" tabindex="-1">
-          <strong>Parallel Program</strong><small>Voor scholen, bonden en clubs</small>
+          <strong>Parallel Program</strong><small data-en="For schools, federations and clubs">Voor scholen, bonden en clubs</small>
         </button>
       </div>
 
       <div class="gp-vw-panel gp-vw-personal" role="tabpanel" id="vw-panel-personal" aria-labelledby="vw-tab-personal">
         <div class="gp-vw-cards">
-          <div class="gp-vw-card"><strong>Op een kantelpunt</strong><span>Je voelt dat er keuzes aankomen en wilt ontdekken welke mogelijkheden bij je passen. Hier mag je hardop nadenken over je volgende stap, zonder dat je sportclub of opleiding meekijkt.</span></div>
-          <div class="gp-vw-card"><strong>Na een deselectie</strong><span>Wanneer je sportcarrière onverwacht verandert, roept dat veel vragen op. Samen geven we aandacht aan wat geweest is en kijken we vooruit naar nieuwe mogelijkheden.</span></div>
-          <div class="gp-vw-card"><strong>Net gestopt</strong><span>Na de topsport ontstaat ruimte voor nieuwe keuzes. Samen bouwen we aan een nieuw ritme met aandacht voor studie, werk en persoonlijke ontwikkeling.</span></div>
-          <div class="gp-vw-card"><strong>Geblesseerd</strong><span>Tijdens je herstel krijg je de ruimte om verder te kijken dan alleen je comeback. Samen verkennen we verschillende mogelijkheden voor de toekomst.</span></div>
-          <div class="gp-vw-card"><strong>Leven voor je&nbsp;sport</strong><span>Topsport staat centraal in alles wat je doet. Samen houden we ook zicht op wat ná je sportcarrière komt.</span></div>
+          <div class="gp-vw-card"><strong data-en="At a turning point">Op een kantelpunt</strong><span data-en="You feel choices are coming up and want to discover which options suit you. Here you can think out loud about your next step, without your sports club or school looking over your shoulder.">Je voelt dat er keuzes aankomen en wilt ontdekken welke mogelijkheden bij je passen. Hier mag je hardop nadenken over je volgende stap, zonder dat je sportclub of opleiding meekijkt.</span></div>
+          <div class="gp-vw-card"><strong data-en="After a deselection">Na een deselectie</strong><span data-en="When your sports career changes unexpectedly, it raises many questions. Together we pay attention to what has happened and look ahead to new possibilities.">Wanneer je sportcarrière onverwacht verandert, roept dat veel vragen op. Samen geven we aandacht aan wat geweest is en kijken we vooruit naar nieuwe mogelijkheden.</span></div>
+          <div class="gp-vw-card"><strong data-en="Just stopped">Net gestopt</strong><span data-en="After top-level sport, room opens up for new choices. Together we build a new rhythm, with attention to study, work and personal development.">Na de topsport ontstaat ruimte voor nieuwe keuzes. Samen bouwen we aan een nieuw ritme met aandacht voor studie, werk en persoonlijke ontwikkeling.</span></div>
+          <div class="gp-vw-card"><strong data-en="Injured">Geblesseerd</strong><span data-en="During your recovery you get the space to look beyond just your comeback. Together we explore different possibilities for the future.">Tijdens je herstel krijg je de ruimte om verder te kijken dan alleen je comeback. Samen verkennen we verschillende mogelijkheden voor de toekomst.</span></div>
+          <div class="gp-vw-card"><strong data-en="Living for your&nbsp;sport">Leven voor je&nbsp;sport</strong><span data-en="Top-level sport is central to everything you do. Together we also keep an eye on what comes after your sports career.">Topsport staat centraal in alles wat je doet. Samen houden we ook zicht op wat ná je sportcarrière komt.</span></div>
         </div>
         <div class="gp-vw-cta-row">
-          <a href="trajecten.html#personal" class="gp-vw-cta-link">Bekijk de trajecten</a>
-          <a href="contact.html" class="gp-vw-cta-btn">Plan een kennismaking</a>
+          <a href="trajecten.html#personal" class="gp-vw-cta-link" data-en="View the pathways">Bekijk de trajecten</a>
+          <a href="contact.html" class="gp-vw-cta-btn" data-en="Plan an introduction">Plan een kennismaking</a>
         </div>
       </div>
 
       <div class="gp-vw-panel gp-vw-program" role="tabpanel" id="vw-panel-program" aria-labelledby="vw-tab-program">
         <div class="gp-vw-cards">
-          <div class="gp-vw-card"><strong>Overstap naar mbo, hbo of wo</strong><span>(Top)sporters worden begeleid bij de stap naar een vervolgopleiding. Zo kunnen zij hun sportieve ambities blijven combineren met hun studie.</span></div>
-          <div class="gp-vw-card"><strong>Sportbonden</strong><span>(Top)sporttalenten worden begeleid in hun sportieve en persoonlijke ontwikkeling, met aandacht voor hun toekomst binnen én buiten de sport.</span></div>
-          <div class="gp-vw-card"><strong>Sportacademies</strong><span>Voor sporters in een topsportomgeving waar alles in het teken staat van presteren, is er begeleiding bij het ontwikkelen van perspectief voor de toekomst.</span></div>
-          <div class="gp-vw-card"><strong>Clubs met selectieteams</strong><span>Clubs worden geholpen hun selectiespelers te begeleiden in de balans tussen trainen, wedstrijden en school.</span></div>
-          <div class="gp-vw-card gp-vw-highlight"><strong>Maatwerk bespreken</strong><span>Past geen van de trajecten precies? Neem contact op, dan stemmen we het traject af op uw organisatie.</span></div>
+          <div class="gp-vw-card"><strong data-en="Transition to mbo, hbo or university">Overstap naar mbo, hbo of wo</strong><span data-en="(Top) athletes are guided through the step to a follow-up education. This way they can keep combining their sporting ambitions with their studies.">(Top)sporters worden begeleid bij de stap naar een vervolgopleiding. Zo kunnen zij hun sportieve ambities blijven combineren met hun studie.</span></div>
+          <div class="gp-vw-card"><strong data-en="Sports federations">Sportbonden</strong><span data-en="(Top) sporting talents are guided in their athletic and personal development, with attention to their future both within and beyond sport.">(Top)sporttalenten worden begeleid in hun sportieve en persoonlijke ontwikkeling, met aandacht voor hun toekomst binnen én buiten de sport.</span></div>
+          <div class="gp-vw-card"><strong data-en="Sports academies">Sportacademies</strong><span data-en="For athletes in a high-performance environment where everything revolves around performing, there is guidance in developing perspective for the future.">Voor sporters in een topsportomgeving waar alles in het teken staat van presteren, is er begeleiding bij het ontwikkelen van perspectief voor de toekomst.</span></div>
+          <div class="gp-vw-card"><strong data-en="Clubs with selection teams">Clubs met selectieteams</strong><span data-en="Clubs are helped to guide their selection players in balancing training, matches and school.">Clubs worden geholpen hun selectiespelers te begeleiden in de balans tussen trainen, wedstrijden en school.</span></div>
+          <div class="gp-vw-card gp-vw-highlight"><strong data-en="Discuss a custom approach">Maatwerk bespreken</strong><span data-en="None of the pathways quite fit? Get in touch, and we'll tailor the pathway to your organisation.">Past geen van de trajecten precies? Neem contact op, dan stemmen we het traject af op uw organisatie.</span></div>
         </div>
         <div class="gp-vw-cta-row">
-          <a href="trajecten.html#program" class="gp-vw-cta-link">Bekijk de trajecten</a>
-          <a href="contact.html" class="gp-vw-cta-btn">Neem contact op</a>
+          <a href="trajecten.html#program" class="gp-vw-cta-link" data-en="View the pathways">Bekijk de trajecten</a>
+          <a href="contact.html" class="gp-vw-cta-btn" data-en="Get in touch">Neem contact op</a>
         </div>
       </div>
     </div>
@@ -346,19 +349,19 @@
   <!-- AANPAK -->
   <div id="aanpak" class="gp-block" style="scroll-margin-top:64px;max-width:none;width:calc(100% + 32px);margin:0 -16px;box-sizing:border-box;padding-left:0;padding-right:0">
     <div style="max-width:1240px;margin:0 auto;padding:0 clamp(20px,5vw,64px);box-sizing:border-box">
-    <div style="display:flex;align-items:center;gap:12px"><span style="width:28px;height:2px;background:var(--gold);border-radius:2px"></span><span class="gp-eyebrow" style="color:var(--gold-deep)">DE AANPAK</span></div>
-    <h2 style="font-family:var(--font-display);font-weight:600;font-size:clamp(26px,3.4vw,32px);line-height:1.2;margin-top:14px">Sport, studie en toekomst als <i style="color:#E0922A">één</i> geheel</h2>
-    <p style="font-size:16.5px;line-height:1.6;color:var(--ink-2);max-width:780px;margin-top:16px">De begeleiding van (top)sport-studenten vraagt om samenhang tussen school, sportclub en thuis. GoParallel brengt deze werelden bij elkaar.</p>
-    <p style="font-size:16.5px;line-height:1.6;color:var(--ink-2);max-width:780px;margin-top:16px">Door sport, studie en persoonlijke ontwikkeling samen te brengen, ontstaat meer overzicht en wordt duidelijk welke keuzes nodig zijn om richting te geven aan de toekomst ná de (top)sportcarrière.</p>
+    <div style="display:flex;align-items:center;gap:12px"><span style="width:28px;height:2px;background:var(--gold);border-radius:2px"></span><span class="gp-eyebrow" style="color:var(--gold-deep)" data-en="THE APPROACH">DE AANPAK</span></div>
+    <h2 style="font-family:var(--font-display);font-weight:600;font-size:clamp(26px,3.4vw,32px);line-height:1.2;margin-top:14px" data-en="Sport, study and future as &lt;i style=&quot;color:#E0922A&quot;&gt;one&lt;/i&gt; whole">Sport, studie en toekomst als <i style="color:#E0922A">één</i> geheel</h2>
+    <p style="font-size:16.5px;line-height:1.6;color:var(--ink-2);max-width:780px;margin-top:16px" data-en="Guiding (top) sport-students requires coherence between school, sports club and home. GoParallel brings these worlds together.">De begeleiding van (top)sport-studenten vraagt om samenhang tussen school, sportclub en thuis. GoParallel brengt deze werelden bij elkaar.</p>
+    <p style="font-size:16.5px;line-height:1.6;color:var(--ink-2);max-width:780px;margin-top:16px" data-en="By bringing sport, study and personal development together, more overview emerges and it becomes clear which choices are needed to give direction to the future after the (top-level) sports career.">Door sport, studie en persoonlijke ontwikkeling samen te brengen, ontstaat meer overzicht en wordt duidelijk welke keuzes nodig zijn om richting te geven aan de toekomst ná de (top)sportcarrière.</p>
     <div style="max-width:780px;margin-top:28px">
-      <div style="font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3);margin-bottom:14px">Werkwijze</div>
-      <p style="font-size:16px;line-height:1.6;color:var(--ink-2)">De aanpak is efficiënt en doelgericht: één geïntegreerde jaarplanning voor sport en studie die zorgt voor overzicht. Vanuit die basis wordt zelfsturing gestimuleerd en worden (top)sport-studenten begeleid bij het maken van bewuste keuzes tijdens en ná de (top)sport.</p>
+      <div style="font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3);margin-bottom:14px" data-en="Approach">Werkwijze</div>
+      <p style="font-size:16px;line-height:1.6;color:var(--ink-2)" data-en="The approach is efficient and goal-oriented: one integrated annual plan for sport and study that creates overview. From that basis, self-direction is encouraged and (top) sport-students are guided in making conscious choices during and after their (top-level) sport.">De aanpak is efficiënt en doelgericht: één geïntegreerde jaarplanning voor sport en studie die zorgt voor overzicht. Vanuit die basis wordt zelfsturing gestimuleerd en worden (top)sport-studenten begeleid bij het maken van bewuste keuzes tijdens en ná de (top)sport.</p>
     </div>
-    <p style="font-size:16.5px;line-height:1.6;color:var(--ink-2);max-width:780px;margin-top:24px">De aanpak bouwt in drie lagen op elkaar voort, van dagelijkse regie tot langetermijnvisie.</p>
+    <p style="font-size:16.5px;line-height:1.6;color:var(--ink-2);max-width:780px;margin-top:24px" data-en="The approach builds up in three layers, from day-to-day direction to a long-term vision.">De aanpak bouwt in drie lagen op elkaar voort, van dagelijkse regie tot langetermijnvisie.</p>
     <div class="gp-layers">
-      <div class="gp-layer-item"><span class="gp-layer-num">1</span><strong>Visie</strong><span>Heldere richting voor studie en carrière ná de sport.</span></div>
-      <div class="gp-layer-item"><span class="gp-layer-num">2</span><strong>Planning</strong><span>Concrete duale jaarplanning, met sport &amp; studie geïntegreerd.</span></div>
-      <div class="gp-layer-item"><span class="gp-layer-num">3</span><strong>Zelfsturing</strong><span>Vaardigheden om zelf keuzes te maken en regie te nemen.</span></div>
+      <div class="gp-layer-item"><span class="gp-layer-num">1</span><strong data-en="Vision">Visie</strong><span data-en="Clear direction for study and career after sport.">Heldere richting voor studie en carrière ná de sport.</span></div>
+      <div class="gp-layer-item"><span class="gp-layer-num">2</span><strong data-en="Planning">Planning</strong><span data-en="Concrete dual annual plan, with sport &amp; study integrated.">Concrete duale jaarplanning, met sport &amp; studie geïntegreerd.</span></div>
+      <div class="gp-layer-item"><span class="gp-layer-num">3</span><strong data-en="Self-direction">Zelfsturing</strong><span data-en="Skills to make your own choices and take the lead.">Vaardigheden om zelf keuzes te maken en regie te nemen.</span></div>
     </div>
     </div>
   </div>
@@ -366,27 +369,27 @@
   <!-- PLATFORM + RESULTATEN -->
   <div class="gp-platform-row" style="margin-top:clamp(40px,6vw,72px)">
   <div id="platform" class="gp-block" style="scroll-margin-top:64px;max-width:none;width:100%;margin:0;background:var(--bordeaux-darker);color:#fff;box-sizing:border-box">
-    <div style="display:flex;align-items:center;gap:12px"><span style="width:28px;height:2px;background:var(--gold);border-radius:2px"></span><span class="gp-eyebrow" style="color:var(--gold)">Het begeleidingsplatform</span></div>
-    <h2 style="font-family:var(--font-display);font-weight:600;font-size:clamp(26px,3.4vw,32px);line-height:1.2;margin-top:16px;max-width:720px;color:#fff">Het platform achter elk traject:<br><span style="font-family:var(--font-script);font-size:1.2em;color:var(--gold);font-weight:400">app.&nbsp;goparallel.nl</span></h2>
+    <div style="display:flex;align-items:center;gap:12px"><span style="width:28px;height:2px;background:var(--gold);border-radius:2px"></span><span class="gp-eyebrow" style="color:var(--gold)" data-en="The coaching platform">Het begeleidingsplatform</span></div>
+    <h2 style="font-family:var(--font-display);font-weight:600;font-size:clamp(26px,3.4vw,32px);line-height:1.2;margin-top:16px;max-width:720px;color:#fff" data-en="The platform behind every pathway:&lt;br&gt;&lt;span style=&quot;font-family:var(--font-script);font-size:1.2em;color:var(--gold);font-weight:400&quot;&gt;app.&amp;nbsp;goparallel.nl&lt;/span&gt;">Het platform achter elk traject:<br><span style="font-family:var(--font-script);font-size:1.2em;color:var(--gold);font-weight:400">app.&nbsp;goparallel.nl</span></h2>
 
-    <p style="font-size:16.5px;line-height:1.6;color:rgba(255,255,255,.75);max-width:880px;margin-top:16px">Het platform is de centrale werkplek voor (top)sport-studenten, begeleiders, docenten en sportcoaches.</p>
+    <p style="font-size:16.5px;line-height:1.6;color:rgba(255,255,255,.75);max-width:880px;margin-top:16px" data-en="The platform is the central workspace for (top) sport-students, coaches, teachers and sports coaches.">Het platform is de centrale werkplek voor (top)sport-studenten, begeleiders, docenten en sportcoaches.</p>
     <div style="margin-top:28px;text-align:center">
       <a href="https://app.goparallel.nl" class="gp-btn" style="background:var(--gold);color:var(--ink);border-color:var(--gold);border-width:1.5px;min-height:44px;box-sizing:border-box">Platform</a>
     </div>
     <div style="margin-top:94px">
-      <div style="font-family:var(--font-display);font-weight:600;font-size:19px;color:var(--gold);padding-bottom:16px;border-bottom:2px solid var(--gold)">Rollen binnen het platform</div>
+      <div style="font-family:var(--font-display);font-weight:600;font-size:19px;color:var(--gold);padding-bottom:16px;border-bottom:2px solid var(--gold)" data-en="Roles within the platform">Rollen binnen het platform</div>
       <div class="gp-plat" style="display:grid;grid-template-columns:1fr;gap:20px;margin-top:20px">
         <div class="gp-plat-item">
           <div style="font-family:var(--font-display);font-weight:600;font-size:16px;color:var(--gold)">(top)sport-student</div>
-          <p style="font-size:13.5px;line-height:1.5;color:rgba(255,255,255,.72);margin-top:8px">Eigen weekplanning, doelen, taken en gespreksverslagen.</p>
+          <p style="font-size:13.5px;line-height:1.5;color:rgba(255,255,255,.72);margin-top:8px" data-en="Own weekly plan, goals, tasks and conversation notes.">Eigen weekplanning, doelen, taken en gespreksverslagen.</p>
         </div>
         <div class="gp-plat-item">
-          <div style="font-family:var(--font-display);font-weight:600;font-size:16px;color:var(--gold)">Docenten &amp; sportcoaches</div>
-          <p style="font-size:13.5px;line-height:1.5;color:rgba(255,255,255,.72);margin-top:8px">Inzicht in de weekplanning van gekoppelde (top)sport-studenten</p>
+          <div style="font-family:var(--font-display);font-weight:600;font-size:16px;color:var(--gold)" data-en="Teachers &amp; sports coaches">Docenten &amp; sportcoaches</div>
+          <p style="font-size:13.5px;line-height:1.5;color:rgba(255,255,255,.72);margin-top:8px" data-en="Insight into the weekly plan of linked (top) sport-students">Inzicht in de weekplanning van gekoppelde (top)sport-studenten</p>
         </div>
         <div class="gp-plat-item">
-          <div style="font-family:var(--font-display);font-weight:600;font-size:16px;color:var(--gold)">Begeleider GoParallel</div>
-          <p style="font-size:13.5px;line-height:1.5;color:rgba(255,255,255,.72);margin-top:8px">Volgt de voortgang van gekoppelde (top)sport-studenten</p>
+          <div style="font-family:var(--font-display);font-weight:600;font-size:16px;color:var(--gold)" data-en="GoParallel coach">Begeleider GoParallel</div>
+          <p style="font-size:13.5px;line-height:1.5;color:rgba(255,255,255,.72);margin-top:8px" data-en="Follows the progress of linked (top) sport-students">Volgt de voortgang van gekoppelde (top)sport-studenten</p>
         </div>
       </div>
     </div>
@@ -394,17 +397,17 @@
 
   <!-- RESULTATEN -->
   <div id="resultaten" class="gp-block" style="scroll-margin-top:64px;max-width:none;width:100%;margin:0;background:transparent;box-sizing:border-box">
-    <div style="display:flex;align-items:center;gap:12px"><span style="width:28px;height:2px;background:var(--gold);border-radius:2px"></span><span class="gp-eyebrow" style="color:var(--gold-deep)">Resultaten</span></div>
-    <h2 style="font-family:var(--font-display);font-weight:600;font-size:clamp(26px,3.4vw,32px);line-height:1.2;margin-top:12px">Één systeem,&nbsp;<span style="color: #E0922A; font-style: italic">drie&nbsp;</span>keer winst.</h2>
-    <p style="font-size:16.5px;line-height:1.6;color:var(--ink-2);margin-top:16px">Eén aanpak met directe opbrengst: een krachtige samenwerking tussen topsport‑student, ouders, school en sportclub. <br>De (top)sport-student krijgt overzicht en grip op zijn planning, terwijl ouders helder inzicht krijgen in de balans tussen sport en studie. <br>Scholen en sportclubs profiteren van betere afstemming en bieden duurzame begeleiding, waardoor prestaties en welzijn versterkt worden</p>
+    <div style="display:flex;align-items:center;gap:12px"><span style="width:28px;height:2px;background:var(--gold);border-radius:2px"></span><span class="gp-eyebrow" style="color:var(--gold-deep)" data-en="Results">Resultaten</span></div>
+    <h2 style="font-family:var(--font-display);font-weight:600;font-size:clamp(26px,3.4vw,32px);line-height:1.2;margin-top:12px" data-en="One system,&amp;nbsp;&lt;span style=&quot;color: #E0922A; font-style: italic&quot;&gt;three&amp;nbsp;&lt;/span&gt;times the benefit.">Één systeem,&nbsp;<span style="color: #E0922A; font-style: italic">drie&nbsp;</span>keer winst.</h2>
+    <p style="font-size:16.5px;line-height:1.6;color:var(--ink-2);margin-top:16px" data-en="One approach with direct benefit: a strong collaboration between the (top-level) sport-student, parents, school and sports club. &lt;br&gt;The (top) sport-student gets overview and control over their planning, while parents get clear insight into the balance between sport and study. &lt;br&gt;Schools and sports clubs benefit from better coordination and offer sustainable guidance, strengthening performance and wellbeing">Eén aanpak met directe opbrengst: een krachtige samenwerking tussen topsport‑student, ouders, school en sportclub. <br>De (top)sport-student krijgt overzicht en grip op zijn planning, terwijl ouders helder inzicht krijgen in de balans tussen sport en studie. <br>Scholen en sportclubs profiteren van betere afstemming en bieden duurzame begeleiding, waardoor prestaties en welzijn versterkt worden</p>
     <div style="max-width:640px;margin-top:36px">
       <div style="width:fit-content;max-width:100%">
-        <div style="font-family:var(--font-display);font-weight:600;font-size:19px;color:var(--bordeaux-deep);padding-bottom:16px;border-bottom:2px solid var(--bordeaux-deep)">Voor de (top)sport-student</div>
+        <div style="font-family:var(--font-display);font-weight:600;font-size:19px;color:var(--bordeaux-deep);padding-bottom:16px;border-bottom:2px solid var(--bordeaux-deep)" data-en="For the (top) sport-student">Voor de (top)sport-student</div>
         <ul class="gp-check" style="margin-top:20px">
-          <li><span style="flex:none;width:34px;height:34px;border-radius:10px;background:var(--bordeaux-deep);color:var(--gold);display:inline-flex;align-items:center;justify-content:center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M7 21h10"></path><path d="M5 7h14M5 7l-2.5 5a3 3 0 0 0 5 0zM19 7l-2.5 5a3 3 0 0 0 5 0z"></path></svg></span><span>Meer rust en overzicht door één jaarplanning</span></li>
-          <li><span style="flex:none;width:34px;height:34px;border-radius:10px;background:var(--bordeaux-deep);color:var(--gold);display:inline-flex;align-items:center;justify-content:center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="16" rx="2.5"></rect><path d="M3 9h18M8 2.5v4M16 2.5v4"></path><path d="m8.5 13.5 1.8 1.8L14.5 12"></path></svg></span><span>Grip op sportprogramma en studiebelasting</span></li>
-          <li><span style="flex:none;width:34px;height:34px;border-radius:10px;background:var(--bordeaux-deep);color:var(--gold);display:inline-flex;align-items:center;justify-content:center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M15.5 8.5l-2 5-5 2 2-5z"></path></svg></span><span>Lange termijn visie op studie en loopbaan ná de sport</span></li>
-          <li><span style="flex:none;width:34px;height:34px;border-radius:10px;background:var(--bordeaux-deep);color:var(--gold);display:inline-flex;align-items:center;justify-content:center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c0-4 3.5-6 8-6s8 2 8 6"></path></svg></span><span>Eigenaarschap over eigen toekomst</span></li>
+          <li><span style="flex:none;width:34px;height:34px;border-radius:10px;background:var(--bordeaux-deep);color:var(--gold);display:inline-flex;align-items:center;justify-content:center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M7 21h10"></path><path d="M5 7h14M5 7l-2.5 5a3 3 0 0 0 5 0zM19 7l-2.5 5a3 3 0 0 0 5 0z"></path></svg></span><span data-en="More calm and overview through one annual plan">Meer rust en overzicht door één jaarplanning</span></li>
+          <li><span style="flex:none;width:34px;height:34px;border-radius:10px;background:var(--bordeaux-deep);color:var(--gold);display:inline-flex;align-items:center;justify-content:center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="16" rx="2.5"></rect><path d="M3 9h18M8 2.5v4M16 2.5v4"></path><path d="m8.5 13.5 1.8 1.8L14.5 12"></path></svg></span><span data-en="Control over sports programme and study load">Grip op sportprogramma en studiebelasting</span></li>
+          <li><span style="flex:none;width:34px;height:34px;border-radius:10px;background:var(--bordeaux-deep);color:var(--gold);display:inline-flex;align-items:center;justify-content:center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M15.5 8.5l-2 5-5 2 2-5z"></path></svg></span><span data-en="Long-term vision on study and career after sport">Lange termijn visie op studie en loopbaan ná de sport</span></li>
+          <li><span style="flex:none;width:34px;height:34px;border-radius:10px;background:var(--bordeaux-deep);color:var(--gold);display:inline-flex;align-items:center;justify-content:center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c0-4 3.5-6 8-6s8 2 8 6"></path></svg></span><span data-en="Ownership of your own future">Eigenaarschap over eigen toekomst</span></li>
         </ul>
       </div>
     </div>
@@ -418,8 +421,8 @@
   <div id="contact" style="scroll-margin-top:64px;max-width:1240px;margin:0 auto;width:100%;box-sizing:border-box;padding:clamp(16px,3vw,36px) clamp(20px,5vw,64px) 0">
     <div style="text-align:center">
       <div style="display:inline-block;text-align:left">
-        <span class="gp-eyebrow" style="color:var(--gold)">— Contact</span>
-        <p class="gp-footer-zin" style="font-size:16px;line-height:1.6;color:rgba(255,255,255,.75);margin-top:4px;white-space:nowrap">In een vrijblijvend kennismakingsgesprek wordt bekeken hoe deze aanpak aansluit op de huidige begeleiding.</p>
+        <span class="gp-eyebrow" style="color:var(--gold)" data-en="— Contact">— Contact</span>
+        <p class="gp-footer-zin" style="font-size:16px;line-height:1.6;color:rgba(255,255,255,.75);margin-top:4px;white-space:nowrap" data-en="A no-obligation introductory conversation shows how this approach fits with the current guidance.">In een vrijblijvend kennismakingsgesprek wordt bekeken hoe deze aanpak aansluit op de huidige begeleiding.</p>
       </div>
     </div>
     <div style="display:flex;align-items:center;justify-content:center;gap:64px;flex-wrap:wrap;margin-top:28px;padding-bottom:20px">
@@ -434,7 +437,7 @@
     </div>
   </div>
   <div class="gp-footer-inner" style="max-width:1080px;margin:28px auto 0;display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:0;padding:12px 48px;border-top:1px solid rgba(253,177,58,.22);flex-wrap:wrap;box-sizing:border-box">
-    <a href="privacyverklaring.html" style="font-size:13px;color:rgba(255,255,255,.75);text-decoration:underline">Privacyverklaring</a>
+    <a href="privacyverklaring.html" style="font-size:13px;color:rgba(255,255,255,.75);text-decoration:underline" data-en="Privacy policy">Privacyverklaring</a>
     <span style="font-size:13px;color:rgba(255,255,255,.55);margin-left:auto">© 2026 GoParallel — Remke Hekers</span>
   </div>
   </div>
@@ -444,8 +447,8 @@
 </x-dc>
 
 <div id="gp-cookie-banner" style="position:fixed;left:0;right:0;bottom:0;z-index:1000;display:none;flex-wrap:wrap;align-items:center;justify-content:center;gap:16px;background:#4E0A11;padding:16px 24px;font-family:'Hanken Grotesk',sans-serif">
-  <p style="max-width:640px;text-align:center;font-size:13.5px;line-height:1.5;color:#F0D49A;margin:0">Deze website gebruikt technisch noodzakelijke functies en anonieme bezoekersstatistieken — geen tracking- of analysecookies.</p>
-  <button type="button" id="gp-cookie-ok" style="flex:none;border-radius:999px;border:none;background:#FDB13A;color:#2A1A1A;font-family:'Hanken Grotesk',sans-serif;font-weight:600;font-size:13px;padding:9px 18px;cursor:pointer">Begrepen</button>
+  <p style="max-width:640px;text-align:center;font-size:13.5px;line-height:1.5;color:#F0D49A;margin:0" data-en="This website uses technically necessary functions and anonymous visitor statistics — no tracking or analytics cookies.">Deze website gebruikt technisch noodzakelijke functies en anonieme bezoekersstatistieken — geen tracking- of analysecookies.</p>
+  <button type="button" id="gp-cookie-ok" style="flex:none;border-radius:999px;border:none;background:#FDB13A;color:#2A1A1A;font-family:'Hanken Grotesk',sans-serif;font-weight:600;font-size:13px;padding:9px 18px;cursor:pointer" data-en="Got it">Begrepen</button>
 </div>
 <script>
   // Plain DOM script, buiten de x-dc/support.js-runtime om (zelfde aanpak
@@ -667,5 +670,6 @@
     }, 300);
   })();
 </script>
+<script src="assets/lang-toggle.js"></script>
 </body>
 </html>

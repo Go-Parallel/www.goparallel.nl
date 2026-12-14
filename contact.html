@@ -66,33 +66,36 @@
   <!-- NAV -->
   <div class="gp-nav" style="background:#580D15;position:sticky;">
     <div class="gp-nav-cta">
-      <a href="https://app.goparallel.nl" class="gp-btn" style="background:rgba(253,177,58,.55);color:var(--gold-soft);border-color:var(--gold);border-width:1.5px;padding:9px 20px;font-size:14px;flex:none">Platform</a>
-      <div class="gp-cta-spacer" aria-hidden="true"><span style="width:28px;height:2px;flex:none"></span><span class="gp-eyebrow">Duale carrièrebegeleiding</span></div>
+      <div style="display:flex;align-items:center;gap:8px">
+        <button type="button" class="gp-lang-toggle" aria-label="Switch to English">EN</button>
+        <a href="https://app.goparallel.nl" class="gp-btn" style="background:rgba(253,177,58,.55);color:var(--gold-soft);border-color:var(--gold);border-width:1.5px;padding:9px 20px;font-size:14px;flex:none">Platform</a>
+      </div>
+      <div class="gp-cta-spacer" aria-hidden="true"><span style="width:28px;height:2px;flex:none"></span><span class="gp-eyebrow" data-en="Dual career coaching">Duale carrièrebegeleiding</span></div>
     </div>
     <a href="index.html" class="gp-nav-center" style="display:inline-flex">
       <span style="width:52px;height:52px;border-radius:10px;overflow:hidden;flex:none"><img src="uploads/pasted-1784494998198-0.png" alt="GoParallel" style="width:100%;height:100%;object-fit:cover;display:block"></span>
     </a>
     <div class="gp-nav-right" style="justify-self:end;display:flex;align-items:center;gap:20px">
       <nav class="gp-navlinks" style="align-items:center">
-        <a href="index.html" style="color:rgba(255,255,255,.8)">Home</a>
-        <a href="trajecten.html" style="color:rgba(255,255,255,.8)">Trajecten</a>
-        <a href="over-mij.html" style="color:rgba(255,255,255,.8)">Over mij</a>
+        <a href="index.html" style="color:rgba(255,255,255,.8)" data-en="Home">Home</a>
+        <a href="trajecten.html" style="color:rgba(255,255,255,.8)" data-en="Pathways">Trajecten</a>
+        <a href="over-mij.html" style="color:rgba(255,255,255,.8)" data-en="About me">Over mij</a>
       </nav>
       <a href="contact.html" class="gp-btn" aria-current="page" style="background:transparent;color:rgba(255,241,206,.85);border-color:rgba(253,177,58,.5);border-width:1.5px;padding:9px 20px;font-size:14px;flex:none">Contact</a>
       <button type="button" id="gp-menu-toggle" class="gp-nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="gp-mobile-menu"><span></span><span></span><span></span></button>
     </div>
   </div>
   <div id="gp-mobile-menu" class="gp-mobile-menu">
-    <a href="index.html">Home</a>
-    <a href="trajecten.html">Trajecten</a>
-    <a href="over-mij.html">Over mij</a>
+    <a href="index.html" data-en="Home">Home</a>
+    <a href="trajecten.html" data-en="Pathways">Trajecten</a>
+    <a href="over-mij.html" data-en="About me">Over mij</a>
   </div>
 
   <!-- HERO -->
   <div id="top" class="gp-section" style="background-color:#6E0F18;background-image:linear-gradient(#580D15,transparent 200px),radial-gradient(70% 90% at 50% 110%,rgba(253,177,58,0.18),transparent 60%);padding:18px 24px;border-bottom:2px solid var(--gold);color:#fff;text-align:center;scroll-margin-top:64px">
     <div style="display:flex;align-items:center;justify-content:center;gap:9px">
       <span style="width:28px;height:1px;background:var(--gold)"></span>
-      <span class="gp-eyebrow" style="font-size:10.5px;letter-spacing:0.22em;color:#FFF1CE">Duale carrièrebegeleiding</span>
+      <span class="gp-eyebrow" style="font-size:10.5px;letter-spacing:0.22em;color:#FFF1CE" data-en="Dual career coaching">Duale carrièrebegeleiding</span>
       <span style="width:28px;height:1px;background:var(--gold)"></span>
     </div>
   </div>
@@ -101,12 +104,12 @@
 
   <!-- CONTACT -->
   <div id="contact" class="gp-block" style="scroll-margin-top:64px">
-    <div class="gp-crumb"><a href="index.html">Home</a><span>/</span><span aria-current="page">Contact</span></div>
+    <div class="gp-crumb"><a href="index.html" data-en="Home">Home</a><span>/</span><span aria-current="page">Contact</span></div>
     <div style="display:flex;align-items:center;gap:12px"><span style="width:28px;height:2px;background:var(--gold);border-radius:2px"></span><span class="gp-eyebrow" style="color:var(--gold-deep)">Contact</span></div>
-    <h1 style="font-family:var(--font-display);font-weight:600;font-size:clamp(26px,3.4vw,32px);line-height:1.2;margin-top:12px;color:var(--ink)">Benieuwd wat&nbsp;<span style="font-family: var(--font-script); font-weight: 400; font-size: 1.2em; color: var(--bordeaux);"><span style="font-family:'Birthstone',cursive;font-size:1.11em;line-height:0">G</span><span style="margin-left:-.04em;margin-right:.1em">o</span>Para<span style="color: var(--gold-deep);">ll</span>el</span>&nbsp; voor jullie kan betekenen?</h1>
+    <h1 style="font-family:var(--font-display);font-weight:600;font-size:clamp(26px,3.4vw,32px);line-height:1.2;margin-top:12px;color:var(--ink)" data-en="Curious what&amp;nbsp;&lt;span style=&quot;font-family: var(--font-script); font-weight: 400; font-size: 1.2em; color: var(--bordeaux);&quot;&gt;&lt;span style=&quot;font-family:'Birthstone',cursive;font-size:1.11em;line-height:0&quot;&gt;G&lt;/span&gt;&lt;span style=&quot;margin-left:-.04em;margin-right:.1em&quot;&gt;o&lt;/span&gt;Para&lt;span style=&quot;color: var(--gold-deep);&quot;&gt;ll&lt;/span&gt;el&lt;/span&gt;&amp;nbsp; can do for you?">Benieuwd wat&nbsp;<span style="font-family: var(--font-script); font-weight: 400; font-size: 1.2em; color: var(--bordeaux);"><span style="font-family:'Birthstone',cursive;font-size:1.11em;line-height:0">G</span><span style="margin-left:-.04em;margin-right:.1em">o</span>Para<span style="color: var(--gold-deep);">ll</span>el</span>&nbsp; voor jullie kan betekenen?</h1>
     <div class="gp-grid2 gp-contact-row" style="display:grid;grid-template-columns:minmax(0,392px) minmax(0,1fr);gap:0;align-items:stretch;margin-top:14px">
       <div style="display:flex;flex-direction:column;justify-content:space-between">
-        <p style="font-size:16px;line-height:1.6;color:var(--ink-2);margin-top:0;max-width:420px">In een vrijblijvend kennismakingsgesprek wordt bekeken hoe deze aanpak aansluit op de huidige begeleiding.</p>
+        <p style="font-size:16px;line-height:1.6;color:var(--ink-2);margin-top:0;max-width:420px" data-en="A no-obligation introductory conversation shows how this approach fits with the current guidance.">In een vrijblijvend kennismakingsgesprek wordt bekeken hoe deze aanpak aansluit op de huidige begeleiding.</p>
         <ul class="gp-check" style="margin-top:14px;gap:8px">
 
           <li style="color:var(--ink)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z" opacity="0"></path><path d="m3 6 9 7 9-7"></path><rect x="3" y="5" width="18" height="14" rx="2"></rect></svg>info@goparallel.nl</li>
@@ -120,21 +123,21 @@
       <div class="gp-contact-card" style="background:var(--cream);border:1px solid var(--line);border-radius:10px;padding:16px 18px">
         <div>
           <div class="gp-grid2" style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
-            <div class="gp-field"><label>Naam</label><input type="text" placeholder="Voor- en achternaam"></div>
-            <div class="gp-field"><label>E-mail</label><input type="email" placeholder="naam@voorbeeld.nl"></div>
+            <div class="gp-field"><label data-en="Name">Naam</label><input type="text" placeholder="Voor- en achternaam" data-en-placeholder="First and last name"></div>
+            <div class="gp-field"><label data-en="Email">E-mail</label><input type="email" placeholder="naam@voorbeeld.nl" data-en-placeholder="name@example.com"></div>
           </div>
-          <div class="gp-field" style="margin-top:8px"><label>Onderwerp</label><select id="gp-onderwerp">
-            <option value="">Kies een onderwerp</option>
-            <option value="kennismaking">Kennismakingsgesprek</option>
-            <option value="personal">Individuele gesprekken (Parallel Personal)</option>
-            <option value="program">Parallel Program (school/sportclub)</option>
-            <option value="infosessie">Infosessie en demo</option>
-            <option value="anders">Anders</option>
+          <div class="gp-field" style="margin-top:8px"><label data-en="Subject">Onderwerp</label><select id="gp-onderwerp">
+            <option value="" data-en="Choose a subject">Kies een onderwerp</option>
+            <option value="kennismaking" data-en="Introductory conversation">Kennismakingsgesprek</option>
+            <option value="personal" data-en="Individual conversations (Parallel Personal)">Individuele gesprekken (Parallel Personal)</option>
+            <option value="program" data-en="Parallel Program (school/sports club)">Parallel Program (school/sportclub)</option>
+            <option value="infosessie" data-en="Info session and demo">Infosessie en demo</option>
+            <option value="anders" data-en="Other">Anders</option>
           </select></div>
-          <div class="gp-field" style="margin-top:8px"><label>Bericht</label><textarea id="gp-bericht" rows="2" placeholder="Waar kan je mee geholpen worden?"></textarea></div>
+          <div class="gp-field" style="margin-top:8px"><label data-en="Message">Bericht</label><textarea id="gp-bericht" rows="2" placeholder="Waar kan je mee geholpen worden?" data-en-placeholder="What can we help you with?"></textarea></div>
           <div style="display:flex;align-items:center;gap:12px;margin-top:10px;flex-wrap:wrap">
-            <button type="button" class="gp-btn" style="background:var(--bordeaux-deep);color:var(--gold);border:1.5px solid var(--gold);padding:14px 26px;font-size:15px;min-height:44px;box-sizing:border-box">Versturen</button>
-            <span style="font-size:12.5px;color:var(--ink-3)">Reactie binnen twee werkdagen.</span>
+            <button type="button" class="gp-btn" style="background:var(--bordeaux-deep);color:var(--gold);border:1.5px solid var(--gold);padding:14px 26px;font-size:15px;min-height:44px;box-sizing:border-box" data-en="Send">Versturen</button>
+            <span style="font-size:12.5px;color:var(--ink-3)" data-en="Response within two working days.">Reactie binnen twee werkdagen.</span>
           </div>
         </div>
       </div>
@@ -149,7 +152,7 @@
     <div style="text-align:center">
       <div style="display:inline-block;text-align:left">
         <span class="gp-eyebrow" style="color:var(--gold)">— Contact</span>
-        <p class="gp-footer-zin" style="font-size:16px;line-height:1.6;color:rgba(255,255,255,.75);margin-top:4px;white-space:nowrap">In een vrijblijvend kennismakingsgesprek wordt bekeken hoe deze aanpak aansluit op de huidige begeleiding.</p>
+        <p class="gp-footer-zin" style="font-size:16px;line-height:1.6;color:rgba(255,255,255,.75);margin-top:4px;white-space:nowrap" data-en="A no-obligation introductory conversation shows how this approach fits with the current guidance.">In een vrijblijvend kennismakingsgesprek wordt bekeken hoe deze aanpak aansluit op de huidige begeleiding.</p>
       </div>
     </div>
     <div style="display:flex;align-items:center;justify-content:center;gap:64px;flex-wrap:wrap;margin-top:28px;padding-bottom:20px">
@@ -164,14 +167,14 @@
     </div>
   </div>
   <div class="gp-footer-inner" style="max-width:1080px;margin:28px auto 0;display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:0;padding:12px 48px;border-top:1px solid rgba(253,177,58,.22);flex-wrap:wrap;box-sizing:border-box">
-    <a href="privacyverklaring.html" style="font-size:13px;color:rgba(255,255,255,.75);text-decoration:underline">Privacyverklaring</a>
+    <a href="privacyverklaring.html" style="font-size:13px;color:rgba(255,255,255,.75);text-decoration:underline" data-en="Privacy policy">Privacyverklaring</a>
     <span style="font-size:13px;color:rgba(255,255,255,.55);margin-left:auto">© 2026 GoParallel — Remke Hekers</span>
   </div>
   </div>
 
 <div id="gp-cookie-banner" style="position:fixed;left:0;right:0;bottom:0;z-index:1000;display:none;flex-wrap:wrap;align-items:center;justify-content:center;gap:16px;background:#4E0A11;padding:16px 24px;font-family:'Hanken Grotesk',sans-serif">
-  <p style="max-width:640px;text-align:center;font-size:13.5px;line-height:1.5;color:#F0D49A;margin:0">Deze website gebruikt technisch noodzakelijke functies en anonieme bezoekersstatistieken — geen tracking- of analysecookies.</p>
-  <button type="button" id="gp-cookie-ok" style="flex:none;border-radius:999px;border:none;background:#FDB13A;color:#2A1A1A;font-family:'Hanken Grotesk',sans-serif;font-weight:600;font-size:13px;padding:9px 18px;cursor:pointer">Begrepen</button>
+  <p style="max-width:640px;text-align:center;font-size:13.5px;line-height:1.5;color:#F0D49A;margin:0" data-en="This website uses technically necessary functions and anonymous visitor statistics — no tracking or analytics cookies.">Deze website gebruikt technisch noodzakelijke functies en anonieme bezoekersstatistieken — geen tracking- of analysecookies.</p>
+  <button type="button" id="gp-cookie-ok" style="flex:none;border-radius:999px;border:none;background:#FDB13A;color:#2A1A1A;font-family:'Hanken Grotesk',sans-serif;font-weight:600;font-size:13px;padding:9px 18px;cursor:pointer" data-en="Got it">Begrepen</button>
 </div>
 <script>
   (function () {
@@ -220,8 +223,17 @@
     var select = document.getElementById("gp-onderwerp");
     var bericht = document.getElementById("gp-bericht");
     if (select && onderwerp) select.value = onderwerp;
-    if (bericht && traject) bericht.value = "Interesse in: " + traject;
+    if (bericht && traject) {
+      var isEn;
+      try {
+        isEn = localStorage.getItem("gp-lang") === "en";
+      } catch (e) {
+        isEn = false;
+      }
+      bericht.value = (isEn ? "Interested in: " : "Interesse in: ") + traject;
+    }
   })();
 </script>
+<script src="assets/lang-toggle.js"></script>
 </body>
 </html>
