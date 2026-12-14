@@ -32,7 +32,13 @@
   .gp-check li svg{flex:none;}
   .gp-field label{font-size:13px;font-weight:600;color:#5A4A47;display:block;margin-bottom:7px;}
   .gp-field input,.gp-field textarea,.gp-field select{font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#2A1A1A;background:#fff;border:1.5px solid #E5D9C8;border-radius:12px;padding:12px 14px;outline:none;width:100%;box-sizing:border-box;}
-  .gp-contact-card{width:100%;max-width:360px;justify-self:end;align-self:end;box-sizing:border-box;}
+  .gp-contact-card{width:100%;max-width:410px;justify-self:end;align-self:end;box-sizing:border-box;display:grid;grid-template-columns:76px minmax(0,1fr);border:1px solid var(--line);border-radius:10px;overflow:hidden;}
+  .gp-contact-strip{background:#580D15;display:flex;justify-content:center;align-items:flex-start;padding:16px 0;}
+  .gp-contact-strip span{width:52px;height:52px;border-radius:10px;overflow:hidden;flex:none;}
+  .gp-contact-strip img{width:100%;height:100%;object-fit:cover;display:block;}
+  .gp-contact-form{background:var(--cream);padding:16px 18px;}
+  #contact .gp-contact-form .gp-field label{color:var(--bordeaux-deep);}
+  #contact .gp-contact-form .gp-field input,#contact .gp-contact-form .gp-field textarea,#contact .gp-contact-form .gp-field select{border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:0;}
   #contact .gp-field label{font-size:12px;margin-bottom:3px;}
   #contact .gp-field input,#contact .gp-field textarea,#contact .gp-field select{padding:6px 10px;font-size:14px;border-radius:10px;}
   @media (max-width:900px){
@@ -41,7 +47,8 @@
     .gp-nav-right{position:static;transform:none;grid-column:3;}
     .gp-cta-spacer{display:none;}
     .gp-grid2{grid-template-columns:1fr !important;}
-    .gp-contact-card{max-width:none;justify-self:stretch;}
+    .gp-contact-card{max-width:none;justify-self:stretch;grid-template-columns:60px minmax(0,1fr);}
+    .gp-contact-strip span{width:44px;height:44px;}
     .gp-contact-row{gap:24px !important;}
     #contact .gp-field label{font-size:13px;}
     #contact .gp-field input,#contact .gp-field textarea{padding:10px 12px;font-size:16px;}
@@ -109,9 +116,9 @@
     <div class="gp-crumb"><a href="index.html" data-en="Home">Home</a><span>/</span><span aria-current="page">Contact</span></div>
     <div style="display:flex;align-items:center;gap:12px"><span style="width:28px;height:2px;background:var(--gold);border-radius:2px"></span><span class="gp-eyebrow" style="color:var(--gold-deep)">Contact</span></div>
     <h1 style="font-family:var(--font-display);font-weight:600;font-size:clamp(26px,3.4vw,32px);line-height:1.2;margin-top:12px;color:var(--ink)" data-en="Curious about the possibilities?">Benieuwd naar de mogelijkheden?</h1>
-    <div class="gp-grid2 gp-contact-row" style="display:grid;grid-template-columns:minmax(0,680px) minmax(0,1fr);gap:0;align-items:stretch;margin-top:14px">
+    <div class="gp-grid2 gp-contact-row" style="display:grid;grid-template-columns:minmax(0,660px) minmax(0,1fr);gap:0;align-items:stretch;margin-top:14px">
       <div style="display:flex;flex-direction:column;justify-content:space-between">
-        <p style="font-size:16px;line-height:1.6;color:var(--ink-2);margin-top:0;max-width:680px" data-en="Whether it involves personal guidance or support within an organisation,&lt;br&gt;in a no-obligation introductory conversation we look at how the guidance fits your situation or organisation.">Of het nu gaat om persoonlijke begeleiding of ondersteuning binnen een organisatie,<br>in een vrijblijvend kennismakingsgesprek bekijken we hoe de begeleiding aansluit bij jouw situatie of organisatie.</p>
+        <p style="font-size:16px;line-height:1.6;color:var(--ink-2);margin-top:0;max-width:660px" data-en="Whether it involves personal guidance or support within an organisation,&lt;br&gt;in a no-obligation introductory conversation we look at how the guidance fits your situation or organisation.">Of het nu gaat om persoonlijke begeleiding of ondersteuning binnen een organisatie,<br>in een vrijblijvend kennismakingsgesprek bekijken we hoe de begeleiding aansluit bij jouw situatie of organisatie.</p>
         <ul class="gp-check" style="margin-top:14px;gap:8px">
 
           <li style="color:var(--ink)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z" opacity="0"></path><path d="m3 6 9 7 9-7"></path><rect x="3" y="5" width="18" height="14" rx="2"></rect></svg>info@goparallel.nl</li>
@@ -122,8 +129,9 @@
           <a href="#" style="width:38px;height:38px;border-radius:10px;background:rgba(163,15,19,.08);border:1px solid rgba(163,15,19,.25);display:inline-flex;align-items:center;justify-content:center;color:var(--bordeaux)"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1"></circle></svg></a>
         </div>
       </div>
-      <div class="gp-contact-card" style="background:var(--cream);border:1px solid var(--line);border-radius:10px;padding:16px 18px">
-        <div>
+      <div class="gp-contact-card">
+        <div class="gp-contact-strip" aria-hidden="true"><span><img src="uploads/pasted-1784494998198-0.png" alt=""></span></div>
+        <div class="gp-contact-form">
           <div class="gp-grid2" style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
             <div class="gp-field"><label data-en="Name">Naam</label><input type="text" placeholder="Voor- en achternaam" data-en-placeholder="First and last name"></div>
             <div class="gp-field"><label data-en="Email">E-mail</label><input type="email" placeholder="naam@voorbeeld.nl" data-en-placeholder="name@example.com"></div>
@@ -137,9 +145,9 @@
             <option value="anders" data-en="Other">Anders</option>
           </select></div>
           <div class="gp-field" style="margin-top:8px"><label data-en="Message">Bericht</label><textarea id="gp-bericht" rows="2" placeholder="Waar kan je mee geholpen worden?" data-en-placeholder="What can we help you with?"></textarea></div>
-          <div style="display:flex;align-items:center;gap:12px;margin-top:10px;flex-wrap:wrap">
-            <button type="button" class="gp-btn" style="background:var(--bordeaux-deep);color:var(--gold);border:1.5px solid var(--gold);padding:14px 26px;font-size:15px;min-height:44px;box-sizing:border-box" data-en="Send">Versturen</button>
-            <span style="font-size:12.5px;color:var(--ink-3)" data-en="Response within two working days.">Reactie binnen twee werkdagen.</span>
+          <div style="display:flex;align-items:center;gap:12px;margin-top:10px">
+            <button type="button" class="gp-btn" style="background:var(--gold);color:var(--ink);border:1.5px solid var(--gold);padding:12px 26px;font-size:15px;min-height:44px;box-sizing:border-box" data-en="Send">Versturen</button>
+            <span style="font-size:12.5px;line-height:1.4;color:var(--ink-3);flex:1;min-width:0" data-en="Response within two working days.">Reactie binnen twee werkdagen.</span>
           </div>
         </div>
       </div>
