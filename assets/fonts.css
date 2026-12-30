@@ -1,0 +1,8 @@
+/* Zelf gehoste lettertypen (geen verbinding met Google). Latin-subset; de
+   Cormorant- en Hanken-bestanden zijn variabel, dus één bestand per stijl
+   dekt alle gewichten. */
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:300 700;font-display:swap;src:url(fonts/cormorant-garamond.woff2) format('woff2');}
+@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:300 700;font-display:swap;src:url(fonts/cormorant-garamond-italic.woff2) format('woff2');}
+@font-face{font-family:'Hanken Grotesk';font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/hanken-grotesk.woff2) format('woff2');}
+@font-face{font-family:'Allura';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/allura.woff2) format('woff2');}
+@font-face{font-family:'Birthstone';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/birthstone.woff2) format('woff2');}

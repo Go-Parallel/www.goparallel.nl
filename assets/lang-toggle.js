@@ -55,7 +55,8 @@
   }
 
   function init() {
-    apply(getLang());
+    // Nederlands staat al in de HTML; alleen Engels hoeft ingevuld te worden.
+    if (getLang() === "en") apply("en");
     document.addEventListener("click", function (e) {
       var btn = e.target.closest && e.target.closest(".gp-lang-toggle");
       if (btn) setLang(getLang() === "en" ? "nl" : "en");
@@ -67,13 +68,4 @@
   } else {
     init();
   }
-
-  // Zelfde kanttekening als bij de andere scripts op deze site: support.js
-  // kan de paginainhoud na het laden nog vervangen, dus herhaal de
-  // toepassing een tijdlang periodiek.
-  var pollStart = Date.now();
-  var poll = setInterval(function () {
-    apply(getLang());
-    if (Date.now() - pollStart > 10000) clearInterval(poll);
-  }, 300);
 })();
