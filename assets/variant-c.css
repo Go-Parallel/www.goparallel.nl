@@ -109,3 +109,61 @@
 @media (min-width:901px){
   .gp-mobile-menu{display:none !important;}
 }
+
+/* Toegankelijkheid: skiplink, zichtbare focus en ruimere klikvlakken. */
+.gp-skip{
+  position:fixed;
+  top:8px;
+  left:8px;
+  z-index:1100;
+  padding:12px 20px;
+  border-radius:999px;
+  background:#FDB13A;
+  color:#2A1A1A;
+  font-size:15px;
+  font-weight:600;
+  text-decoration:none;
+  transform:translateY(-200%);
+}
+.gp-skip:focus{transform:none;}
+#inhoud{outline:none;scroll-margin-top:72px;}
+:focus-visible{outline:3px solid #A30F13;outline-offset:2px;}
+.gp-nav :focus-visible,
+.gp-mobile-menu :focus-visible,
+footer :focus-visible,
+#gp-cookie-banner :focus-visible,
+.gp-vw-panel :focus-visible,
+.gp-tabpanel > :not(.gp-program-trajects):not(.gp-personal-trajects) :focus-visible,
+.gp-program-cta:focus-visible,
+#platform :focus-visible{outline-color:#FFF1CE;}
+.gp-tap,
+.gp-contact-info a,
+.gp-vw-cta-link{
+  display:inline-flex;
+  align-items:center;
+  min-height:44px;
+}
+.gp-contact-info li{align-items:center !important;}
+.gp-crumb a{
+  display:inline-flex;
+  align-items:center;
+  min-height:44px;
+  margin:-12px 0;
+}
+.gp-vw-cta-link{justify-content:center;}
+.gp-nav-toggle{padding:0 7px;width:44px;height:44px;margin-right:-7px;}
+.gp-lang-toggle{min-height:36px;}
+
+/* Compacte melding op telefoon: tekst en knop naast elkaar. */
+@media (max-width:600px){
+  #gp-cookie-banner{
+    flex-direction:row !important;
+    gap:12px !important;
+    padding:10px 16px !important;
+  }
+  #gp-cookie-banner p{
+    font-size:12.5px !important;
+    line-height:1.4 !important;
+    text-align:left !important;
+  }
+}
